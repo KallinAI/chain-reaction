@@ -1,0 +1,33 @@
+{
+  "id": "Pm",
+  "class": "radioactive",
+  "name": "Lanternmold",
+  "rarity": "rare",
+  "desc": "Lobs charged shots and leaves a damaging field and bursts when enemies die in its fields.",
+  "look": {"body": "blob", "size": 1.07, "legs": 0, "eyes": 2, "horns": 1, "spikes": 1, "tail": false, "hue": 0.038, "pattern": "stripes", "glow": true, "motion": "spit", "windup": 0.24, "attack_style": "salt_glob", "atlas": "painted/rare-01-v1.png", "atlas_columns": 3, "atlas_rows": 2, "sprite": 2, "foot_y": 0.8304, "faces_right": true},
+  "stats": {"damage": 12, "rate": 0.73, "range": 80},
+  "attack": {"delivery": "lob", "speed": 180, "effects": [{"type": "field", "dps": 2, "time": 3, "radius": 21, "kind": "rad"}, {"type": "fallout", "damage": 10, "radius": 24}]},
+  "active": {"name": "Afterimage", "desc": "Leave a decay field dealing 7 damage/s for 5s.", "target": "cluster", "cost": 12, "cooldown": 19, "radius": 30, "effects": [{"type": "field", "dps": 7, "radius": 29, "time": 5, "kind": "rad"}]},
+  "upgrades": [
+    {
+      "name": "Lanternmold Attack",
+      "costs": [20, 44, 87, 166],
+      "tiers": [
+        {"name": "Quick Flight", "desc": "Lobs fly 22% faster.", "mods": {"speed": 0.22}},
+        {"name": "Broad Field", "desc": "Increase field radius by 6.", "mods": {"field.radius": 6}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Lantern Rupture", "desc": "Field deaths burst for 8 more damage and leave a smaller damaging field.", "mods": {"fallout.damage": 8, "fallout.field_dps": 2}}
+      ]
+    },
+    {
+      "name": "Afterimage",
+      "costs": [16, 41, 82, 158],
+      "tiers": [
+        {"name": "First Signal", "desc": "Afterimage recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Wider Order", "desc": "Afterimage covers a radius 8 wider.", "mods": {"active.radius": 8}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Follow-up", "desc": "Afterimage recharges 4s faster. Gain 12% range.", "mods": {"active.cooldown": -4, "range": 0.12}}
+      ]
+    }
+  ]
+}

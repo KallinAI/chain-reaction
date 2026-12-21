@@ -1,0 +1,39 @@
+{
+  "id": "Hf",
+  "class": "transition",
+  "name": "Platemole",
+  "rarity": "uncommon",
+  "desc": "Fires bolts and strips armor and hits armored enemies harder.",
+  "look": {"body": "beetle", "size": 0.83, "legs": 6, "eyes": 2, "horns": 0, "spikes": 0, "tail": true, "hue": -0.076, "pattern": "spots", "glow": false, "motion": "stomp", "windup": 0.29, "attack_style": "iron_scale", "atlas": "painted/growth-11-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 4, "foot_y": 0.7411, "faces_right": true},
+  "stats": {"damage": 21, "rate": 0.61, "range": 79, "armor_pierce": true},
+  "attack": {"delivery": "bolt", "speed": 254, "effects": [{"type": "shred", "armor": 2, "every": 2}, {"type": "bonus", "vs": "armored", "mult": 1.2}]},
+  "active": {"name": "Hot Plate", "desc": "Strip 3 armor from all enemies in range, then deal 1.1× damage.", "target": "all_in_range", "cost": 11, "cooldown": 20, "effects": [{"type": "shred", "armor": 3.0}, {"type": "damage", "mult": 1.1}]},
+  "upgrades": [
+    {
+      "name": "Platemole Attack",
+      "costs": [18, 42, 87, 166],
+      "tiers": [
+        {"name": "Forward Aim", "desc": "Gain 14% range.", "mods": {"range": 0.14}},
+        {"name": "Deep Cut", "desc": "Each armor-stripping hit removes 0.75 more armor.", "mods": {"shred.armor": 0.75}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Finishing Signal", "desc": "Deal 28% more damage. Hits briefly mark their target.", "mods": {"damage": 0.28}, "add_effects": [{"type": "mark", "amount": 0.14, "time": 1.7}]}
+      ]
+    },
+    {
+      "name": "Hot Plate",
+      "costs": [16, 39, 82, 156],
+      "tiers": [
+        {"name": "First Signal", "desc": "Hot Plate recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Wider Sweep", "desc": "Gain 13% range for attacks and the active.", "mods": {"range": 0.13}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Open the Lane", "desc": "Hot Plate recharges 4s faster. Hits strip 0.75 armor.", "mods": {"active.cooldown": -4}, "add_effects": [{"type": "shred", "armor": 0.75}]}
+      ]
+    }
+  ],
+  "evolutions": [
+    {"level": 1, "name": "Platemole", "look": {"atlas": "painted/growth-11-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 4, "foot_y": 0.7411, "faces_right": true}},
+    {"level": 25, "name": "Platemole Carapace", "look": {"size": 0.9, "horns": 1, "pattern": "stripes", "atlas": "painted/growth-11-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 5, "foot_y": 0.7321, "faces_right": true}},
+    {"level": 50, "name": "Platemole Plate", "look": {"size": 0.97, "spikes": 3, "pattern": "rings", "atlas": "painted/growth-11-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 6, "foot_y": 0.7411, "faces_right": true}},
+    {"level": 75, "name": "Platemole Bastion", "look": {"size": 1.07, "spikes": 5, "horns": 2, "pattern": "rings", "glow": true, "atlas": "painted/growth-11-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 7, "foot_y": 0.7411, "faces_right": true}}
+  ]
+}

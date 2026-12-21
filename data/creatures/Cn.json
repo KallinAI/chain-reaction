@@ -1,0 +1,12 @@
+{
+  "id": "Cn",
+  "class": "transition",
+  "name": "Phaseorb",
+  "rarity": "legendary",
+  "desc": "Keeps a long beam on its target. Every 3s of fire adds a short-range pulse near its body.",
+  "look": {"body": "orb", "size": 1.08, "legs": 0, "eyes": 2, "horns": 0, "spikes": 0, "tail": false, "hue": 0.038, "pattern": "stripes", "glow": true, "motion": "spit", "windup": 0.18, "attack_style": "galaxy_stream", "atlas": "painted/legendary-v1.png", "atlas_columns": 3, "atlas_rows": 2, "sprite": 2, "foot_y": 0.8571, "faces_right": true},
+  "stats": {"damage": 14, "rate": 1, "range": 96},
+  "attack": {"delivery": "beam", "effects": [{"type": "lance", "mult": 0.45}, {"type": "nova", "mult": 1.45, "radius": 41, "every": 6}]},
+  "active": {"name": "Close Pass", "desc": "Pulse for 2.4× damage in a radius of 51, then extend beam range by 25% for 4s.", "target": "self", "cost": 19, "cooldown": 27, "duration": 4, "effects": [{"type": "nova", "radius": 51, "mult": 2.4}, {"type": "buff", "range": 0.25}]},
+  "upgrades": []
+}

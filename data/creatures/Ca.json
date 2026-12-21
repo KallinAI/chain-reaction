@@ -1,0 +1,260 @@
+{
+  "id": "Ca",
+  "class": "alkaline",
+  "name": "Chalkshell",
+  "rarity": "common",
+  "desc": "A gentle chalk tortoise. Slowing pulses and a small damage aura shelter its neighbors.",
+  "look": {
+    "body": "beetle",
+    "size": 1.15,
+    "legs": 4,
+    "pattern": "rings",
+    "hue": -0.02,
+    "atlas": "creatures-alkali-alkaline-v1.png",
+    "sprite": 4,
+    "motion": "stomp",
+    "attack_style": "chalk_tide",
+    "attack_color": "#e1f7db",
+    "windup": 0.32,
+    "attack_reach": 2,
+    "faces_right": true
+  },
+  "stats": {
+    "damage": 4.5,
+    "rate": 0.65,
+    "range": 60
+  },
+  "attack": {
+    "delivery": "pulse",
+    "effects": [
+      {
+        "type": "slow",
+        "amount": 0.35,
+        "time": 1.8
+      }
+    ]
+  },
+  "active": {
+    "name": "Safe Haven",
+    "target": "self",
+    "effects": [
+      {
+        "type": "buff",
+        "aura": 1,
+        "aura_global": true
+      }
+    ],
+    "cost": 14,
+    "cooldown": 25,
+    "duration": 5,
+    "desc": "For 5s, double the strength of its support aura and extend it to the whole squad."
+  },
+  "passives": [
+    {
+      "type": "aura",
+      "radius": 55,
+      "damage": 0.06
+    }
+  ],
+  "upgrades": [
+    {
+      "name": "Living Reef",
+      "costs": [
+        15,
+        35,
+        80,
+        150
+      ],
+      "tiers": [
+        {
+          "name": "Chalk Circles",
+          "desc": "Its aura reaches 14 farther and adds 3% more damage.",
+          "mods": {
+            "aura.radius": 14,
+            "aura.damage": 0.03
+          }
+        },
+        {
+          "name": "Patient Heart",
+          "desc": "Earns 3 extra Charge each cleared wave.",
+          "mods": {},
+          "add_passives": [
+            {
+              "type": "income",
+              "charge": 3
+            }
+          ]
+        },
+        {
+          "name": "Shared Shelter",
+          "desc": "Its aura also gives +6% attack rate.",
+          "mods": {
+            "aura.rate": 0.06
+          }
+        },
+        {
+          "name": "Sanctuary",
+          "desc": "Capstone: aura 60% stronger; Safe Haven lasts 3s longer.",
+          "mods": {
+            "aura.strength": 0.6,
+            "active.duration": 3
+          }
+        }
+      ]
+    },
+    {
+      "name": "Stone Tide",
+      "costs": [
+        20,
+        45,
+        90,
+        165
+      ],
+      "tiers": [
+        {
+          "name": "Cold Limestone",
+          "desc": "Its slow is 10% stronger and lasts 1s longer.",
+          "mods": {
+            "slow.amount": 0.1,
+            "slow.time": 1
+          }
+        },
+        {
+          "name": "Shellbeat",
+          "desc": "Deals 50% more damage to slowed foes.",
+          "mods": {},
+          "add_effects": [
+            {
+              "type": "bonus",
+              "vs": "slowed",
+              "mult": 1.5
+            }
+          ]
+        },
+        {
+          "name": "Broad Shell",
+          "desc": "+15% range; pulses strip 0.5 armor.",
+          "mods": {
+            "range": 0.15
+          },
+          "add_effects": [
+            {
+              "type": "shred",
+              "armor": 0.5
+            }
+          ]
+        },
+        {
+          "name": "White Rapids",
+          "desc": "Capstone: +40% damage; every 4th pulse stuns for 0.6s.",
+          "mods": {
+            "damage": 0.4
+          },
+          "add_effects": [
+            {
+              "type": "stun",
+              "time": 0.6,
+              "every": 4
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evolutions": [
+    {
+      "level": 1,
+      "name": "Chalkshell",
+      "look": {
+        "atlas": "evolution-alkaline-v3.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 0,
+        "size": 1.012,
+        "foot_y": 0.8429
+      }
+    },
+    {
+      "level": 25,
+      "name": "Chalkridge",
+      "look": {
+        "atlas": "evolution-alkaline-v3.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 1,
+        "size": 1.104,
+        "foot_y": 0.85
+      }
+    },
+    {
+      "level": 50,
+      "name": "Reefshell",
+      "look": {
+        "atlas": "evolution-alkaline-v3.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 2,
+        "size": 1.15,
+        "foot_y": 0.8464
+      }
+    },
+    {
+      "level": 75,
+      "name": "Coral Bastion",
+      "look": {
+        "atlas": "evolution-alkaline-v3.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 3,
+        "size": 1.219,
+        "foot_y": 0.8571
+      }
+    }
+  ],
+  "animation": {
+    "atlas": "attacks/Ca-attack-v2.png",
+    "scale": 1.3,
+    "anchors": [
+      0.842,
+      0.811,
+      0.81,
+      0.797
+    ],
+    "emitters": [
+      [
+        0.59,
+        0.76
+      ],
+      [
+        0.59,
+        0.78
+      ],
+      [
+        0.6,
+        0.64
+      ],
+      [
+        0.67,
+        0.76
+      ],
+      [
+        0.67,
+        0.76
+      ],
+      [
+        0.61,
+        0.76
+      ],
+      [
+        0.59,
+        0.76
+      ],
+      [
+        0.59,
+        0.76
+      ]
+    ],
+    "airborne": false,
+    "action": "Cream chalk tortoise with a rocky coral shell and four jointed legs. Animate neck retracting into its shell, front knees bending and both forefeet rising then stamping; the shell itself remains rigid."
+  }
+}

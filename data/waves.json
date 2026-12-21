@@ -1,0 +1,218 @@
+{
+  "ring1": {
+    "ring": 1,
+    "hp_scale": 0.94,
+    "count": 15,
+    "opening_count": 8,
+    "flock": {"from": 4, "every": 5, "count": 2},
+    "patrol_count": 12,
+    "budget_base": 6,
+    "budget_growth": 1.16,
+    "hp_growth": 0.24,
+    "groups_min": 1,
+    "groups_max": 3,
+    "group_gap": 1.0,
+    "elite_every": 5,
+    "elites_min": 1,
+    "elites_max": 2,
+    "boss": "titan",
+    "boss_escort_budget": 0.6,
+    "affix_chance_per_wave": 0.035,
+    "affix_chance_max": 0.5,
+    "kinds": {
+      "crawler": {
+        "from": 1,
+        "weight": 4,
+        "cost": 1
+      },
+      "skitter": {
+        "from": 2,
+        "weight": 3,
+        "cost": 1
+      },
+      "brute": {
+        "from": 3,
+        "weight": 2,
+        "cost": 4
+      }
+    },
+    "affixes": {
+      "swift": {
+        "from": 3
+      },
+      "splitting": {
+        "from": 4
+      },
+      "armored": {
+        "from": 4
+      },
+      "regen": {
+        "from": 5
+      },
+      "shielded": {
+        "from": 6
+      }
+    }
+  },
+  "ring2": {
+    "ring": 2,
+    "hp_scale": 1.1,
+    "count": 18,
+    "patrol_count": 15,
+    "flock": {"from": 3, "every": 4, "count": 3},
+    "budget_base": 9,
+    "budget_growth": 1.14,
+    "hp_growth": 0.24,
+    "groups_min": 1,
+    "groups_max": 3,
+    "group_gap": 0.9,
+    "elite_every": 4,
+    "elites_min": 1,
+    "elites_max": 3,
+    "boss": "warden",
+    "boss_escort_budget": 0.7,
+    "affix_chance_per_wave": 0.05,
+    "affix_chance_max": 0.65,
+    "kinds": {
+      "crawler": {
+        "from": 1,
+        "weight": 4,
+        "cost": 1
+      },
+      "skitter": {
+        "from": 1,
+        "weight": 3,
+        "cost": 1
+      },
+      "brute": {
+        "from": 1,
+        "weight": 2,
+        "cost": 4
+      }
+    },
+    "affixes": {
+      "swift": {
+        "from": 1
+      },
+      "splitting": {
+        "from": 1
+      },
+      "armored": {
+        "from": 1
+      },
+      "regen": {
+        "from": 1
+      },
+      "shielded": {
+        "from": 1
+      }
+    }
+  },
+  "finale": {
+    "ring": 0,
+    "hp_scale": 1.0,
+    "count": 24,
+    "flock": {"from": 3, "every": 4, "count": 5},
+    "budget_base": 12,
+    "budget_growth": 1.11,
+    "hp_growth": 0.22,
+    "groups_min": 1,
+    "groups_max": 3,
+    "group_gap": 0.9,
+    "elite_every": 4,
+    "elites_min": 2,
+    "elites_max": 3,
+    "boss": "colossus",
+    "boss_escort_budget": 0.8,
+    "affix_chance_per_wave": 0.06,
+    "affix_chance_max": 0.7,
+    "kinds": {
+      "crawler": {
+        "from": 1,
+        "weight": 4,
+        "cost": 1
+      },
+      "skitter": {
+        "from": 1,
+        "weight": 3,
+        "cost": 1
+      },
+      "brute": {
+        "from": 1,
+        "weight": 2,
+        "cost": 4
+      }
+    },
+    "affixes": {
+      "swift": {
+        "from": 1
+      },
+      "splitting": {
+        "from": 1
+      },
+      "armored": {
+        "from": 1
+      },
+      "regen": {
+        "from": 1
+      },
+      "shielded": {
+        "from": 1
+      }
+    }
+  },
+  "ring3": {
+    "ring": 3,
+    "hp_scale": 1.33,
+    "count": 20,
+    "patrol_count": 17,
+    "flock": {"from": 3, "every": 4, "count": 4},
+    "budget_base": 11,
+    "budget_growth": 1.13,
+    "hp_growth": 0.24,
+    "groups_min": 1,
+    "groups_max": 3,
+    "group_gap": 0.9,
+    "elite_every": 4,
+    "elites_min": 2,
+    "elites_max": 3,
+    "boss": "behemoth",
+    "boss_escort_budget": 0.8,
+    "affix_chance_per_wave": 0.06,
+    "affix_chance_max": 0.7,
+    "kinds": {
+      "crawler": {
+        "from": 1,
+        "weight": 4,
+        "cost": 1
+      },
+      "skitter": {
+        "from": 1,
+        "weight": 3,
+        "cost": 1
+      },
+      "brute": {
+        "from": 1,
+        "weight": 2,
+        "cost": 4
+      }
+    },
+    "affixes": {
+      "swift": {
+        "from": 1
+      },
+      "splitting": {
+        "from": 1
+      },
+      "armored": {
+        "from": 1
+      },
+      "regen": {
+        "from": 1
+      },
+      "shielded": {
+        "from": 1
+      }
+    }
+  }
+}

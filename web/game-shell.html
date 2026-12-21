@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0c191f">
+  <title>Chain Reaction — VanillaK Games</title>
+  <meta name="description" content="Build a squad of elemental creatures and defend your way across a strange world. Play Chain Reaction by VanillaK Games.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://vanillak.games/chain-reaction/">
+  <style>
+    :root{color-scheme:dark;font-family:Arial,Helvetica,sans-serif;color:#eef0dc;background:#0c191f}*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden}#canvas{display:block;width:100%;height:100%;outline:none;touch-action:none}#loading{position:fixed;inset:0;overflow:auto;display:flex;align-items:center;justify-content:center;padding:30px;background:linear-gradient(#07151dc9,#07151dee),url('/assets/chain-reaction.png') center/cover}#panel{width:min(650px,100%);text-align:center;padding:32px 24px}.label{font-size:.875rem;letter-spacing:.18em;color:#a5dec2}h1{font-size:clamp(2.1rem,8vw,5.2rem);font-family:Impact,'Arial Narrow',Arial,sans-serif;margin:12px 0 20px;letter-spacing:.04em}.game-tagline{font-size:.9375rem;color:#becfc5;line-height:1.6;margin:-8px 0 24px}#message{line-height:1.6;font-size:1rem}progress{display:block;width:100%;height:7px;margin:24px 0;accent-color:#a5dec2}#detail{font-size:.875rem;color:#acbfb9;line-height:1.7}#links{margin-top:28px;display:flex;justify-content:center;gap:24px}a,button{font:inherit;color:#a5dec2;background:transparent;border:0;text-underline-offset:4px;cursor:pointer}button{text-decoration:underline}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #ecdf83;outline-offset:4px}details{margin-top:26px;color:#becfc5;font-size:.875rem;line-height:1.8}summary{cursor:pointer}details p{text-align:left}#retry{display:none}noscript{position:fixed;inset:0;padding:3rem;background:#0c191f;font-size:1.25rem}#error{color:#f6c4a0;white-space:pre-wrap;overflow-wrap:anywhere}
+  </style>
+  $GODOT_HEAD_INCLUDE
+</head>
+<body>
+  <canvas id="canvas" tabindex="0" aria-label="Chain Reaction game">Your browser needs canvas support to play Chain Reaction.</canvas>
+  <section id="loading" aria-label="Loading Chain Reaction"><div id="panel">
+    <p class="label">A CHEMICALITY GAME</p><h1>CHAIN REACTION</h1>
+    <p class="game-tagline">Build your squad. Combine the elements. Hold the Beacon.</p>
+    <p id="message" role="status">Preparing your world…</p>
+    <progress id="progress" aria-label="Game download progress"></progress>
+    <p id="detail">The first visit downloads the game and its creature artwork.<br>Your progress saves separately from the original combined game.</p>
+    <p id="error" role="alert"></p>
+    <details><summary>How to play</summary><p>Drag a squad creature onto open ground. Paths and other creatures block placement.<br>Space: next wave · Q: selected creature’s ability<br>F: game speed · P: pause · Esc: cancel selection<br>A keyboard and mouse give you the best experience.</p></details>
+    <label style="display:block;margin-top:20px;font-size:.875rem;color:#acbfb9;line-height:1.6"><input id="share-runs" type="checkbox"> Share gameplay logs to help improve Chain Reaction.<br>You can change this anytime in the game’s Settings.</label>
+    <div id="links"><a href="/">Back to VanillaK</a><button id="retry" type="button">Try again</button></div>
+  </div></section>
+  <noscript>Enable JavaScript to play Chain Reaction. <a href="/">Back to VanillaK</a></noscript>
+  <script id="godot-config" type="application/json">$GODOT_CONFIG</script>
+  <script src="$GODOT_URL"></script>
+  <script type="module">
+    import {startVerifiedGame} from '/assets/wasm-loader.mjs';
+    const config = JSON.parse(document.getElementById('godot-config').textContent);
+    let logStorage = null;
+    try { logStorage = localStorage; } catch { /* Storage may be blocked. */ }
+    let logs = {enabled: false, record() {}, flush() {}, setEnabled() {}};
+    let logsAvailable = false;
+    try {
+      const {createRunLogClient} = await import('/assets/run-logs.mjs?v=2');
+      logs = createRunLogClient({
+        game: "chain-reaction",
+        build: config.executable.match(/builds\/([0-9a-f]{16})\//)?.[1] || '',
+        storage: logStorage,
+        enabled: navigator.globalPrivacyControl !== true && navigator.doNotTrack !== '1',
+      });
+      logsAvailable = true;
+    } catch { /* The game can still start if the logging asset is unavailable. */ }
+    window.VanillaKRunLogs = {
+      available: logsAvailable,
+      get enabled() { return logs.enabled; },
+      record: line => logs.record(line),
+      setEnabled(value) {
+        logs.setEnabled(value);
+        shareRuns.checked = logs.enabled;
+      },
+    };
+    let cloud = null;
+    try {
+      const {createCloudSaveClient} = await import('/assets/cloud-save.mjs?v=2');
+      cloud = createCloudSaveClient({game: 'chain-reaction', storage: logStorage});
+    } catch { /* Saves stay in this browser if the cloud save asset is unavailable. */ }
+    // Godot passes callbacks; results go back as plain strings and numbers.
+    window.VanillaKCloudSave = {
+      available: cloud !== null,
+      get code() { return cloud?.code ?? ''; },
+      get status() { return cloud?.status ?? 'off'; },
+      start: done => cloud.start().then(r => done(r.result, r.save ?? '', r.updated ?? 0)),
+      create: (save, done) => cloud.create(save).then(r => done(r.result, r.code ?? '')),
+      link: (code, done) => cloud.link(code).then(r => done(r.result, r.save ?? '')),
+      unlink: () => cloud.unlink(),
+      push: (save, delay) => cloud.push(save, delay),
+      resolve: (choice, save) => cloud.resolve(choice, save),
+      onConflict(done) { cloud.onConflict = (save, updated) => done(save, updated); },
+      get account() { return cloud?.account ?? ''; },
+      signOut: () => cloud.signOut(),
+      requestEmail: (email, done) => cloud.requestEmail(email).then(done),
+      // Google sign-in runs in a popup; if the browser blocks it, the whole tab goes instead.
+      signInGoogle() {
+        const nonce = crypto.randomUUID().replace(/-/g, '');
+        localStorage.setItem('vanillak.chain-reaction.google-nonce.v2', nonce);
+        const url = '/api/auth/google/start?game=chain-reaction&nonce=' + nonce;
+        localStorage.setItem('vanillak.chain-reaction.signin-popup.v2', String(Date.now()));
+        if (!window.open(url, 'chain-reaction-signin', 'popup,width=480,height=640')) {
+          localStorage.removeItem('vanillak.chain-reaction.signin-popup.v2');
+          location.href = url;
+        }
+      },
+      onSignedIn(done) { signedIn = done; },
+      profile: done => cloud.profile().then(r => done(r.result, r.username ?? '')),
+      setUsername: (name, done) => cloud.setUsername(name).then(r => done(r.result, r.username ?? '')),
+      leaderboard: done => cloud.leaderboard().then(r => done(r.result, r.text)),
+      dailyBoard: (day, done) => cloud.dailyBoard(day).then(r => done(r.result, r.text)),
+      submitDaily: (run, done) => cloud.submitDaily(JSON.parse(run)).then(r => done(r.result, r.text)),
+    };
+    // A sign-in page in another window or tab stored a new session.
+    let signedIn = () => {};
+    addEventListener('storage', e => {
+      if (!cloud || e.key !== 'vanillak.chain-reaction.cloud-save.v2') return;
+      const before = cloud.account;
+      cloud.reload();
+      if (cloud.account && cloud.account !== before) signedIn();
+    });
+    // Godot draws its text boxes on the canvas and cancels Cmd/Ctrl+V, so the browser never
+    // pastes. While a game text box has focus, keep the shortcut from Godot so the browser fires
+    // its normal paste event, and hand the pasted text to Godot.
+    let pasteTo = null;
+    addEventListener('keydown', e => {
+      if (pasteTo && (e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'v') e.stopImmediatePropagation();
+    }, true);
+    addEventListener('paste', e => {
+      if (!pasteTo) return;
+      e.preventDefault();
+      pasteTo(e.clipboardData?.getData('text') ?? '');
+    }, true);
+    window.VanillaKPaste = {listen(callback) { pasteTo = callback; }, stop() { pasteTo = null; }};
+    const shareRuns = document.getElementById('share-runs');
+    shareRuns.checked = logs.enabled;
+    shareRuns.disabled = !logsAvailable;
+    shareRuns.addEventListener('change', () => logs.setEnabled(shareRuns.checked));
+    addEventListener('online', () => { logs.flush(); cloud?.flush(); });
+    addEventListener('pagehide', () => { logs.flush({keepalive: true}); cloud?.flush({keepalive: true}); });
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'hidden') { logs.flush({keepalive: true}); cloud?.flush({keepalive: true}); }
+    });
+    const engine = new Engine(config);
+    const progress = document.getElementById('progress');
+    const message = document.getElementById('message');
+    document.getElementById('retry').addEventListener('click', () => location.reload());
+    function failed(error) {
+      console.error(error);
+      message.textContent = 'The expedition couldn’t start.';
+      document.getElementById('error').textContent = error instanceof Error ? error.message : String(error);
+      document.getElementById('detail').textContent = 'Try reloading. If this keeps happening, use an up-to-date browser with WebGL 2 enabled.';
+      progress.hidden = true;
+      document.getElementById('retry').style.display = 'inline';
+    }
+    const missing = Engine.getMissingFeatures({threads: false});
+    if (missing.length) {
+      failed('This browser is missing: ' + missing.join(', '));
+    } else {
+      startVerifiedGame(engine, config, {onRetry() {
+        message.textContent = 'Retrying the game engine download…';
+      }, onProgress(current, total) {
+        if (current > 0 && total > 0) {
+          progress.value = current;
+          progress.max = total;
+          message.textContent = current >= total ? 'Opening the command center…' : 'Bringing your creatures along… ' + Math.min(99, Math.floor(current / total * 100)) + '%';
+        }
+      }}).then(() => {
+        document.getElementById('loading').remove();
+        document.getElementById('canvas').focus();
+      }).catch(failed);
+    }
+  </script>
+</body>
+</html>

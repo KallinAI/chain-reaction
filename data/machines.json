@@ -1,0 +1,28 @@
+{
+  "starters": [
+    "Na",
+    "Fe",
+    "Cl"
+  ],
+  "class_defaults": {"alkali": "Li", "alkaline": "Ca", "transition": "Cu", "metalloid": "B", "carbon": "Gr", "halogen": "Cl", "noble": "Ar", "radioactive": "Th"},
+  "random_starters": {
+    "count": 3,
+    "pool": ["Ar", "B", "Ca", "Cl", "Cr", "Cu", "Fe", "Fu", "Gr", "I", "Li", "Mg", "N", "Na", "Ne", "Ni", "O", "S", "Sc", "Si", "Sn", "Th", "U", "Zn"],
+    "rarities": [
+      "common"
+    ],
+    "distinct_classes": true,
+    "max_support": 1,
+    "late_bloomers": [
+      "Ar",
+      "Th",
+      "U",
+      "Si",
+      "B",
+      "Ca",
+      "Ni",
+      "I"
+    ],
+    "max_late_bloomers": 1
+  }
+}

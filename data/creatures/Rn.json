@@ -1,0 +1,33 @@
+{
+  "id": "Rn",
+  "class": "noble",
+  "name": "Mistbell",
+  "rarity": "rare",
+  "desc": "Holds a beam and deals lingering damage and splashes nearby enemies.",
+  "look": {"body": "jelly", "size": 1.0, "legs": 0, "eyes": 3, "horns": 0, "spikes": 2, "tail": false, "hue": -0.133, "pattern": "rings", "glow": true, "motion": "bell", "windup": 0.18, "attack_style": "galaxy_stream", "atlas": "painted/rare-03-v1.png", "atlas_columns": 3, "atlas_rows": 2, "sprite": 0, "foot_y": 0.8571, "faces_right": true},
+  "stats": {"damage": 11, "rate": 1, "range": 84},
+  "attack": {"delivery": "beam", "effects": [{"type": "dot", "kind": "rad", "dps": 1.6, "time": 2}, {"type": "splash", "radius": 23, "mult": 0.4}]},
+  "active": {"name": "Low Cloud", "desc": "Leave a decay field dealing 7 damage/s for 5s.", "target": "cluster", "cost": 13, "cooldown": 19, "radius": 30, "effects": [{"type": "field", "dps": 7, "radius": 29, "time": 5, "kind": "rad"}]},
+  "upgrades": [
+    {
+      "name": "Mistbell Attack",
+      "costs": [22, 46, 87, 166],
+      "tiers": [
+        {"name": "Bright Focus", "desc": "Deal 23% more beam damage.", "mods": {"damage": 0.23}},
+        {"name": "Long Burn", "desc": "Damage-over-time effects last 1s longer.", "mods": {"dot.time": 1}},
+        {"name": "Expanded Lens", "desc": "Gain 13% attack range.", "mods": {"range": 0.13}},
+        {"name": "Mist Expansion", "desc": "Its beam splashes 9 farther and lingering damage lasts 1s longer.", "mods": {"splash.radius": 9, "dot.time": 1}}
+      ]
+    },
+    {
+      "name": "Low Cloud",
+      "costs": [16, 43, 82, 160],
+      "tiers": [
+        {"name": "First Signal", "desc": "Low Cloud recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Wider Order", "desc": "Low Cloud covers a radius 8 wider.", "mods": {"active.radius": 8}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Follow-up", "desc": "Low Cloud recharges 4s faster. Gain 12% range.", "mods": {"active.cooldown": -4, "range": 0.12}}
+      ]
+    }
+  ]
+}

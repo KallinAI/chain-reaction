@@ -1,0 +1,3135 @@
+{
+  "regions": [
+    {
+      "id": "n",
+      "dir": "N",
+      "type": "alkali",
+      "name": "The Salt Flats"
+    },
+    {
+      "id": "ne",
+      "dir": "NE",
+      "type": "alkaline",
+      "name": "Chalk Cliffs"
+    },
+    {
+      "id": "e",
+      "dir": "E",
+      "type": "metalloid",
+      "name": "Silicon Barrens"
+    },
+    {
+      "id": "se",
+      "dir": "SE",
+      "type": "carbon",
+      "name": "Graphite Wastes"
+    },
+    {
+      "id": "s",
+      "dir": "S",
+      "type": "halogen",
+      "name": "Brine Marsh"
+    },
+    {
+      "id": "sw",
+      "dir": "SW",
+      "type": "radioactive",
+      "name": "Glowfall Basin"
+    },
+    {
+      "id": "w",
+      "dir": "W",
+      "type": "noble",
+      "name": "Neon Fields"
+    },
+    {
+      "id": "nw",
+      "dir": "NW",
+      "type": "transition",
+      "name": "Rust Hollow"
+    }
+  ],
+  "stages": [
+    {
+      "id": "nw1",
+      "region": "nw",
+      "ring": 1,
+      "name": "Rust Hollow I",
+      "hp_mult": 0.8,
+      "recommended": true,
+      "blurb": "Iron-skinned natives wind down a switchback gully. Acid eats metal.",
+      "path": [
+        [
+          2,
+          -1
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          14,
+          3
+        ],
+        [
+          14,
+          12
+        ],
+        [
+          20,
+          12
+        ],
+        [
+          20,
+          4
+        ]
+      ],
+      "boss": "titan"
+    },
+    {
+      "id": "s1",
+      "region": "s",
+      "ring": 1,
+      "name": "Brine Marsh I",
+      "hp_mult": 0.8,
+      "blurb": "Caustic marsh-walkers. Alkali blasts turn them to salt; arcs fizzle on them.",
+      "path": [
+        [
+          24,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          20,
+          7
+        ],
+        [
+          20,
+          12
+        ],
+        [
+          2,
+          12
+        ]
+      ],
+      "boss": "titan"
+    },
+    {
+      "id": "w1",
+      "region": "w",
+      "ring": 1,
+      "name": "Neon Fields I",
+      "hp_mult": 0.8,
+      "blurb": "A short, twisting road through glowing grass. Halogens force noble gases to react.",
+      "path": [
+        [
+          -1,
+          8
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          18,
+          14
+        ],
+        [
+          18,
+          8
+        ],
+        [
+          23,
+          8
+        ]
+      ],
+      "boss": "titan"
+    },
+    {
+      "id": "n1",
+      "region": "n",
+      "ring": 1,
+      "name": "Salt Flats I",
+      "hp_mult": 0.8,
+      "blurb": "Volatile alkali swarms. Your acid does half damage here. Noble creatures would be ideal.",
+      "path": [
+        [
+          -1,
+          3
+        ],
+        [
+          19,
+          3
+        ],
+        [
+          19,
+          8
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          22,
+          13
+        ]
+      ],
+      "boss": "titan"
+    },
+    {
+      "id": "ne1",
+      "region": "ne",
+      "ring": 1,
+      "name": "Chalk Cliffs I",
+      "hp_mult": 0.8,
+      "blurb": "A tightening spiral along white cliffs. Carbon and Noble creatures cut through the chalk-walkers.",
+      "path": [
+        [
+          -1,
+          1
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          21,
+          14
+        ],
+        [
+          3,
+          14
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          17,
+          5
+        ],
+        [
+          17,
+          10
+        ],
+        [
+          8,
+          10
+        ]
+      ],
+      "boss": "titan"
+    },
+    {
+      "id": "e1",
+      "region": "e",
+      "ring": 1,
+      "name": "Silicon Barrens I",
+      "hp_mult": 0.8,
+      "blurb": "A glassy staircase of dunes. The natives here boost each other; Transition arcs short them out.",
+      "path": [
+        [
+          -1,
+          15
+        ],
+        [
+          4,
+          15
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          9,
+          7
+        ],
+        [
+          14,
+          7
+        ],
+        [
+          14,
+          3
+        ],
+        [
+          19,
+          3
+        ],
+        [
+          19,
+          12
+        ],
+        [
+          23,
+          12
+        ]
+      ],
+      "boss": "titan"
+    },
+    {
+      "id": "se1",
+      "region": "se",
+      "ring": 1,
+      "name": "Graphite Wastes I",
+      "hp_mult": 0.8,
+      "blurb": "A loop around a black plain that ends in the middle. Alkali blasts shatter the lattice-walkers.",
+      "path": [
+        [
+          -1,
+          8
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          20,
+          2
+        ],
+        [
+          20,
+          14
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          14,
+          8
+        ]
+      ],
+      "boss": "titan"
+    },
+    {
+      "id": "sw1",
+      "region": "sw",
+      "ring": 1,
+      "name": "Glowfall Basin I",
+      "hp_mult": 0.8,
+      "blurb": "Twisting gullies under a green glow. Earth flares and Transition arcs contain the decay.",
+      "path": [
+        [
+          3,
+          -1
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          16,
+          2
+        ],
+        [
+          16,
+          12
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          22,
+          15
+        ],
+        [
+          22,
+          9
+        ]
+      ],
+      "boss": "titan"
+    },
+    {
+      "id": "n2",
+      "region": "n",
+      "ring": 2,
+      "name": "Salt Flats II",
+      "hp_mult": 1.2,
+      "boss_stage": true,
+      "blurb": "The Warden of the Salt Flats guards the Alkali core. A diagonal salt ridge cuts the field.",
+      "path": [
+        [
+          -1,
+          2
+        ],
+        [
+          18,
+          2
+        ],
+        [
+          5,
+          13
+        ],
+        [
+          22,
+          13
+        ]
+      ],
+      "requires": "n1b",
+      "boss": "warden"
+    },
+    {
+      "id": "ne2",
+      "region": "ne",
+      "ring": 2,
+      "name": "Chalk Cliffs II",
+      "hp_mult": 1.2,
+      "boss_stage": true,
+      "blurb": "The Warden of the Chalk Cliffs guards the Earth core. The path zigzags down the cliff face.",
+      "path": [
+        [
+          -1,
+          3
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          17,
+          13
+        ],
+        [
+          23,
+          3
+        ]
+      ],
+      "requires": "ne1b",
+      "boss": "warden"
+    },
+    {
+      "id": "e2",
+      "region": "e",
+      "ring": 2,
+      "name": "Silicon Barrens II",
+      "hp_mult": 1.2,
+      "boss_stage": true,
+      "blurb": "The Warden of the Barrens guards the Metalloid core inside a hook of glass dunes.",
+      "path": [
+        [
+          24,
+          8
+        ],
+        [
+          16,
+          8
+        ],
+        [
+          16,
+          2
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "requires": "e1b",
+      "boss": "warden"
+    },
+    {
+      "id": "se2",
+      "region": "se",
+      "ring": 2,
+      "name": "Graphite Wastes II",
+      "hp_mult": 1.2,
+      "boss_stage": true,
+      "blurb": "The Warden of the Wastes guards the Carbon core at the end of a winding spiral.",
+      "path": [
+        [
+          -1,
+          8
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          18,
+          2
+        ],
+        [
+          18,
+          14
+        ],
+        [
+          6,
+          14
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          14,
+          11
+        ],
+        [
+          14,
+          5
+        ],
+        [
+          10,
+          5
+        ]
+      ],
+      "requires": "se1b",
+      "boss": "warden"
+    },
+    {
+      "id": "s2",
+      "region": "s",
+      "ring": 2,
+      "name": "Brine Marsh II",
+      "hp_mult": 1.2,
+      "boss_stage": true,
+      "blurb": "The Warden of the Marsh guards the Halogen core in a maze of brine channels.",
+      "path": [
+        [
+          12,
+          -1
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          12,
+          8
+        ],
+        [
+          20,
+          8
+        ],
+        [
+          20,
+          15
+        ]
+      ],
+      "requires": "s1b",
+      "boss": "warden"
+    },
+    {
+      "id": "sw2",
+      "region": "sw",
+      "ring": 2,
+      "name": "Glowfall Basin II",
+      "hp_mult": 1.2,
+      "boss_stage": true,
+      "blurb": "The Warden of the Basin guards the Radioactive core in a tight vertical serpentine.",
+      "path": [
+        [
+          2,
+          -1
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          17,
+          14
+        ],
+        [
+          17,
+          3
+        ],
+        [
+          22,
+          3
+        ],
+        [
+          22,
+          12
+        ]
+      ],
+      "requires": "sw1b",
+      "boss": "warden"
+    },
+    {
+      "id": "w2",
+      "region": "w",
+      "ring": 2,
+      "name": "Neon Fields II",
+      "hp_mult": 1.2,
+      "boss_stage": true,
+      "blurb": "The Warden of the Fields guards the Noble core where the glowing grass grows tallest.",
+      "path": [
+        [
+          -1,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          15
+        ],
+        [
+          19,
+          15
+        ],
+        [
+          19,
+          4
+        ],
+        [
+          23,
+          4
+        ]
+      ],
+      "requires": "w1b",
+      "boss": "warden"
+    },
+    {
+      "id": "nw2",
+      "region": "nw",
+      "ring": 2,
+      "name": "Rust Hollow II",
+      "hp_mult": 1.2,
+      "boss_stage": true,
+      "blurb": "The Warden of the Hollow guards the Transition core deep in the rusted switchbacks.",
+      "path": [
+        [
+          23,
+          -1
+        ],
+        [
+          23,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          20,
+          9
+        ],
+        [
+          20,
+          14
+        ],
+        [
+          3,
+          14
+        ]
+      ],
+      "requires": "nw1b",
+      "boss": "warden"
+    },
+    {
+      "id": "n1b",
+      "region": "n",
+      "ring": 1,
+      "name": "Brine Pans",
+      "hp_mult": 1.1,
+      "blurb": "Shallow evaporation pans where the volatile swarms nest.",
+      "path": [
+        [
+          22,
+          17
+        ],
+        [
+          22,
+          4
+        ],
+        [
+          16,
+          4
+        ],
+        [
+          16,
+          1
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          19,
+          15
+        ],
+        [
+          19,
+          10
+        ]
+      ],
+      "requires": "n1",
+      "boss": "titan"
+    },
+    {
+      "id": "n2b",
+      "region": "n",
+      "ring": 2,
+      "name": "Crystal Shelf",
+      "hp_mult": 1.25,
+      "blurb": "A shelf of salt crystal over the flats, thick with elites.",
+      "path": [
+        [
+          1,
+          17
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          15,
+          13
+        ],
+        [
+          22,
+          13
+        ],
+        [
+          22,
+          9
+        ],
+        [
+          22,
+          5
+        ],
+        [
+          15,
+          5
+        ]
+      ],
+      "boss": "titan",
+      "requires": "n2"
+    },
+    {
+      "id": "n3",
+      "region": "n",
+      "ring": 3,
+      "name": "Sodium Scar",
+      "hp_mult": 1.35,
+      "blurb": "Two columns march across a burned scar in the salt. Deep territory.",
+      "path": [
+        [
+          24,
+          4
+        ],
+        [
+          16,
+          4
+        ],
+        [
+          16,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          14
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          20,
+          7
+        ]
+      ],
+      "extra_paths": [
+        [
+          [
+            24,
+            14
+          ],
+          [
+            7,
+            14
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            20,
+            7
+          ]
+        ]
+      ],
+      "boss": "warden",
+      "requires": "n2b"
+    },
+    {
+      "id": "n3b",
+      "region": "n",
+      "ring": 3,
+      "name": "The White Furnace",
+      "hp_mult": 1.45,
+      "blurb": "The Behemoth of the Salt Flats waits in the furnace at the region's heart.",
+      "path": [
+        [
+          -1,
+          13
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          19,
+          2
+        ],
+        [
+          22,
+          2
+        ],
+        [
+          22,
+          9
+        ],
+        [
+          22,
+          15
+        ],
+        [
+          18,
+          15
+        ],
+        [
+          18,
+          8
+        ]
+      ],
+      "extra_paths": [
+        [
+          [
+            12,
+            17
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            13,
+            2
+          ],
+          [
+            19,
+            2
+          ],
+          [
+            22,
+            2
+          ],
+          [
+            22,
+            9
+          ],
+          [
+            22,
+            15
+          ],
+          [
+            18,
+            15
+          ],
+          [
+            18,
+            8
+          ]
+        ]
+      ],
+      "mastery": true,
+      "requires": "n3",
+      "boss": "behemoth"
+    },
+    {
+      "id": "ne1b",
+      "region": "ne",
+      "ring": 1,
+      "name": "Limestone Steps",
+      "hp_mult": 1.1,
+      "blurb": "Terraced limestone; the flare-walkers blind anything that lingers.",
+      "path": [
+        [
+          13,
+          17
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          22,
+          13
+        ],
+        [
+          22,
+          6
+        ],
+        [
+          22,
+          1
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          18,
+          10
+        ]
+      ],
+      "requires": "ne1",
+      "boss": "titan"
+    },
+    {
+      "id": "ne2b",
+      "region": "ne",
+      "ring": 2,
+      "name": "Flashpoint Ridge",
+      "hp_mult": 1.25,
+      "blurb": "A narrow ridge where magnesium fires never go out.",
+      "path": [
+        [
+          24,
+          1
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          7,
+          15
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          5
+        ]
+      ],
+      "boss": "titan",
+      "requires": "ne2"
+    },
+    {
+      "id": "ne3",
+      "region": "ne",
+      "ring": 3,
+      "name": "The Bleached Spires",
+      "hp_mult": 1.35,
+      "blurb": "Two paths wind between towers of bleached rock.",
+      "path": [
+        [
+          -1,
+          13
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          8,
+          13
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          16,
+          2
+        ],
+        [
+          22,
+          2
+        ],
+        [
+          22,
+          8
+        ],
+        [
+          14,
+          8
+        ]
+      ],
+      "extra_paths": [
+        [
+          [
+            24,
+            11
+          ],
+          [
+            11,
+            11
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            16,
+            2
+          ],
+          [
+            22,
+            2
+          ],
+          [
+            22,
+            8
+          ],
+          [
+            14,
+            8
+          ]
+        ]
+      ],
+      "boss": "warden",
+      "requires": "ne2b"
+    },
+    {
+      "id": "ne3b",
+      "region": "ne",
+      "ring": 3,
+      "name": "Magnesium Crown",
+      "hp_mult": 1.45,
+      "blurb": "The Behemoth of the Cliffs nests in a crown of burning metal.",
+      "path": [
+        [
+          -1,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          6,
+          15
+        ],
+        [
+          16,
+          15
+        ],
+        [
+          20,
+          15
+        ],
+        [
+          20,
+          5
+        ],
+        [
+          9,
+          5
+        ]
+      ],
+      "extra_paths": [
+        [
+          [
+            2,
+            17
+          ],
+          [
+            2,
+            14
+          ],
+          [
+            6,
+            14
+          ],
+          [
+            6,
+            15
+          ],
+          [
+            16,
+            15
+          ],
+          [
+            20,
+            15
+          ],
+          [
+            20,
+            5
+          ],
+          [
+            9,
+            5
+          ]
+        ]
+      ],
+      "mastery": true,
+      "requires": "ne3",
+      "boss": "behemoth"
+    },
+    {
+      "id": "e1b",
+      "region": "e",
+      "ring": 1,
+      "name": "Glass Dunes",
+      "hp_mult": 1.1,
+      "blurb": "Dunes of fused glass. The natives here relay signals to each other.",
+      "path": [
+        [
+          9,
+          -1
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          14
+        ],
+        [
+          6,
+          14
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          22,
+          14
+        ],
+        [
+          22,
+          7
+        ],
+        [
+          19,
+          7
+        ]
+      ],
+      "requires": "e1",
+      "boss": "titan"
+    },
+    {
+      "id": "e2b",
+      "region": "e",
+      "ring": 2,
+      "name": "Signal Wastes",
+      "hp_mult": 1.25,
+      "blurb": "Broken relay towers still broadcast. Elites answer.",
+      "path": [
+        [
+          14,
+          -1
+        ],
+        [
+          14,
+          4
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          13,
+          12
+        ],
+        [
+          22,
+          12
+        ],
+        [
+          22,
+          8
+        ],
+        [
+          18,
+          8
+        ],
+        [
+          18,
+          3
+        ]
+      ],
+      "boss": "titan",
+      "requires": "e2"
+    },
+    {
+      "id": "e3",
+      "region": "e",
+      "ring": 3,
+      "name": "The Lattice Array",
+      "hp_mult": 1.35,
+      "blurb": "A crystalline array split by two approach lanes.",
+      "path": [
+        [
+          -1,
+          11
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          13,
+          6
+        ],
+        [
+          13,
+          15
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          8,
+          7
+        ]
+      ],
+      "extra_paths": [
+        [
+          [
+            24,
+            3
+          ],
+          [
+            13,
+            3
+          ],
+          [
+            13,
+            4
+          ],
+          [
+            13,
+            6
+          ],
+          [
+            13,
+            15
+          ],
+          [
+            8,
+            15
+          ],
+          [
+            8,
+            7
+          ]
+        ]
+      ],
+      "boss": "warden",
+      "requires": "e2b"
+    },
+    {
+      "id": "e3b",
+      "region": "e",
+      "ring": 3,
+      "name": "The Mainframe",
+      "hp_mult": 1.45,
+      "blurb": "The Behemoth of the Barrens guards the planet's oldest signal.",
+      "path": [
+        [
+          6,
+          -1
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          6,
+          15
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          17,
+          10
+        ]
+      ],
+      "extra_paths": [
+        [
+          [
+            14,
+            17
+          ],
+          [
+            14,
+            7
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            17,
+            1
+          ],
+          [
+            17,
+            10
+          ]
+        ]
+      ],
+      "mastery": true,
+      "requires": "e3",
+      "boss": "behemoth"
+    },
+    {
+      "id": "se1b",
+      "region": "se",
+      "ring": 1,
+      "name": "Soot Basin",
+      "hp_mult": 1.1,
+      "blurb": "A basin of black soot that smears everything it touches.",
+      "path": [
+        [
+          14,
+          17
+        ],
+        [
+          14,
+          12
+        ],
+        [
+          18,
+          12
+        ],
+        [
+          18,
+          6
+        ],
+        [
+          13,
+          6
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          3,
+          15
+        ],
+        [
+          7,
+          15
+        ],
+        [
+          7,
+          9
+        ]
+      ],
+      "requires": "se1",
+      "boss": "titan"
+    },
+    {
+      "id": "se2b",
+      "region": "se",
+      "ring": 2,
+      "name": "Diamond Pits",
+      "hp_mult": 1.25,
+      "blurb": "Open pits glittering with diamond. The lattice-walkers here are armored.",
+      "path": [
+        [
+          24,
+          6
+        ],
+        [
+          15,
+          6
+        ],
+        [
+          15,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          3,
+          15
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          18,
+          15
+        ],
+        [
+          22,
+          15
+        ],
+        [
+          22,
+          11
+        ],
+        [
+          13,
+          11
+        ]
+      ],
+      "boss": "titan",
+      "requires": "se2"
+    },
+    {
+      "id": "se3",
+      "region": "se",
+      "ring": 3,
+      "name": "The Black Lattice",
+      "hp_mult": 1.35,
+      "blurb": "Two lanes crossing a field of graphite pillars.",
+      "path": [
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          18,
+          5
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          21,
+          10
+        ],
+        [
+          11,
+          10
+        ]
+      ],
+      "extra_paths": [
+        [
+          [
+            15,
+            -1
+          ],
+          [
+            15,
+            5
+          ],
+          [
+            18,
+            5
+          ],
+          [
+            18,
+            1
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            21,
+            10
+          ],
+          [
+            11,
+            10
+          ]
+        ]
+      ],
+      "boss": "warden",
+      "requires": "se2b"
+    },
+    {
+      "id": "se3b",
+      "region": "se",
+      "ring": 3,
+      "name": "Carbon Throne",
+      "hp_mult": 1.45,
+      "blurb": "The Behemoth of the Wastes sits on a throne of compressed carbon.",
+      "path": [
+        [
+          -1,
+          11
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          22,
+          1
+        ],
+        [
+          22,
+          5
+        ],
+        [
+          12,
+          5
+        ]
+      ],
+      "extra_paths": [
+        [
+          [
+            9,
+            17
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            15,
+            1
+          ],
+          [
+            22,
+            1
+          ],
+          [
+            22,
+            5
+          ],
+          [
+            12,
+            5
+          ]
+        ]
+      ],
+      "mastery": true,
+      "requires": "se3",
+      "boss": "behemoth"
+    },
+    {
+      "id": "s1b",
+      "region": "s",
+      "ring": 1,
+      "name": "Bromine Bog",
+      "hp_mult": 1.1,
+      "blurb": "A red-brown bog. Every step stings.",
+      "path": [
+        [
+          21,
+          17
+        ],
+        [
+          21,
+          11
+        ],
+        [
+          17,
+          11
+        ],
+        [
+          17,
+          15
+        ],
+        [
+          12,
+          15
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          5,
+          15
+        ],
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          11,
+          7
+        ]
+      ],
+      "requires": "s1",
+      "boss": "titan"
+    },
+    {
+      "id": "s2b",
+      "region": "s",
+      "ring": 2,
+      "name": "Chlorine Fens",
+      "hp_mult": 1.25,
+      "blurb": "Green fog over the fens; the acid-walkers move in packs.",
+      "path": [
+        [
+          10,
+          17
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          22,
+          1
+        ],
+        [
+          22,
+          5
+        ],
+        [
+          12,
+          5
+        ]
+      ],
+      "boss": "titan",
+      "requires": "s2"
+    },
+    {
+      "id": "s3",
+      "region": "s",
+      "ring": 3,
+      "name": "The Acid Sea",
+      "hp_mult": 1.35,
+      "blurb": "Two shores of an acid sea, both of them hostile.",
+      "path": [
+        [
+          -1,
+          10
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          19,
+          14
+        ],
+        [
+          22,
+          14
+        ],
+        [
+          22,
+          9
+        ],
+        [
+          22,
+          5
+        ],
+        [
+          17,
+          5
+        ],
+        [
+          17,
+          11
+        ],
+        [
+          13,
+          11
+        ]
+      ],
+      "extra_paths": [
+        [
+          [
+            -1,
+            2
+          ],
+          [
+            22,
+            2
+          ],
+          [
+            22,
+            5
+          ],
+          [
+            17,
+            5
+          ],
+          [
+            17,
+            11
+          ],
+          [
+            13,
+            11
+          ]
+        ]
+      ],
+      "boss": "warden",
+      "requires": "s2b"
+    },
+    {
+      "id": "s3b",
+      "region": "s",
+      "ring": 3,
+      "name": "Fluorine Maw",
+      "hp_mult": 1.45,
+      "blurb": "The Behemoth of the Marsh waits in a maw of fluorine vapor.",
+      "path": [
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          22,
+          1
+        ],
+        [
+          22,
+          12
+        ],
+        [
+          22,
+          15
+        ],
+        [
+          18,
+          15
+        ],
+        [
+          18,
+          10
+        ]
+      ],
+      "extra_paths": [
+        [
+          [
+            -1,
+            13
+          ],
+          [
+            15,
+            13
+          ],
+          [
+            15,
+            1
+          ],
+          [
+            17,
+            1
+          ],
+          [
+            22,
+            1
+          ],
+          [
+            22,
+            12
+          ],
+          [
+            22,
+            15
+          ],
+          [
+            18,
+            15
+          ],
+          [
+            18,
+            10
+          ]
+        ]
+      ],
+      "mastery": true,
+      "requires": "s3",
+      "boss": "behemoth"
+    },
+    {
+      "id": "sw1b",
+      "region": "sw",
+      "ring": 1,
+      "name": "Ember Gullies",
+      "hp_mult": 1.1,
+      "blurb": "Gullies that glow like embers after dark.",
+      "path": [
+        [
+          -1,
+          11
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          19,
+          15
+        ],
+        [
+          22,
+          15
+        ],
+        [
+          22,
+          5
+        ],
+        [
+          22,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "requires": "sw1",
+      "boss": "titan"
+    },
+    {
+      "id": "sw2b",
+      "region": "sw",
+      "ring": 2,
+      "name": "Half-Life Hollow",
+      "hp_mult": 1.25,
+      "blurb": "A hollow where everything decays except the natives.",
+      "path": [
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          14,
+          1
+        ],
+        [
+          22,
+          1
+        ],
+        [
+          22,
+          11
+        ],
+        [
+          17,
+          11
+        ],
+        [
+          17,
+          7
+        ],
+        [
+          11,
+          7
+        ]
+      ],
+      "boss": "titan",
+      "requires": "sw2"
+    },
+    {
+      "id": "sw3",
+      "region": "sw",
+      "ring": 3,
+      "name": "The Glowing Deep",
+      "hp_mult": 1.35,
+      "blurb": "Two descents into the glowing deep.",
+      "path": [
+        [
+          3,
+          -1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          14,
+          10
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          22,
+          15
+        ],
+        [
+          22,
+          10
+        ],
+        [
+          22,
+          6
+        ],
+        [
+          18,
+          6
+        ]
+      ],
+      "extra_paths": [
+        [
+          [
+            7,
+            17
+          ],
+          [
+            7,
+            13
+          ],
+          [
+            14,
+            13
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            22,
+            15
+          ],
+          [
+            22,
+            10
+          ],
+          [
+            22,
+            6
+          ],
+          [
+            18,
+            6
+          ]
+        ]
+      ],
+      "boss": "warden",
+      "requires": "sw2b"
+    },
+    {
+      "id": "sw3b",
+      "region": "sw",
+      "ring": 3,
+      "name": "Critical Heart",
+      "hp_mult": 1.45,
+      "blurb": "The Behemoth of the Basin sleeps at the critical heart.",
+      "path": [
+        [
+          24,
+          5
+        ],
+        [
+          19,
+          5
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          13,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          13,
+          11
+        ],
+        [
+          13,
+          15
+        ],
+        [
+          19,
+          15
+        ],
+        [
+          19,
+          8
+        ]
+      ],
+      "extra_paths": [
+        [
+          [
+            10,
+            -1
+          ],
+          [
+            10,
+            7
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            13,
+            15
+          ],
+          [
+            19,
+            15
+          ],
+          [
+            19,
+            8
+          ]
+        ]
+      ],
+      "mastery": true,
+      "requires": "sw3",
+      "boss": "behemoth"
+    },
+    {
+      "id": "w1b",
+      "region": "w",
+      "ring": 1,
+      "name": "Argon Meadow",
+      "hp_mult": 1.1,
+      "blurb": "A meadow of dim violet grass. Quiet, until it isn't.",
+      "path": [
+        [
+          10,
+          -1
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          22,
+          7
+        ],
+        [
+          22,
+          11
+        ],
+        [
+          13,
+          11
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          5,
+          15
+        ],
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "requires": "w1",
+      "boss": "titan"
+    },
+    {
+      "id": "w2b",
+      "region": "w",
+      "ring": 2,
+      "name": "Krypton Glade",
+      "hp_mult": 1.25,
+      "blurb": "A glade where the light hums at a pitch you can feel.",
+      "path": [
+        [
+          -1,
+          5
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          1,
+          15
+        ],
+        [
+          7,
+          15
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          15,
+          5
+        ]
+      ],
+      "boss": "titan",
+      "requires": "w2"
+    },
+    {
+      "id": "w3",
+      "region": "w",
+      "ring": 3,
+      "name": "The Silent Lights",
+      "hp_mult": 1.35,
+      "blurb": "Two paths through a forest of silent, glowing stalks.",
+      "path": [
+        [
+          -1,
+          11
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          7,
+          15
+        ],
+        [
+          17,
+          15
+        ],
+        [
+          22,
+          15
+        ],
+        [
+          22,
+          10
+        ],
+        [
+          22,
+          6
+        ],
+        [
+          16,
+          6
+        ],
+        [
+          16,
+          11
+        ],
+        [
+          11,
+          11
+        ]
+      ],
+      "extra_paths": [
+        [
+          [
+            -1,
+            3
+          ],
+          [
+            22,
+            3
+          ],
+          [
+            22,
+            6
+          ],
+          [
+            16,
+            6
+          ],
+          [
+            16,
+            11
+          ],
+          [
+            11,
+            11
+          ]
+        ]
+      ],
+      "boss": "warden",
+      "requires": "w2b"
+    },
+    {
+      "id": "w3b",
+      "region": "w",
+      "ring": 3,
+      "name": "Xenon Bloom",
+      "hp_mult": 1.45,
+      "blurb": "The Behemoth of the Fields rises from the brightest bloom on the planet.",
+      "path": [
+        [
+          3,
+          -1
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          12,
+          11
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          7,
+          15
+        ],
+        [
+          3,
+          15
+        ],
+        [
+          3,
+          11
+        ]
+      ],
+      "extra_paths": [
+        [
+          [
+            21,
+            17
+          ],
+          [
+            21,
+            8
+          ],
+          [
+            12,
+            8
+          ],
+          [
+            12,
+            11
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            7,
+            15
+          ],
+          [
+            3,
+            15
+          ],
+          [
+            3,
+            11
+          ]
+        ]
+      ],
+      "mastery": true,
+      "requires": "w3",
+      "boss": "behemoth"
+    },
+    {
+      "id": "nw1b",
+      "region": "nw",
+      "ring": 1,
+      "name": "Scrap Gulch",
+      "hp_mult": 1.1,
+      "blurb": "A gulch full of rusted scrap the natives build themselves from.",
+      "path": [
+        [
+          19,
+          -1
+        ],
+        [
+          19,
+          9
+        ],
+        [
+          22,
+          9
+        ],
+        [
+          22,
+          13
+        ],
+        [
+          18,
+          13
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          6,
+          13
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          15,
+          10
+        ]
+      ],
+      "requires": "nw1",
+      "boss": "titan"
+    },
+    {
+      "id": "nw2b",
+      "region": "nw",
+      "ring": 2,
+      "name": "Copper Run",
+      "hp_mult": 1.25,
+      "blurb": "A long copper-green run, crackling with stray current.",
+      "path": [
+        [
+          22,
+          -1
+        ],
+        [
+          22,
+          10
+        ],
+        [
+          22,
+          15
+        ],
+        [
+          18,
+          15
+        ],
+        [
+          18,
+          11
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          12
+        ]
+      ],
+      "boss": "titan",
+      "requires": "nw2"
+    },
+    {
+      "id": "nw3",
+      "region": "nw",
+      "ring": 3,
+      "name": "The Rust Engine",
+      "hp_mult": 1.35,
+      "blurb": "Two lanes feed a vast rusting engine.",
+      "path": [
+        [
+          5,
+          17
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          17,
+          3
+        ],
+        [
+          17,
+          13
+        ]
+      ],
+      "extra_paths": [
+        [
+          [
+            9,
+            -1
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            10,
+            6
+          ],
+          [
+            10,
+            3
+          ],
+          [
+            17,
+            3
+          ],
+          [
+            17,
+            13
+          ]
+        ]
+      ],
+      "boss": "warden",
+      "requires": "nw2b"
+    },
+    {
+      "id": "nw3b",
+      "region": "nw",
+      "ring": 3,
+      "name": "Iron Heart",
+      "hp_mult": 1.45,
+      "blurb": "The Behemoth of the Hollow guards the iron heart of the region.",
+      "path": [
+        [
+          -1,
+          14
+        ],
+        [
+          3,
+          14
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          16,
+          12
+        ],
+        [
+          16,
+          8
+        ],
+        [
+          22,
+          8
+        ],
+        [
+          22,
+          2
+        ],
+        [
+          13,
+          2
+        ]
+      ],
+      "extra_paths": [
+        [
+          [
+            -1,
+            5
+          ],
+          [
+            19,
+            5
+          ],
+          [
+            19,
+            8
+          ],
+          [
+            22,
+            8
+          ],
+          [
+            22,
+            2
+          ],
+          [
+            13,
+            2
+          ]
+        ]
+      ],
+      "mastery": true,
+      "requires": "nw3",
+      "boss": "behemoth"
+    },
+    {
+      "id": "beacon",
+      "region": "",
+      "ring": 0,
+      "name": "The Beacon",
+      "waves": "finale",
+      "hp_mult": 1.8,
+      "finale": true,
+      "blurb": "Hold the Beacon while all eight cores synchronize.",
+      "path": [
+        [
+          -1,
+          1
+        ],
+        [
+          22,
+          1
+        ],
+        [
+          22,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          22,
+          9
+        ],
+        [
+          22,
+          13
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          1,
+          15
+        ]
+      ]
+    }
+  ]
+}

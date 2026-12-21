@@ -1,0 +1,39 @@
+{
+  "id": "He",
+  "class": "noble",
+  "name": "Floatfin",
+  "rarity": "common",
+  "desc": "Holds a beam and briefly stuns enemies.",
+  "look": {"body": "jelly", "size": 0.9, "legs": 0, "eyes": 3, "horns": 0, "spikes": 2, "tail": false, "hue": -0.114, "pattern": "rings", "glow": true, "motion": "bell", "windup": 0.18, "attack_style": "galaxy_stream", "atlas": "painted/growth-01-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 4, "foot_y": 0.8438, "faces_right": true},
+  "stats": {"damage": 9, "rate": 1, "range": 82},
+  "attack": {"delivery": "beam", "effects": [{"type": "stun", "time": 0.38, "every": 4}]},
+  "active": {"name": "Soft Landing", "desc": "Stun a group for 1.25s and deal 1.5× damage.", "target": "cluster", "cost": 13, "cooldown": 20, "radius": 36, "effects": [{"type": "stun", "time": 1.25}, {"type": "damage", "mult": 1.5}]},
+  "upgrades": [
+    {
+      "name": "Floatfin Attack",
+      "costs": [22, 46, 87, 166],
+      "tiers": [
+        {"name": "Bright Focus", "desc": "Deal 23% more beam damage.", "mods": {"damage": 0.23}},
+        {"name": "Long Glint", "desc": "Stuns last 0.25s longer.", "mods": {"stun.time": 0.25}},
+        {"name": "Expanded Lens", "desc": "Gain 13% attack range.", "mods": {"range": 0.13}},
+        {"name": "Float Lock", "desc": "The beam's stun lasts 0.35s longer and its range increases by 17%.", "mods": {"stun.time": 0.35, "range": 0.17}}
+      ]
+    },
+    {
+      "name": "Soft Landing",
+      "costs": [16, 43, 82, 160],
+      "tiers": [
+        {"name": "First Signal", "desc": "Soft Landing recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Wider Order", "desc": "Soft Landing covers a radius 8 wider.", "mods": {"active.radius": 8}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Follow-up", "desc": "Soft Landing recharges 4s faster. Gain 12% range.", "mods": {"active.cooldown": -4, "range": 0.12}}
+      ]
+    }
+  ],
+  "evolutions": [
+    {"level": 1, "name": "Floatfin", "look": {"atlas": "painted/growth-01-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 4, "foot_y": 0.8438, "faces_right": true}},
+    {"level": 25, "name": "Floatfin Drift", "look": {"size": 0.97, "horns": 1, "pattern": "stripes", "atlas": "painted/growth-01-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 5, "foot_y": 0.8482, "faces_right": true}},
+    {"level": 50, "name": "Floatfin Crown", "look": {"size": 1.04, "spikes": 3, "pattern": "rings", "atlas": "painted/growth-01-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 6, "foot_y": 0.8482, "faces_right": true}},
+    {"level": 75, "name": "Floatfin Tide", "look": {"size": 1.14, "spikes": 5, "horns": 2, "pattern": "rings", "glow": true, "atlas": "painted/growth-01-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 7, "foot_y": 0.8527, "faces_right": true}}
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "Pa",
+  "class": "radioactive",
+  "name": "Thinstreak",
+  "rarity": "rare",
+  "desc": "Fires piercing shards and deals lingering damage.",
+  "look": {"body": "serpent", "size": 0.86, "legs": 0, "eyes": 2, "horns": 1, "spikes": 3, "tail": true, "hue": -0.038, "pattern": "stripes", "glow": true, "motion": "coil", "windup": 0.21, "attack_style": "rose_lance", "atlas": "painted/rare-03-v1.png", "atlas_columns": 3, "atlas_rows": 2, "sprite": 2, "foot_y": 0.8571, "faces_right": true},
+  "stats": {"damage": 12, "rate": 0.85, "range": 97},
+  "attack": {"delivery": "line", "pierce": 4, "speed": 301, "effects": [{"type": "dot", "kind": "rad", "dps": 1.9, "time": 3}]},
+  "active": {"name": "Long Half-life", "desc": "Leave a decay field dealing 7 damage/s for 5s.", "target": "cluster", "cost": 14, "cooldown": 19, "radius": 30, "effects": [{"type": "field", "dps": 7, "radius": 29, "time": 5, "kind": "rad"}]},
+  "upgrades": [
+    {
+      "name": "Thinstreak Attack",
+      "costs": [20, 44, 87, 166],
+      "tiers": [
+        {"name": "Piercing Angle", "desc": "Pierce one additional target.", "mods": {"attack.pierce": 1}},
+        {"name": "Long Burn", "desc": "Damage-over-time effects last 1s longer.", "mods": {"dot.time": 1}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Clear Through", "desc": "Pierce one more target and deal 30% more damage.", "mods": {"attack.pierce": 1, "damage": 0.3}}
+      ]
+    },
+    {
+      "name": "Long Half-life",
+      "costs": [16, 41, 82, 158],
+      "tiers": [
+        {"name": "First Signal", "desc": "Long Half-life recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Wider Order", "desc": "Long Half-life covers a radius 8 wider.", "mods": {"active.radius": 8}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Follow-up", "desc": "Long Half-life recharges 4s faster. Gain 12% range.", "mods": {"active.cooldown": -4, "range": 0.12}}
+      ]
+    }
+  ]
+}

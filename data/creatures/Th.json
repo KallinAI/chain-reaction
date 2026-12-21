@@ -1,0 +1,253 @@
+{
+  "id": "Th",
+  "class": "radioactive",
+  "name": "Embercap",
+  "rarity": "common",
+  "desc": "A mushroom-shelled tortoise. Tosses slow spores that seed lasting radiation gardens.",
+  "look": {
+    "body": "beetle",
+    "size": 1.1,
+    "legs": 4,
+    "spikes": 3,
+    "pattern": "spots",
+    "glow": true,
+    "atlas": "creatures-noble-radioactive-v1.png",
+    "sprite": 4,
+    "motion": "stomp",
+    "attack_style": "ember_spore",
+    "attack_color": "#e5e77a",
+    "windup": 0.34,
+    "attack_reach": 2.5
+  },
+  "stats": {
+    "damage": 4,
+    "rate": 0.6,
+    "range": 88
+  },
+  "attack": {
+    "delivery": "lob",
+    "effects": [
+      {
+        "type": "field",
+        "dps": 4,
+        "time": 4,
+        "radius": 22,
+        "kind": "rad"
+      }
+    ],
+    "speed": 130
+  },
+  "active": {
+    "name": "Spore Garden",
+    "target": "self",
+    "effects": [
+      {
+        "type": "field",
+        "dps": 5,
+        "time": 6,
+        "radius": 68,
+        "kind": "rad"
+      }
+    ],
+    "cost": 14,
+    "cooldown": 24,
+    "desc": "Grow a radius-68 spore garden around itself, dealing 5 damage/s for 6s."
+  },
+  "passives": [],
+  "upgrades": [
+    {
+      "name": "Spore Orchard",
+      "costs": [
+        15,
+        40,
+        85,
+        160
+      ],
+      "tiers": [
+        {
+          "name": "Rich Spores",
+          "desc": "Gardens deal 2 more damage/s.",
+          "mods": {
+            "field.dps": 2
+          }
+        },
+        {
+          "name": "Wide Caps",
+          "desc": "Gardens are 8 wider.",
+          "mods": {
+            "field.radius": 8
+          }
+        },
+        {
+          "name": "Slow Growth",
+          "desc": "Gardens last 2s longer.",
+          "mods": {
+            "field.time": 2
+          }
+        },
+        {
+          "name": "Elder Grove",
+          "desc": "Capstone: gardens deal 2 more damage/s; foes that die in them burst for 12 damage within 26 and leave a 2 damage/s patch.",
+          "mods": {
+            "field.dps": 2
+          },
+          "add_effects": [
+            {
+              "type": "fallout",
+              "damage": 12,
+              "radius": 26,
+              "field_dps": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Moss Walker",
+      "costs": [
+        15,
+        35,
+        80,
+        150
+      ],
+      "tiers": [
+        {
+          "name": "Fungal Blanket",
+          "desc": "Lobs slow foes 20% for 2s.",
+          "mods": {},
+          "add_effects": [
+            {
+              "type": "slow",
+              "amount": 0.2,
+              "time": 2
+            }
+          ]
+        },
+        {
+          "name": "Far Forage",
+          "desc": "+18% range and +20% attack rate.",
+          "mods": {
+            "range": 0.18,
+            "rate": 0.2
+          }
+        },
+        {
+          "name": "Mushroom Ring",
+          "desc": "Spore Garden recharges 5s faster.",
+          "mods": {
+            "active.cooldown": -5
+          }
+        },
+        {
+          "name": "Living Grove",
+          "desc": "Capstone: earns 5 extra Charge each cleared wave; Spore Garden costs 5 less.",
+          "mods": {
+            "active.cost": -5
+          },
+          "add_passives": [
+            {
+              "type": "income",
+              "charge": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evolutions": [
+    {
+      "level": 1,
+      "name": "Embercap",
+      "look": {
+        "atlas": "evolution-radioactive-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 0,
+        "size": 0.968,
+        "foot_y": 0.8214
+      }
+    },
+    {
+      "level": 25,
+      "name": "Mossback",
+      "look": {
+        "atlas": "evolution-radioactive-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 1,
+        "size": 1.056,
+        "foot_y": 0.825
+      }
+    },
+    {
+      "level": 50,
+      "name": "Grovecap",
+      "look": {
+        "atlas": "evolution-radioactive-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 2,
+        "size": 1.1,
+        "foot_y": 0.8321
+      }
+    },
+    {
+      "level": 75,
+      "name": "Elder Grove",
+      "look": {
+        "atlas": "evolution-radioactive-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 3,
+        "size": 1.166,
+        "foot_y": 0.8357
+      }
+    }
+  ],
+  "animation": {
+    "atlas": "attacks/Th-attack-v2.png",
+    "scale": 1.3,
+    "anchors": [
+      0.851,
+      0.815,
+      0.792,
+      0.766
+    ],
+    "emitters": [
+      [
+        0.51,
+        0.36
+      ],
+      [
+        0.49,
+        0.38
+      ],
+      [
+        0.45,
+        0.32
+      ],
+      [
+        0.62,
+        0.46
+      ],
+      [
+        0.66,
+        0.51
+      ],
+      [
+        0.54,
+        0.36
+      ],
+      [
+        0.52,
+        0.36
+      ],
+      [
+        0.51,
+        0.36
+      ]
+    ],
+    "airborne": false,
+    "action": "Mossy tortoise with luminous golden mushrooms growing on its rigid shell. Mushroom stalks bend elastically, caps tilt to expose gills, forelegs brace, neck draws back then extends. Actual stalk and cap movement, not a tilted whole tortoise."
+  }
+}

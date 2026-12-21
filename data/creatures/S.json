@@ -1,0 +1,39 @@
+{
+  "id": "S",
+  "class": "carbon",
+  "name": "Sulfurrow",
+  "rarity": "common",
+  "desc": "Fires piercing shards and hits slowed enemies harder.",
+  "look": {"body": "beetle", "size": 1.07, "legs": 6, "eyes": 2, "horns": 1, "spikes": 0, "tail": false, "hue": 0.152, "pattern": "stripes", "glow": false, "motion": "stomp", "windup": 0.21, "attack_style": "rose_lance", "atlas": "painted/growth-02-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 12, "foot_y": 0.7634, "faces_right": false},
+  "stats": {"damage": 11, "rate": 0.84, "range": 76},
+  "attack": {"delivery": "line", "pierce": 2, "speed": 280, "effects": [{"type": "bonus", "vs": "slowed", "mult": 1.42}]},
+  "active": {"name": "Brittle Trail", "desc": "Slow a group by 45% for 3.4s and deal 1.15× damage.", "target": "cluster", "cost": 11, "cooldown": 19, "radius": 41, "effects": [{"type": "slow", "amount": 0.45, "time": 3.4}, {"type": "damage", "mult": 1.15}]},
+  "upgrades": [
+    {
+      "name": "Sulfurrow Attack",
+      "costs": [20, 44, 87, 166],
+      "tiers": [
+        {"name": "Piercing Angle", "desc": "Pierce one additional target.", "mods": {"attack.pierce": 1}},
+        {"name": "Press the Edge", "desc": "Deal 20 percentage points more damage to favored targets.", "mods": {"bonus.mult": 0.2}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Clear Through", "desc": "Pierce one more target and deal 30% more damage.", "mods": {"attack.pierce": 1, "damage": 0.3}}
+      ]
+    },
+    {
+      "name": "Brittle Trail",
+      "costs": [16, 41, 82, 158],
+      "tiers": [
+        {"name": "First Signal", "desc": "Brittle Trail recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Wider Order", "desc": "Brittle Trail covers a radius 8 wider.", "mods": {"active.radius": 8}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Follow-up", "desc": "Brittle Trail recharges 4s faster. Gain 12% range.", "mods": {"active.cooldown": -4, "range": 0.12}}
+      ]
+    }
+  ],
+  "evolutions": [
+    {"level": 1, "name": "Sulfurrow", "look": {"atlas": "painted/growth-02-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 12, "foot_y": 0.7634, "faces_right": false}},
+    {"level": 25, "name": "Sulfurrow Carapace", "look": {"size": 1.14, "horns": 2, "pattern": "stripes", "atlas": "painted/growth-02-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 13, "foot_y": 0.7679, "faces_right": false}},
+    {"level": 50, "name": "Sulfurrow Plate", "look": {"size": 1.21, "spikes": 3, "pattern": "rings", "atlas": "painted/growth-02-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 14, "foot_y": 0.7589, "faces_right": false}},
+    {"level": 75, "name": "Sulfurrow Bastion", "look": {"size": 1.31, "spikes": 5, "horns": 3, "pattern": "rings", "glow": true, "atlas": "painted/growth-02-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 15, "foot_y": 0.7634, "faces_right": false}}
+  ]
+}

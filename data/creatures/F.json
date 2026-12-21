@@ -1,0 +1,270 @@
+{
+  "id": "F",
+  "class": "halogen",
+  "name": "Vipersprig",
+  "rarity": "uncommon",
+  "desc": "A leafy lime viper. A focused venom beam strips armor continuously and leaves a short acid bite.",
+  "look": {
+    "body": "serpent",
+    "size": 1,
+    "eyes": 2,
+    "tail": true,
+    "horns": 2,
+    "pattern": "stripes",
+    "glow": true,
+    "atlas": "creatures-carbon-halogen-v2.png",
+    "sprite": 5,
+    "motion": "coil",
+    "attack_style": "venom_vine",
+    "attack_color": "#83ef82",
+    "windup": 0.32,
+    "attack_reach": 7.5
+  },
+  "stats": {
+    "damage": 6,
+    "rate": 1,
+    "range": 70
+  },
+  "attack": {
+    "delivery": "beam",
+    "effects": [
+      {
+        "type": "dot",
+        "dps": 3,
+        "time": 2,
+        "kind": "acid"
+      },
+      {
+        "type": "shred",
+        "armor": 0.35
+      }
+    ],
+    "ramp_rate": 0.2,
+    "ramp_max": 1.5
+  },
+  "active": {
+    "name": "Fang Frenzy",
+    "target": "self",
+    "effects": [
+      {
+        "type": "buff",
+        "ramp_full": true,
+        "targets": 1,
+        "damage": 0.35
+      }
+    ],
+    "cost": 15,
+    "cooldown": 23,
+    "duration": 5,
+    "desc": "Immediately reach full beam ramp. For 5s, gain 35% damage and one extra target."
+  },
+  "passives": [],
+  "upgrades": [
+    {
+      "name": "Venom Fangs",
+      "costs": [
+        20,
+        50,
+        95,
+        175
+      ],
+      "tiers": [
+        {
+          "name": "Deep Venom",
+          "desc": "Venom deals 2 more damage/s.",
+          "mods": {
+            "dot.dps": 2
+          }
+        },
+        {
+          "name": "Glass Teeth",
+          "desc": "The beam removes 0.35 more armor.",
+          "mods": {
+            "shred.armor": 0.35
+          }
+        },
+        {
+          "name": "Old Venom",
+          "desc": "Venom stacks once more.",
+          "mods": {
+            "dot.stacks": 1
+          }
+        },
+        {
+          "name": "Worldbite",
+          "desc": "Capstone: the beam ramps one step higher and finishes off non-boss foes below 12% health.",
+          "mods": {
+            "attack.ramp_max": 1
+          },
+          "add_effects": [
+            {
+              "type": "execute",
+              "threshold": 0.12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Verdant Coil",
+      "costs": [
+        20,
+        45,
+        90,
+        170
+      ],
+      "tiers": [
+        {
+          "name": "Patient Gaze",
+          "desc": "Switching targets keeps half the beam's ramp.",
+          "mods": {
+            "attack.keep_ramp": 1
+          }
+        },
+        {
+          "name": "Long Coil",
+          "desc": "+18% range; the beam ramps up 0.2 faster.",
+          "mods": {
+            "range": 0.18,
+            "attack.ramp_rate": 0.2
+          }
+        },
+        {
+          "name": "Double Fang",
+          "desc": "Beams 1 extra target.",
+          "mods": {
+            "targets": 1
+          }
+        },
+        {
+          "name": "Spring Uncoiled",
+          "desc": "Capstone: Fang Frenzy lasts 3s longer and recharges 6s faster; the beam pierces the whole line for 30%.",
+          "mods": {
+            "active.duration": 3,
+            "active.cooldown": -6
+          },
+          "add_effects": [
+            {
+              "type": "lance",
+              "mult": 0.3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evolutions": [
+    {
+      "level": 1,
+      "name": "Vipersprig",
+      "look": {
+        "atlas": "evolution-halogen-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 5,
+        "size": 0.88,
+        "foot_y": 0.7402
+      }
+    },
+    {
+      "level": 25,
+      "name": "Leafcoil",
+      "look": {
+        "atlas": "evolution-halogen-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 6,
+        "size": 0.96,
+        "foot_y": 0.7687
+      }
+    },
+    {
+      "level": 50,
+      "name": "Canopy Cobra",
+      "look": {
+        "atlas": "evolution-halogen-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 7,
+        "size": 1,
+        "foot_y": 0.7865
+      }
+    },
+    {
+      "level": 75,
+      "name": "Briarfang",
+      "look": {
+        "atlas": "evolution-halogen-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 8,
+        "size": 1.06,
+        "foot_y": 0.7865
+      }
+    }
+  ],
+  "animation": {
+    "atlas": "attacks/F-attack-v2.png",
+    "scale": 1.3,
+    "anchors": [
+      0.869,
+      0.847,
+      0.837,
+      0.847
+    ],
+    "emitters": [
+      [
+        0.64,
+        0.59
+      ],
+      [
+        0.65,
+        0.57
+      ],
+      [
+        0.65,
+        0.55
+      ],
+      [
+        0.69,
+        0.59
+      ],
+      [
+        0.68,
+        0.59
+      ],
+      [
+        0.66,
+        0.59
+      ],
+      [
+        0.64,
+        0.62
+      ],
+      [
+        0.64,
+        0.59
+      ]
+    ],
+    "airborne": false,
+    "action": "Coils tighten, hood spreads, jaw hinges open and the neck strikes forward.",
+    "emitter_offsets": [
+      [
+        0,
+        0
+      ],
+      [
+        0.01,
+        -0.015
+      ],
+      [
+        0.065,
+        -0.08
+      ],
+      [
+        0.065,
+        -0.08
+      ]
+    ]
+  }
+}

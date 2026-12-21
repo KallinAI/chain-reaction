@@ -1,0 +1,33 @@
+{
+  "id": "Db",
+  "class": "transition",
+  "name": "Twinrail",
+  "rarity": "rare",
+  "desc": "Sends out chain arcs and strips armor.",
+  "look": {"body": "bird", "size": 1.03, "legs": 2, "eyes": 2, "horns": 1, "spikes": 1, "tail": false, "hue": -0.095, "pattern": "spots", "glow": true, "motion": "flutter", "windup": 0.2, "attack_style": "copper_arc", "atlas": "painted/rare-05-v1.png", "atlas_columns": 3, "atlas_rows": 2, "sprite": 1, "foot_y": 0.8571, "faces_right": true},
+  "stats": {"damage": 12, "rate": 0.88, "range": 86},
+  "attack": {"delivery": "chain", "jumps": 1, "jump_range": 51, "falloff": 0.55, "targets": 2, "effects": [{"type": "shred", "armor": 1, "every": 2}]},
+  "active": {"name": "Fork Crossing", "desc": "Gain two chain jumps and 20% attack speed for 4.5s.", "target": "self", "cost": 12, "cooldown": 18, "duration": 4.5, "effects": [{"type": "buff", "jumps": 2, "rate": 0.2}]},
+  "upgrades": [
+    {
+      "name": "Twinrail Attack",
+      "costs": [18, 42, 87, 166],
+      "tiers": [
+        {"name": "Open Circuit", "desc": "Gain one chain jump.", "mods": {"attack.jumps": 1}},
+        {"name": "Deep Cut", "desc": "Each armor-stripping hit removes 0.75 more armor.", "mods": {"shred.armor": 0.75}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Rail Splitter", "desc": "Gain one chain jump plus one additional initial arc.", "mods": {"attack.jumps": 1, "targets": 1}}
+      ]
+    },
+    {
+      "name": "Fork Crossing",
+      "costs": [16, 39, 82, 156],
+      "tiers": [
+        {"name": "First Signal", "desc": "Fork Crossing recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Ready Signal", "desc": "Fork Crossing costs 3 less Charge.", "mods": {"active.cost": -3}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Hold the Signal", "desc": "Fork Crossing recharges 4s faster. Gain 20% base damage.", "mods": {"active.cooldown": -4, "damage": 0.2}}
+      ]
+    }
+  ]
+}

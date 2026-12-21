@@ -1,0 +1,250 @@
+{
+  "id": "Au",
+  "class": "transition",
+  "name": "Auricrow",
+  "rarity": "uncommon",
+  "desc": "A raven with living gold feathers. Critical sparks and extra Charge reward finishing blows.",
+  "look": {
+    "body": "bird",
+    "size": 0.95,
+    "legs": 2,
+    "tail": true,
+    "hue": -0.08,
+    "pattern": "spots",
+    "glow": true,
+    "atlas": "creatures-transition-metalloid-v1.png",
+    "sprite": 3,
+    "motion": "flutter",
+    "attack_style": "gold_plume",
+    "attack_color": "#ffdd64",
+    "windup": 0.24,
+    "attack_reach": 5
+  },
+  "stats": {
+    "damage": 10,
+    "rate": 1.1,
+    "range": 92,
+    "crit": 0.1,
+    "crit_mult": 2.5
+  },
+  "attack": {
+    "delivery": "bolt",
+    "effects": [
+      {
+        "type": "charge_on_kill",
+        "amount": 1
+      }
+    ],
+    "speed": 320,
+    "targeting": "weak"
+  },
+  "active": {
+    "name": "Golden Hour",
+    "target": "self",
+    "effects": [
+      {
+        "type": "buff",
+        "damage": 0.6,
+        "rate": 0.6
+      }
+    ],
+    "cost": 16,
+    "cooldown": 24,
+    "duration": 6,
+    "desc": "For 6s, gain 60% damage and attack 60% faster."
+  },
+  "passives": [],
+  "upgrades": [
+    {
+      "name": "Gilded Talons",
+      "costs": [
+        20,
+        50,
+        95,
+        175
+      ],
+      "tiers": [
+        {
+          "name": "Keen Beak",
+          "desc": "+10% critical hit chance.",
+          "mods": {
+            "crit": 0.1
+          }
+        },
+        {
+          "name": "Treasure Hunter",
+          "desc": "Kills give 1 more Charge.",
+          "mods": {
+            "charge_on_kill.amount": 1
+          }
+        },
+        {
+          "name": "Gold Edge",
+          "desc": "Critical hits deal +0.75x.",
+          "mods": {
+            "crit_mult": 0.75
+          }
+        },
+        {
+          "name": "Midas Touch",
+          "desc": "Capstone: +20% damage; finishes off non-boss foes below 12% health.",
+          "mods": {
+            "damage": 0.2
+          },
+          "add_effects": [
+            {
+              "type": "execute",
+              "threshold": 0.12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fortune Wings",
+      "costs": [
+        15,
+        40,
+        90,
+        165
+      ],
+      "tiers": [
+        {
+          "name": "Nest Egg",
+          "desc": "Earns 4 extra Charge each cleared wave.",
+          "mods": {},
+          "add_passives": [
+            {
+              "type": "income",
+              "charge": 4
+            }
+          ]
+        },
+        {
+          "name": "Bright Horizon",
+          "desc": "+15% range and +15% attack rate.",
+          "mods": {
+            "range": 0.15,
+            "rate": 0.15
+          }
+        },
+        {
+          "name": "Golden Wake",
+          "desc": "Hits make foes take 10% more damage for 3s.",
+          "mods": {},
+          "add_effects": [
+            {
+              "type": "mark",
+              "amount": 0.1,
+              "time": 3
+            }
+          ]
+        },
+        {
+          "name": "Golden Flock",
+          "desc": "Capstone: +1 target; Golden Hour lasts 3s longer.",
+          "mods": {
+            "targets": 1,
+            "active.duration": 3
+          }
+        }
+      ]
+    }
+  ],
+  "evolutions": [
+    {
+      "level": 1,
+      "name": "Auricrow",
+      "look": {
+        "atlas": "evolution-transition-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 15,
+        "size": 0.836,
+        "foot_y": 0.6107
+      }
+    },
+    {
+      "level": 25,
+      "name": "Giltfeather",
+      "look": {
+        "atlas": "evolution-transition-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 16,
+        "size": 0.912,
+        "foot_y": 0.6107
+      }
+    },
+    {
+      "level": 50,
+      "name": "Goldcrest",
+      "look": {
+        "atlas": "evolution-transition-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 17,
+        "size": 0.95,
+        "foot_y": 0.6036
+      }
+    },
+    {
+      "level": 75,
+      "name": "Sunraven",
+      "look": {
+        "atlas": "evolution-transition-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 18,
+        "size": 1.007,
+        "foot_y": 0.6107
+      }
+    }
+  ],
+  "animation": {
+    "atlas": "attacks/Au-attack-v2.png",
+    "scale": 1.3,
+    "anchors": [
+      0.869,
+      0.856,
+      0.787,
+      0.73
+    ],
+    "emitters": [
+      [
+        0.6,
+        0.64
+      ],
+      [
+        0.61,
+        0.59
+      ],
+      [
+        0.65,
+        0.34
+      ],
+      [
+        0.74,
+        0.69
+      ],
+      [
+        0.76,
+        0.74
+      ],
+      [
+        0.65,
+        0.63
+      ],
+      [
+        0.61,
+        0.65
+      ],
+      [
+        0.6,
+        0.64
+      ]
+    ],
+    "airborne": false,
+    "action": "Dark raven with living gold feathers and cyan eyes. Right wing unfolds at shoulder/elbow, golden primaries fan, neck dips then beak opens, tail feathers splay. Distinct from a symmetric owl wingbeat: one wing flings its golden plumage forward."
+  }
+}

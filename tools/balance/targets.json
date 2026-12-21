@@ -1,0 +1,13 @@
+{
+  "positions": "tools/balance/positions.json",
+  "seeds": {"natural": 8, "modifiers": 3, "counters": 4},
+  "swing_max": 20,
+  "stage_win_min": 80,
+  "stage_win_except": {
+    "nw1": "The bot leaks from wave 1 and loses every seed with a level 1 squad that a player won this stage with on the same waves, so its result here measures the bot, not the stage.",
+    "nw1b": "The bot loses every seed with the same squad a level higher; excluded with nw1 until the bot plays that squad properly."
+  },
+  "modifier_win_change_max": 10,
+  "modifier_core_change_max": 15,
+  "counter_win_gain_max": 20
+}

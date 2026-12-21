@@ -1,0 +1,39 @@
+{
+  "id": "Zn",
+  "class": "transition",
+  "name": "Flakejaw",
+  "rarity": "common",
+  "desc": "Sends out pulses and strips armor.",
+  "look": {"body": "beetle", "size": 0.93, "legs": 6, "eyes": 2, "horns": 0, "spikes": 2, "tail": true, "hue": 0.095, "pattern": "spots", "glow": false, "motion": "stomp", "windup": 0.19, "attack_style": "chalk_tide", "atlas": "painted/growth-04-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 8, "foot_y": 0.75, "faces_right": true},
+  "stats": {"damage": 8, "rate": 0.92, "range": 60},
+  "attack": {"delivery": "pulse", "effects": [{"type": "shred", "armor": 0.75}]},
+  "active": {"name": "Peeling Ring", "desc": "Strip 3 armor from all enemies in range, then deal 1.1× damage.", "target": "all_in_range", "cost": 13, "cooldown": 18, "effects": [{"type": "shred", "armor": 3.0}, {"type": "damage", "mult": 1.1}]},
+  "upgrades": [
+    {
+      "name": "Flakejaw Attack",
+      "costs": [18, 42, 87, 166],
+      "tiers": [
+        {"name": "Widen Ring", "desc": "Gain 14% pulse range.", "mods": {"range": 0.14}},
+        {"name": "Deep Cut", "desc": "Each armor-stripping hit removes 0.75 more armor.", "mods": {"shred.armor": 0.75}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Echo Ring", "desc": "Deal 25% more damage. Every third pulse deals an extra burst within 35.", "mods": {"damage": 0.25}, "add_effects": [{"type": "nova", "radius": 35, "mult": 0.6, "every": 3}]}
+      ]
+    },
+    {
+      "name": "Peeling Ring",
+      "costs": [16, 39, 82, 156],
+      "tiers": [
+        {"name": "First Signal", "desc": "Peeling Ring recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Wider Sweep", "desc": "Gain 13% range for attacks and the active.", "mods": {"range": 0.13}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Abrasive Ring", "desc": "Each hit strips 1.25 more armor. Peeling Ring recharges 4s faster.", "mods": {"shred.armor": 1.25, "active.cooldown": -4}}
+      ]
+    }
+  ],
+  "evolutions": [
+    {"level": 1, "name": "Flakejaw", "look": {"atlas": "painted/growth-04-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 8, "foot_y": 0.75, "faces_right": true}},
+    {"level": 25, "name": "Flakejaw Carapace", "look": {"size": 1.0, "horns": 1, "pattern": "stripes", "atlas": "painted/growth-04-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 9, "foot_y": 0.7411, "faces_right": true}},
+    {"level": 50, "name": "Flakejaw Plate", "look": {"size": 1.07, "spikes": 3, "pattern": "rings", "atlas": "painted/growth-04-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 10, "foot_y": 0.7455, "faces_right": true}},
+    {"level": 75, "name": "Flakejaw Bastion", "look": {"size": 1.17, "spikes": 5, "horns": 2, "pattern": "rings", "glow": true, "atlas": "painted/growth-04-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 11, "foot_y": 0.7455, "faces_right": true}}
+  ]
+}

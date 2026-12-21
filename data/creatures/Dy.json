@@ -1,0 +1,39 @@
+{
+  "id": "Dy",
+  "class": "transition",
+  "name": "Dynamoose",
+  "rarity": "uncommon",
+  "desc": "Fires bolts and hits elites harder.",
+  "look": {"body": "crawler", "size": 0.93, "legs": 4, "eyes": 2, "horns": 0, "spikes": 2, "tail": true, "hue": 0.133, "pattern": "spots", "glow": false, "motion": "pounce", "windup": 0.19, "attack_style": "iron_scale", "atlas": "painted/growth-10-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 4, "foot_y": 0.7812, "faces_right": true},
+  "stats": {"damage": 14, "rate": 0.95, "range": 82},
+  "attack": {"delivery": "bolt", "speed": 200, "targeting": "strong", "effects": [{"type": "bonus", "vs": "elite", "mult": 1.6}]},
+  "active": {"name": "Heavy Target", "desc": "Strike the strongest foe in range for 3.4× damage.", "target": "strongest", "cost": 13, "cooldown": 19, "effects": [{"type": "damage", "mult": 3.4}]},
+  "upgrades": [
+    {
+      "name": "Dynamoose Attack",
+      "costs": [18, 42, 87, 166],
+      "tiers": [
+        {"name": "Forward Aim", "desc": "Gain 14% range.", "mods": {"range": 0.14}},
+        {"name": "Press the Edge", "desc": "Deal 20 percentage points more damage to favored targets.", "mods": {"bonus.mult": 0.2}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Finishing Signal", "desc": "Deal 28% more damage. Hits briefly mark their target.", "mods": {"damage": 0.28}, "add_effects": [{"type": "mark", "amount": 0.14, "time": 1.7}]}
+      ]
+    },
+    {
+      "name": "Heavy Target",
+      "costs": [16, 39, 82, 156],
+      "tiers": [
+        {"name": "First Signal", "desc": "Heavy Target recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Aim Assist", "desc": "Gain 15% range to reach more targets.", "mods": {"range": 0.15}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Second Order", "desc": "Heavy Target recharges 4s faster. Gain 20% damage.", "mods": {"active.cooldown": -4, "damage": 0.2}}
+      ]
+    }
+  ],
+  "evolutions": [
+    {"level": 1, "name": "Dynamoose", "look": {"atlas": "painted/growth-10-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 4, "foot_y": 0.7812, "faces_right": true}},
+    {"level": 25, "name": "Dynamoose Stride", "look": {"size": 1.0, "horns": 1, "pattern": "stripes", "atlas": "painted/growth-10-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 5, "foot_y": 0.7902, "faces_right": true}},
+    {"level": 50, "name": "Dynamoose Mantle", "look": {"size": 1.07, "spikes": 3, "pattern": "rings", "atlas": "painted/growth-10-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 6, "foot_y": 0.7991, "faces_right": true}},
+    {"level": 75, "name": "Dynamoose Prowler", "look": {"size": 1.17, "spikes": 5, "horns": 2, "pattern": "rings", "glow": true, "atlas": "painted/growth-10-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 7, "foot_y": 0.8214, "faces_right": true}}
+  ]
+}

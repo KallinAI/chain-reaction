@@ -1,0 +1,39 @@
+{
+  "id": "Te",
+  "class": "metalloid",
+  "name": "Signalspindle",
+  "rarity": "uncommon",
+  "desc": "Fires bolts and marks enemies for allied follow-up.",
+  "look": {"body": "crystal", "size": 1.07, "legs": 0, "eyes": 1, "horns": 0, "spikes": 0, "tail": false, "hue": -0.133, "pattern": "stripes", "glow": true, "motion": "weave", "windup": 0.17, "attack_style": "iron_scale", "atlas": "painted/growth-08-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 0, "foot_y": 0.7991, "faces_right": false},
+  "stats": {"damage": 9, "rate": 1.05, "range": 83},
+  "attack": {"delivery": "bolt", "speed": 272, "effects": [{"type": "mark", "amount": 0.14, "time": 2.5}]},
+  "active": {"name": "Widen Signal", "desc": "Mark a group for 4s. Marked enemies take 25% more damage.", "target": "cluster", "cost": 11, "cooldown": 20, "radius": 35, "effects": [{"type": "mark", "amount": 0.25, "time": 4.0}]},
+  "upgrades": [
+    {
+      "name": "Signalspindle Attack",
+      "costs": [20, 44, 87, 166],
+      "tiers": [
+        {"name": "Forward Aim", "desc": "Gain 14% range.", "mods": {"range": 0.14}},
+        {"name": "Clear Mark", "desc": "Mark effects last 1s longer.", "mods": {"mark.time": 1}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Finishing Signal", "desc": "Deal 28% more damage. Hits briefly mark their target.", "mods": {"damage": 0.28}, "add_effects": [{"type": "mark", "amount": 0.14, "time": 1.7}]}
+      ]
+    },
+    {
+      "name": "Widen Signal",
+      "costs": [16, 41, 82, 158],
+      "tiers": [
+        {"name": "First Signal", "desc": "Widen Signal recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Wider Order", "desc": "Widen Signal covers a radius 8 wider.", "mods": {"active.radius": 8}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Follow-up", "desc": "Widen Signal recharges 4s faster. Gain 12% range.", "mods": {"active.cooldown": -4, "range": 0.12}}
+      ]
+    }
+  ],
+  "evolutions": [
+    {"level": 1, "name": "Signalspindle", "look": {"atlas": "painted/growth-08-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 0, "foot_y": 0.7991, "faces_right": false}},
+    {"level": 25, "name": "Signalspindle Facet", "look": {"size": 1.14, "horns": 1, "pattern": "stripes", "atlas": "painted/growth-08-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 1, "foot_y": 0.7723, "faces_right": false}},
+    {"level": 50, "name": "Signalspindle Spire", "look": {"size": 1.21, "spikes": 3, "pattern": "rings", "atlas": "painted/growth-08-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 2, "foot_y": 0.8259, "faces_right": false}},
+    {"level": 75, "name": "Signalspindle Monolith", "look": {"size": 1.31, "spikes": 5, "horns": 2, "pattern": "rings", "glow": true, "atlas": "painted/growth-08-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 3, "foot_y": 0.7946, "faces_right": false}}
+  ]
+}

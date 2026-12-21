@@ -1,0 +1,259 @@
+{
+  "id": "Br",
+  "class": "halogen",
+  "name": "Bogpuffer",
+  "rarity": "uncommon",
+  "desc": "A floating fern-spined puffer. Brine lobs leave slowing acid pools where crowds will walk.",
+  "look": {
+    "body": "orb",
+    "size": 1.1,
+    "eyes": 2,
+    "spikes": 6,
+    "pattern": "spots",
+    "atlas": "creatures-carbon-halogen-v2.png",
+    "sprite": 6,
+    "motion": "spit",
+    "attack_style": "bog_bubble",
+    "attack_color": "#c2d36d",
+    "windup": 0.3,
+    "attack_reach": 3
+  },
+  "stats": {
+    "damage": 8,
+    "rate": 0.6,
+    "range": 88
+  },
+  "attack": {
+    "delivery": "lob",
+    "effects": [
+      {
+        "type": "field",
+        "dps": 4,
+        "time": 3,
+        "radius": 20,
+        "kind": "acid"
+      },
+      {
+        "type": "slow",
+        "amount": 0.2,
+        "time": 1.5
+      }
+    ],
+    "speed": 145
+  },
+  "active": {
+    "name": "Bog Breath",
+    "target": "cluster",
+    "effects": [
+      {
+        "type": "field",
+        "dps": 9,
+        "time": 5,
+        "radius": 36,
+        "kind": "acid"
+      },
+      {
+        "type": "slow",
+        "amount": 0.4,
+        "time": 3
+      }
+    ],
+    "cost": 16,
+    "cooldown": 24,
+    "radius": 36,
+    "desc": "Flood a radius-36 pack: 9 damage/s for 5s and a 40% slow for 3s."
+  },
+  "passives": [],
+  "upgrades": [
+    {
+      "name": "Deep Bog",
+      "costs": [
+        15,
+        40,
+        85,
+        160
+      ],
+      "tiers": [
+        {
+          "name": "Sour Bubbles",
+          "desc": "Pools deal 2 more damage/s.",
+          "mods": {
+            "field.dps": 2
+          }
+        },
+        {
+          "name": "Broad Puddles",
+          "desc": "Pools are 7 wider.",
+          "mods": {
+            "field.radius": 7
+          }
+        },
+        {
+          "name": "Old Brine",
+          "desc": "Pools last 2s longer.",
+          "mods": {
+            "field.time": 2
+          }
+        },
+        {
+          "name": "Drowned Garden",
+          "desc": "Capstone: pools deal 3 more damage/s; foes that die in them burst for 8 damage within 22 and leave a 2 damage/s pool.",
+          "mods": {
+            "field.dps": 3
+          },
+          "add_effects": [
+            {
+              "type": "fallout",
+              "damage": 8,
+              "radius": 22,
+              "field_dps": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fernspines",
+      "costs": [
+        20,
+        45,
+        90,
+        160
+      ],
+      "tiers": [
+        {
+          "name": "Entangling Ferns",
+          "desc": "Its slow is 20% stronger.",
+          "mods": {
+            "slow.amount": 0.2
+          }
+        },
+        {
+          "name": "High Float",
+          "desc": "+18% range; lobs fly 30% faster.",
+          "mods": {
+            "range": 0.18,
+            "speed": 0.3
+          }
+        },
+        {
+          "name": "Thorn Spit",
+          "desc": "Lobs sting: 3 damage/s for 3s.",
+          "mods": {},
+          "add_effects": [
+            {
+              "type": "dot",
+              "dps": 3,
+              "time": 3,
+              "kind": "acid"
+            }
+          ]
+        },
+        {
+          "name": "Endless Marsh",
+          "desc": "Capstone: Bog Breath recharges 8s faster and floods a 12 wider pack.",
+          "mods": {
+            "active.cooldown": -8,
+            "active.radius": 12
+          }
+        }
+      ]
+    }
+  ],
+  "evolutions": [
+    {
+      "level": 1,
+      "name": "Bogpuffer",
+      "look": {
+        "atlas": "evolution-halogen-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 10,
+        "size": 0.968,
+        "foot_y": 0.5943
+      }
+    },
+    {
+      "level": 25,
+      "name": "Fernpuff",
+      "look": {
+        "atlas": "evolution-halogen-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 11,
+        "size": 1.056,
+        "foot_y": 0.637
+      }
+    },
+    {
+      "level": 50,
+      "name": "Marshcrown",
+      "look": {
+        "atlas": "evolution-halogen-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 12,
+        "size": 1.1,
+        "foot_y": 0.669
+      }
+    },
+    {
+      "level": 75,
+      "name": "Bog Canopy",
+      "look": {
+        "atlas": "evolution-halogen-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 13,
+        "size": 1.166,
+        "foot_y": 0.6904
+      }
+    }
+  ],
+  "animation": {
+    "atlas": "attacks/Br-attack-v2.png",
+    "scale": 1.3,
+    "anchors": [
+      0.83,
+      0.83,
+      0.83,
+      0.83
+    ],
+    "emitters": [
+      [
+        0.6,
+        0.61
+      ],
+      [
+        0.6,
+        0.62
+      ],
+      [
+        0.61,
+        0.58
+      ],
+      [
+        0.62,
+        0.59
+      ],
+      [
+        0.63,
+        0.63
+      ],
+      [
+        0.61,
+        0.61
+      ],
+      [
+        0.6,
+        0.61
+      ],
+      [
+        0.6,
+        0.61
+      ]
+    ],
+    "airborne": true,
+    "action": "Olive fern-spined floating pufferfish, green side fins, little mouth and tail. Individual fins hinge, tail flicks, lips form a round open nozzle and spines raise at roots while the belly inflates, then contracts."
+  }
+}

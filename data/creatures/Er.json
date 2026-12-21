@@ -1,0 +1,40 @@
+{
+  "id": "Er",
+  "class": "metalloid",
+  "name": "Fiberfin",
+  "rarity": "uncommon",
+  "desc": "Fires piercing shards and slows enemies. Extends allies' range.",
+  "look": {"body": "serpent", "size": 1.0, "legs": 0, "eyes": 2, "horns": 2, "spikes": 0, "tail": true, "hue": -0.152, "pattern": "rings", "glow": false, "motion": "coil", "windup": 0.18, "attack_style": "rose_lance", "atlas": "painted/growth-10-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 12, "foot_y": 0.8393, "faces_right": true},
+  "stats": {"damage": 9, "rate": 0.98, "range": 92},
+  "attack": {"delivery": "line", "pierce": 2, "speed": 308, "effects": [{"type": "slow", "amount": 0.16, "time": 1.4}]},
+  "active": {"name": "Glass Ribbon", "desc": "Amplify this creature's support aura by 25% for 5s.", "target": "self", "cost": 11, "cooldown": 21, "duration": 5, "effects": [{"type": "buff", "aura": 0.25}]},
+  "passives": [{"type": "aura", "radius": 73, "range": 0.14}],
+  "upgrades": [
+    {
+      "name": "Fiberfin Attack",
+      "costs": [22, 46, 87, 166],
+      "tiers": [
+        {"name": "Piercing Angle", "desc": "Pierce one additional target.", "mods": {"attack.pierce": 1}},
+        {"name": "Deep Chill", "desc": "Slow effects last 0.8s longer.", "mods": {"slow.time": 0.8}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Clear Through", "desc": "Pierce one more target and deal 30% more damage.", "mods": {"attack.pierce": 1, "damage": 0.3}}
+      ]
+    },
+    {
+      "name": "Glass Ribbon",
+      "costs": [16, 43, 82, 160],
+      "tiers": [
+        {"name": "First Signal", "desc": "Glass Ribbon recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Ready Signal", "desc": "Glass Ribbon costs 3 less Charge.", "mods": {"active.cost": -3}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Hold the Signal", "desc": "Glass Ribbon recharges 4s faster. Gain 20% base damage.", "mods": {"active.cooldown": -4, "damage": 0.2}}
+      ]
+    }
+  ],
+  "evolutions": [
+    {"level": 1, "name": "Fiberfin", "look": {"atlas": "painted/growth-10-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 12, "foot_y": 0.8393, "faces_right": true}},
+    {"level": 25, "name": "Fiberfin Coil", "look": {"size": 1.07, "horns": 3, "pattern": "stripes", "atlas": "painted/growth-10-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 13, "foot_y": 0.8259, "faces_right": true}},
+    {"level": 50, "name": "Fiberfin Crest", "look": {"size": 1.14, "spikes": 3, "pattern": "rings", "atlas": "painted/growth-10-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 14, "foot_y": 0.8527, "faces_right": true}},
+    {"level": 75, "name": "Fiberfin Wyrm", "look": {"size": 1.24, "spikes": 5, "horns": 3, "pattern": "rings", "glow": true, "atlas": "painted/growth-10-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 15, "foot_y": 0.8527, "faces_right": true}}
+  ]
+}

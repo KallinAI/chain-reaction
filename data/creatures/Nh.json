@@ -1,0 +1,33 @@
+{
+  "id": "Nh",
+  "class": "transition",
+  "name": "Backflash",
+  "rarity": "rare",
+  "desc": "Fires piercing shards and scatters smaller blasts around its impact.",
+  "look": {"body": "serpent", "size": 1.0, "legs": 0, "eyes": 2, "horns": 2, "spikes": 1, "tail": true, "hue": 0.057, "pattern": "rings", "glow": true, "motion": "coil", "windup": 0.23, "attack_style": "rose_lance", "atlas": "painted/rare-06-v1.png", "atlas_columns": 3, "atlas_rows": 2, "sprite": 2, "foot_y": 0.7857, "faces_right": true},
+  "stats": {"damage": 16, "rate": 0.78, "range": 93, "armor_pierce": true},
+  "attack": {"delivery": "line", "pierce": 2, "speed": 287, "effects": [{"type": "cluster", "count": 2, "mult": 0.32, "every": 2}]},
+  "active": {"name": "Return Stroke", "desc": "Fire eight piercing shards outward at 80% damage each.", "target": "self", "cost": 12, "cooldown": 21, "effects": [{"type": "shards", "count": 8, "mult": 0.8, "pierce": 3}]},
+  "upgrades": [
+    {
+      "name": "Backflash Attack",
+      "costs": [22, 46, 87, 166],
+      "tiers": [
+        {"name": "Piercing Angle", "desc": "Pierce one additional target.", "mods": {"attack.pierce": 1}},
+        {"name": "Dense Fragments", "desc": "Add one blast to each cluster.", "mods": {"cluster.count": 1}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Clear Through", "desc": "Pierce one more target and deal 30% more damage.", "mods": {"attack.pierce": 1, "damage": 0.3}}
+      ]
+    },
+    {
+      "name": "Return Stroke",
+      "costs": [16, 43, 82, 160],
+      "tiers": [
+        {"name": "First Signal", "desc": "Return Stroke recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Ready Signal", "desc": "Return Stroke costs 3 less Charge.", "mods": {"active.cost": -3}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Hold the Signal", "desc": "Return Stroke recharges 4s faster. Gain 20% base damage.", "mods": {"active.cooldown": -4, "damage": 0.2}}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "Rf",
+  "class": "transition",
+  "name": "Railshear",
+  "rarity": "rare",
+  "desc": "Holds a beam and strips armor and hits armored enemies harder.",
+  "look": {"body": "serpent", "size": 1.0, "legs": 0, "eyes": 2, "horns": 2, "spikes": 0, "tail": true, "hue": -0.114, "pattern": "rings", "glow": true, "motion": "coil", "windup": 0.18, "attack_style": "galaxy_stream", "atlas": "painted/rare-05-v1.png", "atlas_columns": 3, "atlas_rows": 2, "sprite": 0, "foot_y": 0.8036, "faces_right": true},
+  "stats": {"damage": 13, "rate": 1, "range": 88, "armor_pierce": true},
+  "attack": {"delivery": "beam", "effects": [{"type": "shred", "armor": 0.65}, {"type": "bonus", "vs": "armored", "mult": 1.35}]},
+  "active": {"name": "Shear Flush", "desc": "Strip 3 armor from all enemies in range, then deal 1.1× damage.", "target": "all_in_range", "cost": 11, "cooldown": 22, "effects": [{"type": "shred", "armor": 3.0}, {"type": "damage", "mult": 1.1}]},
+  "upgrades": [
+    {
+      "name": "Railshear Attack",
+      "costs": [22, 46, 87, 166],
+      "tiers": [
+        {"name": "Bright Focus", "desc": "Deal 23% more beam damage.", "mods": {"damage": 0.23}},
+        {"name": "Deep Cut", "desc": "Each armor-stripping hit removes 0.75 more armor.", "mods": {"shred.armor": 0.75}},
+        {"name": "Expanded Lens", "desc": "Gain 13% attack range.", "mods": {"range": 0.13}},
+        {"name": "Split Light", "desc": "Deal 20% more damage. The beam also damages enemies along its line of fire.", "mods": {"damage": 0.2}, "add_effects": [{"type": "lance", "mult": 0.28}]}
+      ]
+    },
+    {
+      "name": "Shear Flush",
+      "costs": [16, 43, 82, 160],
+      "tiers": [
+        {"name": "First Signal", "desc": "Shear Flush recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Wider Sweep", "desc": "Gain 13% range for attacks and the active.", "mods": {"range": 0.13}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Open the Lane", "desc": "Shear Flush recharges 4s faster. Hits strip 0.75 armor.", "mods": {"active.cooldown": -4}, "add_effects": [{"type": "shred", "armor": 0.75}]}
+      ]
+    }
+  ]
+}

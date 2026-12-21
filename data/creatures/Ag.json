@@ -1,0 +1,39 @@
+{
+  "id": "Ag",
+  "class": "transition",
+  "name": "Silverswift",
+  "rarity": "uncommon",
+  "desc": "Fires piercing shards and hits marked enemies harder.",
+  "look": {"body": "bird", "size": 0.9, "legs": 2, "eyes": 2, "horns": 1, "spikes": 3, "tail": false, "hue": 0.095, "pattern": "rings", "glow": false, "motion": "flutter", "windup": 0.18, "attack_style": "rose_lance", "atlas": "painted/growth-07-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 0, "foot_y": 0.8393, "faces_right": false},
+  "stats": {"damage": 13, "rate": 0.98, "range": 95},
+  "attack": {"delivery": "line", "pierce": 2, "speed": 329, "effects": [{"type": "bonus", "vs": "marked", "mult": 1.55}]},
+  "active": {"name": "Silver Thread", "desc": "Fire eight piercing shards outward at 80% damage each.", "target": "self", "cost": 14, "cooldown": 20, "effects": [{"type": "shards", "count": 8, "mult": 0.8, "pierce": 3}]},
+  "upgrades": [
+    {
+      "name": "Silverswift Attack",
+      "costs": [22, 46, 87, 166],
+      "tiers": [
+        {"name": "Piercing Angle", "desc": "Pierce one additional target.", "mods": {"attack.pierce": 1}},
+        {"name": "Press the Edge", "desc": "Deal 20 percentage points more damage to favored targets.", "mods": {"bonus.mult": 0.2}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Clear Through", "desc": "Pierce one more target and deal 30% more damage.", "mods": {"attack.pierce": 1, "damage": 0.3}}
+      ]
+    },
+    {
+      "name": "Silver Thread",
+      "costs": [16, 43, 82, 160],
+      "tiers": [
+        {"name": "First Signal", "desc": "Silver Thread recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Ready Signal", "desc": "Silver Thread costs 3 less Charge.", "mods": {"active.cost": -3}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Hold the Signal", "desc": "Silver Thread recharges 4s faster. Gain 20% base damage.", "mods": {"active.cooldown": -4, "damage": 0.2}}
+      ]
+    }
+  ],
+  "evolutions": [
+    {"level": 1, "name": "Silverswift", "look": {"atlas": "painted/growth-07-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 0, "foot_y": 0.8393, "faces_right": false}},
+    {"level": 25, "name": "Silverswift Fledge", "look": {"size": 0.97, "horns": 2, "pattern": "stripes", "atlas": "painted/growth-07-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 1, "foot_y": 0.817, "faces_right": false}},
+    {"level": 50, "name": "Silverswift Pinion", "look": {"size": 1.04, "spikes": 3, "pattern": "rings", "atlas": "painted/growth-07-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 2, "foot_y": 0.8393, "faces_right": false}},
+    {"level": 75, "name": "Silverswift Soar", "look": {"size": 1.14, "spikes": 5, "horns": 3, "pattern": "rings", "glow": true, "atlas": "painted/growth-07-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 3, "foot_y": 0.8438, "faces_right": false}}
+  ]
+}

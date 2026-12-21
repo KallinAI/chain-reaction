@@ -1,0 +1,254 @@
+{
+  "id": "Ba",
+  "class": "alkaline",
+  "name": "Bellroot",
+  "rarity": "uncommon",
+  "desc": "A flower-eared giant with a bell in its chest. Slow lobs build to a crowd-stopping roar.",
+  "look": {
+    "body": "blob",
+    "size": 1.25,
+    "legs": 4,
+    "horns": 2,
+    "tail": true,
+    "pattern": "stripes",
+    "atlas": "creatures-alkali-alkaline-v1.png",
+    "sprite": 7,
+    "motion": "bell",
+    "attack_style": "bell_bloom",
+    "attack_color": "#e5f49c",
+    "windup": 0.36,
+    "attack_reach": 3
+  },
+  "stats": {
+    "damage": 18,
+    "rate": 0.5,
+    "range": 84
+  },
+  "attack": {
+    "delivery": "lob",
+    "effects": [
+      {
+        "type": "splash",
+        "radius": 24,
+        "mult": 0.35
+      },
+      {
+        "type": "stun",
+        "time": 0.35,
+        "every": 3
+      }
+    ],
+    "speed": 135
+  },
+  "active": {
+    "name": "Resonant Roar",
+    "target": "cluster",
+    "effects": [
+      {
+        "type": "damage",
+        "mult": 2.5
+      },
+      {
+        "type": "stun",
+        "time": 1.6
+      }
+    ],
+    "cost": 18,
+    "cooldown": 28,
+    "radius": 32,
+    "desc": "Roar at a radius-32 pack for 2.5x damage and a 1.6s stun."
+  },
+  "passives": [],
+  "upgrades": [
+    {
+      "name": "Bellflower",
+      "costs": [
+        20,
+        50,
+        100,
+        180
+      ],
+      "tiers": [
+        {
+          "name": "Petal Echo",
+          "desc": "The splash grows: +10 radius and +10% splash damage.",
+          "mods": {
+            "splash.radius": 10,
+            "splash.mult": 0.1
+          }
+        },
+        {
+          "name": "Ringing Ears",
+          "desc": "Its stuns last 0.25s longer.",
+          "mods": {
+            "stun.time": 0.25
+          }
+        },
+        {
+          "name": "Deep Chime",
+          "desc": "Stuns every 2nd lob instead of every 3rd.",
+          "mods": {
+            "stun.every": -1
+          }
+        },
+        {
+          "name": "Cathedral",
+          "desc": "Capstone: splash deals 35% more, and hits make foes take 20% more damage for 3s.",
+          "mods": {
+            "splash.mult": 0.35
+          },
+          "add_effects": [
+            {
+              "type": "mark",
+              "amount": 0.2,
+              "time": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rootsong",
+      "costs": [
+        20,
+        45,
+        90,
+        170
+      ],
+      "tiers": [
+        {
+          "name": "Restful Shade",
+          "desc": "Gains a support aura: allies within 84 get +10% range.",
+          "mods": {},
+          "add_passives": [
+            {
+              "type": "aura",
+              "radius": 84,
+              "range": 0.1
+            }
+          ]
+        },
+        {
+          "name": "Growing Rhythm",
+          "desc": "+25% attack rate; lobs fly 25% faster.",
+          "mods": {
+            "rate": 0.25,
+            "speed": 0.25
+          }
+        },
+        {
+          "name": "Wide Roots",
+          "desc": "Its aura reaches 18 farther and also gives +6% damage.",
+          "mods": {
+            "aura.radius": 18,
+            "aura.damage": 0.06
+          }
+        },
+        {
+          "name": "Earth Choir",
+          "desc": "Capstone: Resonant Roar recharges 9s faster and hits a 14 wider pack.",
+          "mods": {
+            "active.cooldown": -9,
+            "active.radius": 14
+          }
+        }
+      ]
+    }
+  ],
+  "evolutions": [
+    {
+      "level": 1,
+      "name": "Bellroot",
+      "look": {
+        "atlas": "evolution-alkaline-v3.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 15,
+        "size": 1.1,
+        "foot_y": 0.4643
+      }
+    },
+    {
+      "level": 25,
+      "name": "Petalbell",
+      "look": {
+        "atlas": "evolution-alkaline-v3.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 16,
+        "size": 1.2,
+        "foot_y": 0.4821
+      }
+    },
+    {
+      "level": 50,
+      "name": "Bellgrove",
+      "look": {
+        "atlas": "evolution-alkaline-v3.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 17,
+        "size": 1.25,
+        "foot_y": 0.4857
+      }
+    },
+    {
+      "level": 75,
+      "name": "Temple Bloom",
+      "look": {
+        "atlas": "evolution-alkaline-v3.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 18,
+        "size": 1.325,
+        "foot_y": 0.4857
+      }
+    }
+  ],
+  "animation": {
+    "atlas": "attacks/Ba-attack-v2.png",
+    "scale": 1.3,
+    "anchors": [
+      0.829,
+      0.815,
+      0.792,
+      0.788
+    ],
+    "emitters": [
+      [
+        0.62,
+        0.7
+      ],
+      [
+        0.62,
+        0.68
+      ],
+      [
+        0.65,
+        0.41
+      ],
+      [
+        0.82,
+        0.51
+      ],
+      [
+        0.84,
+        0.62
+      ],
+      [
+        0.65,
+        0.61
+      ],
+      [
+        0.62,
+        0.69
+      ],
+      [
+        0.62,
+        0.7
+      ]
+    ],
+    "airborne": false,
+    "action": "Ivory flower-eared ELEPHANT with a floral back canopy and a long flexible trunk. The trunk is a jointed muscular limb: curl inward, raise in S curve, extend like a trumpet RIGHT, then curl back. Ears flap at their roots and front knees brace."
+  }
+}

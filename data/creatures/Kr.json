@@ -1,0 +1,256 @@
+{
+  "id": "Kr",
+  "class": "noble",
+  "name": "Miragefox",
+  "rarity": "uncommon",
+  "desc": "A fox with three translucent tails. Twin homing lights confuse a crowd and occasionally mark it.",
+  "look": {
+    "body": "beetle",
+    "size": 0.95,
+    "legs": 4,
+    "tail": true,
+    "pattern": "stripes",
+    "hue": 0.04,
+    "glow": true,
+    "atlas": "creatures-noble-radioactive-v1.png",
+    "sprite": 2,
+    "motion": "pounce",
+    "attack_style": "mirage_flame",
+    "attack_color": "#e2b0ff",
+    "windup": 0.28,
+    "attack_reach": 6.5
+  },
+  "stats": {
+    "damage": 9,
+    "rate": 1.1,
+    "range": 94,
+    "crit": 0.05
+  },
+  "attack": {
+    "delivery": "bolt",
+    "effects": [
+      {
+        "type": "mark",
+        "amount": 0.1,
+        "time": 3,
+        "every": 3
+      }
+    ],
+    "speed": 300,
+    "targets": 2
+  },
+  "active": {
+    "name": "False Stars",
+    "target": "self",
+    "effects": [
+      {
+        "type": "buff",
+        "targets": 2,
+        "rate": 0.45
+      }
+    ],
+    "cost": 16,
+    "cooldown": 24,
+    "duration": 6,
+    "desc": "For 6s, attack 45% faster and fire at 2 extra targets."
+  },
+  "passives": [],
+  "upgrades": [
+    {
+      "name": "Mirror Fangs",
+      "costs": [
+        20,
+        45,
+        90,
+        165
+      ],
+      "tiers": [
+        {
+          "name": "False Prey",
+          "desc": "Its marks make foes take 10% more damage.",
+          "mods": {
+            "mark.amount": 0.1
+          }
+        },
+        {
+          "name": "Sharp Reflections",
+          "desc": "+10% critical hit chance.",
+          "mods": {
+            "crit": 0.1
+          }
+        },
+        {
+          "name": "Mirror Image",
+          "desc": "Marks every 2nd shot instead of every 3rd.",
+          "mods": {
+            "mark.every": -1
+          }
+        },
+        {
+          "name": "Hall of Mirrors",
+          "desc": "Capstone: +1 target; deals 50% more damage to marked foes.",
+          "mods": {
+            "targets": 1
+          },
+          "add_effects": [
+            {
+              "type": "bonus",
+              "vs": "marked",
+              "mult": 1.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Three Tails",
+      "costs": [
+        15,
+        40,
+        85,
+        160
+      ],
+      "tiers": [
+        {
+          "name": "Foxfire Trails",
+          "desc": "Shots burn: 3 damage/s for 3s.",
+          "mods": {},
+          "add_effects": [
+            {
+              "type": "dot",
+              "dps": 3,
+              "time": 3,
+              "kind": "burn"
+            }
+          ]
+        },
+        {
+          "name": "Far Glimmer",
+          "desc": "+15% range and +15% attack rate.",
+          "mods": {
+            "range": 0.15,
+            "rate": 0.15
+          }
+        },
+        {
+          "name": "Will-o'-Wisp",
+          "desc": "False Stars lasts 3s longer.",
+          "mods": {
+            "active.duration": 3
+          }
+        },
+        {
+          "name": "Nine Reflections",
+          "desc": "Capstone: False Stars recharges 7s faster; every 5th shot bursts for 70% damage within 52.",
+          "mods": {
+            "active.cooldown": -7
+          },
+          "add_effects": [
+            {
+              "type": "nova",
+              "mult": 0.7,
+              "radius": 52,
+              "every": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evolutions": [
+    {
+      "level": 1,
+      "name": "Miragefox",
+      "look": {
+        "atlas": "evolution-noble-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 10,
+        "size": 0.836,
+        "foot_y": 0.6655
+      }
+    },
+    {
+      "level": 25,
+      "name": "Twin Mirage",
+      "look": {
+        "atlas": "evolution-noble-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 11,
+        "size": 0.912,
+        "foot_y": 0.6762
+      }
+    },
+    {
+      "level": 50,
+      "name": "Trifold Fox",
+      "look": {
+        "atlas": "evolution-noble-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 12,
+        "size": 0.95,
+        "foot_y": 0.6975
+      }
+    },
+    {
+      "level": 75,
+      "name": "Moon Mirage",
+      "look": {
+        "atlas": "evolution-noble-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 13,
+        "size": 1.007,
+        "foot_y": 0.7011
+      }
+    }
+  ],
+  "animation": {
+    "atlas": "attacks/Kr-attack-v3.png",
+    "scale": 1.3,
+    "anchors": [
+      0.802,
+      0.784,
+      0.747,
+      0.698
+    ],
+    "emitters": [
+      [
+        0.42,
+        0.56
+      ],
+      [
+        0.42,
+        0.52
+      ],
+      [
+        0.48,
+        0.35
+      ],
+      [
+        0.7,
+        0.38
+      ],
+      [
+        0.74,
+        0.49
+      ],
+      [
+        0.58,
+        0.47
+      ],
+      [
+        0.45,
+        0.55
+      ],
+      [
+        0.42,
+        0.56
+      ]
+    ],
+    "airborne": false,
+    "action": "Pink-violet ethereal fox with translucent tails. Preserve tail count at each evolution, including the simple baby tail. Tails articulate at roots, coil behind, then sweep as a broad fan RIGHT while front paw gestures and ears angle."
+  }
+}

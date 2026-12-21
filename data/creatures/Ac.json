@@ -1,0 +1,39 @@
+{
+  "id": "Ac",
+  "class": "radioactive",
+  "name": "Blueghost",
+  "rarity": "uncommon",
+  "desc": "Fires bolts and deals lingering damage and bursts on a kill.",
+  "look": {"body": "jelly", "size": 1.1, "legs": 0, "eyes": 3, "horns": 1, "spikes": 1, "tail": false, "hue": -0.076, "pattern": "rings", "glow": true, "motion": "bell", "windup": 0.21, "attack_style": "iron_scale", "atlas": "painted/growth-12-v1.png", "atlas_columns": 4, "atlas_rows": 3, "sprite": 8, "foot_y": 0.8348, "faces_right": false},
+  "stats": {"damage": 11, "rate": 0.83, "range": 83},
+  "attack": {"delivery": "bolt", "speed": 209, "effects": [{"type": "dot", "kind": "rad", "dps": 2.2, "time": 3}, {"type": "burst_on_kill", "mult": 0.35, "radius": 19}]},
+  "active": {"name": "Blue Residue", "desc": "Leave a decay field dealing 7 damage/s for 5s.", "target": "cluster", "cost": 12, "cooldown": 22, "radius": 30, "effects": [{"type": "field", "dps": 7, "radius": 29, "time": 5, "kind": "rad"}]},
+  "upgrades": [
+    {
+      "name": "Blueghost Attack",
+      "costs": [22, 46, 87, 166],
+      "tiers": [
+        {"name": "Forward Aim", "desc": "Gain 14% range.", "mods": {"range": 0.14}},
+        {"name": "Long Burn", "desc": "Damage-over-time effects last 1s longer.", "mods": {"dot.time": 1}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Finishing Signal", "desc": "Deal 28% more damage. Hits briefly mark their target.", "mods": {"damage": 0.28}, "add_effects": [{"type": "mark", "amount": 0.14, "time": 1.7}]}
+      ]
+    },
+    {
+      "name": "Blue Residue",
+      "costs": [16, 43, 82, 160],
+      "tiers": [
+        {"name": "First Signal", "desc": "Blue Residue recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Wider Order", "desc": "Blue Residue covers a radius 8 wider.", "mods": {"active.radius": 8}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Fading Blue", "desc": "Blue Residue lasts 2s longer and kill bursts reach 7 farther.", "mods": {"field.time": 2, "burst_on_kill.radius": 7}}
+      ]
+    }
+  ],
+  "evolutions": [
+    {"level": 1, "name": "Blueghost", "look": {"atlas": "painted/growth-12-v1.png", "atlas_columns": 4, "atlas_rows": 3, "sprite": 8, "foot_y": 0.8348, "faces_right": false}},
+    {"level": 25, "name": "Blueghost Drift", "look": {"size": 1.17, "horns": 2, "pattern": "stripes", "atlas": "painted/growth-12-v1.png", "atlas_columns": 4, "atlas_rows": 3, "sprite": 9, "foot_y": 0.8214, "faces_right": false}},
+    {"level": 50, "name": "Blueghost Crown", "look": {"size": 1.24, "spikes": 3, "pattern": "rings", "atlas": "painted/growth-12-v1.png", "atlas_columns": 4, "atlas_rows": 3, "sprite": 10, "foot_y": 0.808, "faces_right": false}},
+    {"level": 75, "name": "Blueghost Tide", "look": {"size": 1.34, "spikes": 5, "horns": 3, "pattern": "rings", "glow": true, "atlas": "painted/growth-12-v1.png", "atlas_columns": 4, "atlas_rows": 3, "sprite": 11, "foot_y": 0.8259, "faces_right": false}}
+  ]
+}

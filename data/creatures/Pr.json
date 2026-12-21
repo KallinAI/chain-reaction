@@ -1,0 +1,39 @@
+{
+  "id": "Pr",
+  "class": "metalloid",
+  "name": "Prismjay",
+  "rarity": "uncommon",
+  "desc": "Fires bolts and marks its target and one nearby enemy.",
+  "look": {"body": "bird", "size": 1.0, "legs": 2, "eyes": 2, "horns": 1, "spikes": 3, "tail": false, "hue": 0.0, "pattern": "rings", "glow": false, "motion": "flutter", "windup": 0.17, "attack_style": "iron_scale", "atlas": "painted/growth-08-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 12, "foot_y": 0.8438, "faces_right": false},
+  "stats": {"damage": 10, "rate": 1.05, "range": 78},
+  "attack": {"delivery": "bolt", "speed": 236, "effects": [{"type": "mark", "amount": 0.14, "time": 2.8, "spread": 1}]},
+  "active": {"name": "Split Prism", "desc": "Mark a group for 4s. Marked enemies take 25% more damage.", "target": "cluster", "cost": 14, "cooldown": 22, "radius": 35, "effects": [{"type": "mark", "amount": 0.25, "time": 4.0}]},
+  "upgrades": [
+    {
+      "name": "Prismjay Attack",
+      "costs": [22, 46, 87, 166],
+      "tiers": [
+        {"name": "Forward Aim", "desc": "Gain 14% range.", "mods": {"range": 0.14}},
+        {"name": "Clear Mark", "desc": "Mark effects last 1s longer.", "mods": {"mark.time": 1}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Three-Way Signal", "desc": "Marks reach two extra enemies and last 1s longer.", "mods": {"mark.spread": 2, "mark.time": 1}}
+      ]
+    },
+    {
+      "name": "Split Prism",
+      "costs": [16, 43, 82, 160],
+      "tiers": [
+        {"name": "First Signal", "desc": "Split Prism recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Wider Order", "desc": "Split Prism covers a radius 8 wider.", "mods": {"active.radius": 8}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Follow-up", "desc": "Split Prism recharges 4s faster. Gain 12% range.", "mods": {"active.cooldown": -4, "range": 0.12}}
+      ]
+    }
+  ],
+  "evolutions": [
+    {"level": 1, "name": "Prismjay", "look": {"atlas": "painted/growth-08-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 12, "foot_y": 0.8438, "faces_right": false}},
+    {"level": 25, "name": "Prismjay Fledge", "look": {"size": 1.07, "horns": 2, "pattern": "stripes", "atlas": "painted/growth-08-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 13, "foot_y": 0.8214, "faces_right": false}},
+    {"level": 50, "name": "Prismjay Pinion", "look": {"size": 1.14, "spikes": 3, "pattern": "rings", "atlas": "painted/growth-08-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 14, "foot_y": 0.7902, "faces_right": false}},
+    {"level": 75, "name": "Prismjay Soar", "look": {"size": 1.24, "spikes": 5, "horns": 3, "pattern": "rings", "glow": true, "atlas": "painted/growth-08-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 15, "foot_y": 0.7946, "faces_right": false}}
+  ]
+}

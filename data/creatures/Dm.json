@@ -1,0 +1,262 @@
+{
+  "id": "Dm",
+  "class": "carbon",
+  "name": "Crownfang",
+  "rarity": "uncommon",
+  "desc": "A diamond-crowned leopard. Slow, armor-piercing fangs finish weak foes from extreme range.",
+  "look": {
+    "body": "beetle",
+    "size": 1.15,
+    "legs": 4,
+    "tail": true,
+    "horns": 2,
+    "spikes": 3,
+    "glow": true,
+    "atlas": "creatures-carbon-halogen-v2.png",
+    "sprite": 3,
+    "motion": "pounce",
+    "attack_style": "diamond_fang",
+    "attack_color": "#d9f4ff",
+    "windup": 0.34,
+    "attack_reach": 8
+  },
+  "stats": {
+    "damage": 42,
+    "rate": 0.4,
+    "range": 124,
+    "crit": 0.12,
+    "crit_mult": 2.5,
+    "armor_pierce": true
+  },
+  "attack": {
+    "delivery": "bolt",
+    "effects": [
+      {
+        "type": "execute",
+        "threshold": 0.1
+      },
+      {
+        "type": "bonus",
+        "vs": "boss",
+        "mult": 1.25
+      }
+    ],
+    "speed": 480,
+    "targeting": "strong"
+  },
+  "active": {
+    "name": "Perfect Cut",
+    "target": "strongest",
+    "effects": [
+      {
+        "type": "damage",
+        "mult": 4
+      },
+      {
+        "type": "execute",
+        "threshold": 0.2
+      }
+    ],
+    "cost": 20,
+    "cooldown": 26,
+    "desc": "Bite the strongest foe for 4x damage. Finish non-boss foes at 20% HP or below."
+  },
+  "passives": [],
+  "upgrades": [
+    {
+      "name": "Diamond Crown",
+      "costs": [
+        25,
+        55,
+        100,
+        180
+      ],
+      "tiers": [
+        {
+          "name": "Clear Facets",
+          "desc": "+10% critical hit chance.",
+          "mods": {
+            "crit": 0.1
+          }
+        },
+        {
+          "name": "Flawless Bite",
+          "desc": "Critical hits deal +0.75x.",
+          "mods": {
+            "crit_mult": 0.75
+          }
+        },
+        {
+          "name": "Royal Fangs",
+          "desc": "Its finishing threshold (bites and Perfect Cut) rises by 3% health.",
+          "mods": {
+            "execute.threshold": 0.03
+          }
+        },
+        {
+          "name": "Crown of Stars",
+          "desc": "Capstone: +25% damage; deals 80% more damage to elites.",
+          "mods": {
+            "damage": 0.25
+          },
+          "add_effects": [
+            {
+              "type": "bonus",
+              "vs": "elite",
+              "mult": 1.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Silent Stalker",
+      "costs": [
+        20,
+        50,
+        95,
+        170
+      ],
+      "tiers": [
+        {
+          "name": "Blood in Snow",
+          "desc": "Its first target takes 20% more damage for 4s.",
+          "mods": {},
+          "add_effects": [
+            {
+              "type": "mark",
+              "amount": 0.2,
+              "time": 4,
+              "primary_only": true
+            }
+          ]
+        },
+        {
+          "name": "Patient Pounce",
+          "desc": "+20% attack rate; fangs fly 30% faster.",
+          "mods": {
+            "rate": 0.2,
+            "speed": 0.3
+          }
+        },
+        {
+          "name": "Far Scent",
+          "desc": "+15% range; Perfect Cut costs 5 less.",
+          "mods": {
+            "range": 0.15,
+            "active.cost": -5
+          }
+        },
+        {
+          "name": "Final Audience",
+          "desc": "Capstone: Perfect Cut recharges 9s faster; kills give 2 Charge.",
+          "mods": {
+            "active.cooldown": -9
+          },
+          "add_effects": [
+            {
+              "type": "charge_on_kill",
+              "amount": 2
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evolutions": [
+    {
+      "level": 1,
+      "name": "Crownfang",
+      "look": {
+        "atlas": "evolution-carbon-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 15,
+        "size": 1.012,
+        "foot_y": 0.6536
+      }
+    },
+    {
+      "level": 25,
+      "name": "Diamond Prowl",
+      "look": {
+        "atlas": "evolution-carbon-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 16,
+        "size": 1.104,
+        "foot_y": 0.6643
+      }
+    },
+    {
+      "level": 50,
+      "name": "Crownmane",
+      "look": {
+        "atlas": "evolution-carbon-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 17,
+        "size": 1.15,
+        "foot_y": 0.6714
+      }
+    },
+    {
+      "level": 75,
+      "name": "Crystal Sovereign",
+      "look": {
+        "atlas": "evolution-carbon-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 18,
+        "size": 1.219,
+        "foot_y": 0.6714
+      }
+    }
+  ],
+  "animation": {
+    "atlas": "attacks/Dm-attack-v2.png",
+    "scale": 1.3,
+    "anchors": [
+      0.842,
+      0.815,
+      0.787,
+      0.788
+    ],
+    "emitters": [
+      [
+        0.67,
+        0.59
+      ],
+      [
+        0.67,
+        0.61
+      ],
+      [
+        0.68,
+        0.53
+      ],
+      [
+        0.73,
+        0.56
+      ],
+      [
+        0.75,
+        0.62
+      ],
+      [
+        0.69,
+        0.6
+      ],
+      [
+        0.67,
+        0.6
+      ],
+      [
+        0.67,
+        0.59
+      ]
+    ],
+    "airborne": false,
+    "action": "Silver spotted snow leopard with diamond crown and long saber fangs. Hinged jaw opens wide, neck draws back and strikes, hind knees extend, one foreleg reaches and claws spread while the other braces."
+  }
+}

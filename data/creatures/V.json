@@ -1,0 +1,39 @@
+{
+  "id": "V",
+  "class": "transition",
+  "name": "Forkcrest",
+  "rarity": "uncommon",
+  "desc": "Sends out chain arcs and marks enemies for allied follow-up.",
+  "look": {"body": "bird", "size": 1.0, "legs": 2, "eyes": 2, "horns": 1, "spikes": 3, "tail": false, "hue": -0.038, "pattern": "rings", "glow": false, "motion": "flutter", "windup": 0.22, "attack_style": "copper_arc", "atlas": "painted/growth-03-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 4, "foot_y": 0.8438, "faces_right": false},
+  "stats": {"damage": 11, "rate": 0.81, "range": 83},
+  "attack": {"delivery": "chain", "jumps": 2, "jump_range": 40, "falloff": 0.68, "effects": [{"type": "mark", "amount": 0.17, "time": 2.4, "primary_only": true}]},
+  "active": {"name": "Crest Signal", "desc": "Mark a group for 4s. Marked enemies take 25% more damage.", "target": "cluster", "cost": 14, "cooldown": 21, "radius": 35, "effects": [{"type": "mark", "amount": 0.25, "time": 4.0}]},
+  "upgrades": [
+    {
+      "name": "Forkcrest Attack",
+      "costs": [22, 46, 87, 166],
+      "tiers": [
+        {"name": "Open Circuit", "desc": "Gain one chain jump.", "mods": {"attack.jumps": 1}},
+        {"name": "Clear Mark", "desc": "Mark effects last 1s longer.", "mods": {"mark.time": 1}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Long Link", "desc": "Jumps reach 14 farther and retain 8 percentage points more damage.", "mods": {"attack.jump_range": 14, "attack.falloff": 0.08}}
+      ]
+    },
+    {
+      "name": "Crest Signal",
+      "costs": [16, 43, 82, 160],
+      "tiers": [
+        {"name": "First Signal", "desc": "Crest Signal recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Wider Order", "desc": "Crest Signal covers a radius 8 wider.", "mods": {"active.radius": 8}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Follow-up", "desc": "Crest Signal recharges 4s faster. Gain 12% range.", "mods": {"active.cooldown": -4, "range": 0.12}}
+      ]
+    }
+  ],
+  "evolutions": [
+    {"level": 1, "name": "Forkcrest", "look": {"atlas": "painted/growth-03-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 4, "foot_y": 0.8438, "faces_right": false}},
+    {"level": 25, "name": "Forkcrest Fledge", "look": {"size": 1.07, "horns": 2, "pattern": "stripes", "atlas": "painted/growth-03-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 5, "foot_y": 0.8036, "faces_right": false}},
+    {"level": 50, "name": "Forkcrest Pinion", "look": {"size": 1.14, "spikes": 3, "pattern": "rings", "atlas": "painted/growth-03-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 6, "foot_y": 0.7946, "faces_right": false}},
+    {"level": 75, "name": "Forkcrest Soar", "look": {"size": 1.24, "spikes": 5, "horns": 3, "pattern": "rings", "glow": true, "atlas": "painted/growth-03-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 7, "foot_y": 0.7991, "faces_right": false}}
+  ]
+}

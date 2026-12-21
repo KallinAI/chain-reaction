@@ -1,0 +1,33 @@
+{
+  "id": "Tm",
+  "class": "metalloid",
+  "name": "Threadseer",
+  "rarity": "rare",
+  "desc": "Fires piercing shards and marks enemies for allied follow-up.",
+  "look": {"body": "crystal", "size": 1.03, "legs": 0, "eyes": 1, "horns": 1, "spikes": 1, "tail": false, "hue": -0.133, "pattern": "spots", "glow": true, "motion": "weave", "windup": 0.2, "attack_style": "rose_lance", "atlas": "painted/rare-01-v1.png", "atlas_columns": 3, "atlas_rows": 2, "sprite": 3, "foot_y": 0.7634, "faces_right": true},
+  "stats": {"damage": 11, "rate": 0.9, "range": 103},
+  "attack": {"delivery": "line", "pierce": 2, "speed": 315, "effects": [{"type": "mark", "amount": 0.18, "time": 3.6}]},
+  "active": {"name": "Blue Scan", "desc": "Mark all enemies in range for 4.5s. Marked enemies take 19% more damage.", "target": "all_in_range", "cost": 12, "cooldown": 22, "effects": [{"type": "mark", "amount": 0.19, "time": 4.5}]},
+  "upgrades": [
+    {
+      "name": "Threadseer Attack",
+      "costs": [18, 42, 87, 166],
+      "tiers": [
+        {"name": "Piercing Angle", "desc": "Pierce one additional target.", "mods": {"attack.pierce": 1}},
+        {"name": "Clear Mark", "desc": "Mark effects last 1s longer.", "mods": {"mark.time": 1}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Clear Through", "desc": "Pierce one more target and deal 30% more damage.", "mods": {"attack.pierce": 1, "damage": 0.3}}
+      ]
+    },
+    {
+      "name": "Blue Scan",
+      "costs": [16, 39, 82, 156],
+      "tiers": [
+        {"name": "First Signal", "desc": "Blue Scan recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Wider Sweep", "desc": "Gain 13% range for attacks and the active.", "mods": {"range": 0.13}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Open the Lane", "desc": "Blue Scan recharges 4s faster. Hits strip 0.75 armor.", "mods": {"active.cooldown": -4}, "add_effects": [{"type": "shred", "armor": 0.75}]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "id": "Ge",
+  "class": "metalloid",
+  "name": "Echohare",
+  "rarity": "uncommon",
+  "desc": "A long-eared crystal rabbit. Twin echoes mark foes and its rhythm speeds nearby allies.",
+  "look": {
+    "body": "beetle",
+    "size": 0.9,
+    "legs": 4,
+    "horns": 2,
+    "pattern": "spots",
+    "hue": 0.03,
+    "atlas": "creatures-transition-metalloid-v1.png",
+    "sprite": 6,
+    "motion": "pounce",
+    "attack_style": "echo_pearl",
+    "attack_color": "#d4baff",
+    "windup": 0.28,
+    "attack_reach": 5.5
+  },
+  "stats": {
+    "damage": 5,
+    "rate": 0.8,
+    "range": 82
+  },
+  "attack": {
+    "delivery": "chain",
+    "effects": [
+      {
+        "type": "mark",
+        "amount": 0.08,
+        "time": 3
+      }
+    ],
+    "jumps": 1,
+    "jump_range": 38,
+    "falloff": 1
+  },
+  "active": {
+    "name": "Resonance",
+    "target": "self",
+    "effects": [
+      {
+        "type": "buff",
+        "aura_global": true,
+        "aura": 0.75
+      }
+    ],
+    "cost": 16,
+    "cooldown": 26,
+    "duration": 6,
+    "desc": "For 6s, strengthen its support aura by 75% and extend it to the whole squad."
+  },
+  "passives": [
+    {
+      "type": "aura",
+      "radius": 66,
+      "rate": 0.12
+    }
+  ],
+  "upgrades": [
+    {
+      "name": "Echo Chamber",
+      "costs": [
+        20,
+        45,
+        90,
+        160
+      ],
+      "tiers": [
+        {
+          "name": "Third Echo",
+          "desc": "Echoes jump to 1 more foe.",
+          "mods": {
+            "attack.jumps": 1
+          }
+        },
+        {
+          "name": "Piercing Echo",
+          "desc": "Its marks make foes take 10% more damage.",
+          "mods": {
+            "mark.amount": 0.1
+          }
+        },
+        {
+          "name": "Tall Ears",
+          "desc": "+15% range; echoes leap 12 farther.",
+          "mods": {
+            "range": 0.15,
+            "attack.jump_range": 12
+          }
+        },
+        {
+          "name": "Hare Chorus",
+          "desc": "Capstone: +2 jumps and +35% damage.",
+          "mods": {
+            "attack.jumps": 2,
+            "damage": 0.35
+          }
+        }
+      ]
+    },
+    {
+      "name": "Heartbeat",
+      "costs": [
+        15,
+        35,
+        80,
+        150
+      ],
+      "tiers": [
+        {
+          "name": "Quick Pulse",
+          "desc": "Its aura gives another +6% attack rate.",
+          "mods": {
+            "aura.rate": 0.06
+          }
+        },
+        {
+          "name": "Wide Rhythm",
+          "desc": "Its aura reaches 18 farther.",
+          "mods": {
+            "aura.radius": 18
+          }
+        },
+        {
+          "name": "Shared Courage",
+          "desc": "Its aura also gives +10% damage.",
+          "mods": {
+            "aura.damage": 0.1
+          }
+        },
+        {
+          "name": "One Heart",
+          "desc": "Capstone: aura 60% stronger; Resonance lasts 3s longer.",
+          "mods": {
+            "aura.strength": 0.6,
+            "active.duration": 3
+          }
+        }
+      ]
+    }
+  ],
+  "evolutions": [
+    {
+      "level": 1,
+      "name": "Echohare",
+      "look": {
+        "atlas": "evolution-metalloid-v3.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 10,
+        "size": 0.792,
+        "foot_y": 0.6121
+      }
+    },
+    {
+      "level": 25,
+      "name": "Chimehare",
+      "look": {
+        "atlas": "evolution-metalloid-v3.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 11,
+        "size": 0.864,
+        "foot_y": 0.6157
+      }
+    },
+    {
+      "level": 50,
+      "name": "Crystal Jack",
+      "look": {
+        "atlas": "evolution-metalloid-v3.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 12,
+        "size": 0.9,
+        "foot_y": 0.6263
+      }
+    },
+    {
+      "level": 75,
+      "name": "Resonant Crown",
+      "look": {
+        "atlas": "evolution-metalloid-v3.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 13,
+        "size": 0.954,
+        "foot_y": 0.6228
+      }
+    }
+  ],
+  "animation": {
+    "atlas": "attacks/Ge-attack-v2.png",
+    "scale": 1.3,
+    "anchors": [
+      0.851,
+      0.842,
+      0.837,
+      0.851
+    ],
+    "emitters": [
+      [
+        0.51,
+        0.29
+      ],
+      [
+        0.53,
+        0.31
+      ],
+      [
+        0.49,
+        0.48
+      ],
+      [
+        0.66,
+        0.37
+      ],
+      [
+        0.66,
+        0.4
+      ],
+      [
+        0.55,
+        0.3
+      ],
+      [
+        0.52,
+        0.29
+      ],
+      [
+        0.51,
+        0.29
+      ]
+    ],
+    "airborne": false,
+    "action": "Pale violet crystal rabbit with two exceptionally long faceted ears and a curled tail. Ears rotate at their roots, fold backward then clap forward; front paws lift and clap separately; hind ankles flex."
+  }
+}

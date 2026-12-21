@@ -1,0 +1,33 @@
+{
+  "id": "Md",
+  "class": "radioactive",
+  "name": "Endcap",
+  "rarity": "rare",
+  "desc": "Fires bolts and marks enemies for allied follow-up and bursts on a kill.",
+  "look": {"body": "beetle", "size": 0.9, "legs": 6, "eyes": 2, "horns": 2, "spikes": 1, "tail": false, "hue": 0.152, "pattern": "rings", "glow": true, "motion": "stomp", "windup": 0.2, "attack_style": "iron_scale", "atlas": "painted/rare-04-v1.png", "atlas_columns": 3, "atlas_rows": 2, "sprite": 3, "foot_y": 0.7188, "faces_right": true},
+  "stats": {"damage": 15, "rate": 0.88, "range": 78},
+  "attack": {"delivery": "bolt", "speed": 218, "effects": [{"type": "mark", "amount": 0.17, "time": 2.6}, {"type": "burst_on_kill", "mult": 0.8, "radius": 27}]},
+  "active": {"name": "Last Trace", "desc": "Mark a group for 4s. Marked enemies take 25% more damage.", "target": "cluster", "cost": 12, "cooldown": 19, "radius": 35, "effects": [{"type": "mark", "amount": 0.25, "time": 4.0}]},
+  "upgrades": [
+    {
+      "name": "Endcap Attack",
+      "costs": [22, 46, 87, 166],
+      "tiers": [
+        {"name": "Forward Aim", "desc": "Gain 14% range.", "mods": {"range": 0.14}},
+        {"name": "Clear Mark", "desc": "Mark effects last 1s longer.", "mods": {"mark.time": 1}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Finishing Signal", "desc": "Deal 28% more damage. Hits briefly mark their target.", "mods": {"damage": 0.28}, "add_effects": [{"type": "mark", "amount": 0.14, "time": 1.7}]}
+      ]
+    },
+    {
+      "name": "Last Trace",
+      "costs": [16, 43, 82, 160],
+      "tiers": [
+        {"name": "First Signal", "desc": "Last Trace recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Wider Order", "desc": "Last Trace covers a radius 8 wider.", "mods": {"active.radius": 8}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Follow-up", "desc": "Last Trace recharges 4s faster. Gain 12% range.", "mods": {"active.cooldown": -4, "range": 0.12}}
+      ]
+    }
+  ]
+}

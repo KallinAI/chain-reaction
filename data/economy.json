@@ -1,0 +1,119 @@
+{
+  "core_hp": 20,
+  "deploy_base": 25,
+  "deploy_per_level": 10.5,
+  "deploy_step": 0.35,
+  "clean_bonus_base": 10,
+  "clean_bonus_per_wave": 1,
+  "early_bonus_base": 6,
+  "early_bonus_per_wave": 1,
+  "interest_rate": 0.05,
+  "interest_cap": 10,
+  "overclock_costs": [
+    15,
+    30,
+    50
+  ],
+  "overclock_damage": 0.25,
+  "overclock_range": 0.15,
+  "overclock_rate": 0.2,
+  "wave_hp_growth": 0.15,
+  "region_type_share": 0.7,
+  "leftover_xp_per_charge": 0.4,
+  "xp_base": 150,
+  "level_damage": 0.21,
+  "level_range": 0.026,
+  "level_aura": 0.17,
+  "level_cap": 100,
+  "level_curve": 0.33,
+  "bench_size": 8,
+  "tier_waves": [
+    "ring1",
+    "ring1",
+    "ring1",
+    "ring2",
+    "ring2",
+    "ring2",
+    "ring3",
+    "ring3"
+  ],
+  "tier_hp": [
+    1.0,
+    1.03,
+    1.06,
+    1.0,
+    1.03,
+    1.06,
+    1.0,
+    1.03
+  ],
+  "move_cost": 0.35,
+  "move_settle": 1.5,
+  "crit_chance": 0.05,
+  "crit_mult": 2.0,
+  "card_cost": {
+    "common": 20,
+    "rare": 40,
+    "epic": 70
+  },
+  "card_weights": {
+    "common": 55,
+    "rare": 33,
+    "epic": 12
+  },
+  "draft_size": 4,
+  "draft_every": 3,
+  "reroll_base": 8,
+  "reroll_step": 4,
+  "elite_hp_mult": 3.0,
+  "elite_affixes": 2,
+  "elite_charge": 10,
+  "elite_points_mult": 5,
+  "elite_xp_mult": 4,
+  "multi_kill_min": 3,
+  "card_cost_step": 0.15,
+  "xp_growth": 1.008,
+  "mastery_damage": 0.1,
+  "bounty_scaling": 0.6,
+  "start_charge_bonus": 15,
+  "daily": {
+    "_doc": "Everyone plays the same daily defense. Opening sets the number of affordable deployments. Max stage HP caps the map multiplier before tier and pressure scaling.",
+    "squad": 8,
+    "opening": 3,
+    "max_stage_hp": 1.1,
+    "per_class": 2,
+    "tiers": [
+      2,
+      7
+    ],
+    "level_base": 10,
+    "level_per_tier": 6,
+    "pressures": [
+      1,
+      1
+    ],
+    "score": {
+      "wave": 100,
+      "win": 1500,
+      "core": 1500,
+      "charge_cap": 500,
+      "pace": 1000,
+      "par_per_wave": 45
+    }
+  },
+  "recruitment": {
+    "open_after": {
+      "common": 1,
+      "uncommon": 2,
+      "rare": 3,
+      "legendary": 6
+    },
+    "weights": {
+      "common": 60,
+      "uncommon": 28,
+      "rare": 10,
+      "legendary": 2
+    },
+    "salvage": 300
+  }
+}

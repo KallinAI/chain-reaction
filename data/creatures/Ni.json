@@ -1,0 +1,39 @@
+{
+  "id": "Ni",
+  "class": "transition",
+  "name": "Shieldpecker",
+  "rarity": "common",
+  "desc": "Fires bolts and hits shielded enemies harder.",
+  "look": {"body": "bird", "size": 0.86, "legs": 2, "eyes": 2, "horns": 0, "spikes": 0, "tail": false, "hue": 0.057, "pattern": "stripes", "glow": false, "motion": "flutter", "windup": 0.12, "attack_style": "iron_scale", "atlas": "painted/growth-04-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 4, "foot_y": 0.8393, "faces_right": true},
+  "stats": {"damage": 8, "rate": 1.5, "range": 69},
+  "attack": {"delivery": "bolt", "speed": 254, "effects": [{"type": "bonus", "vs": "shielded", "mult": 1.65}]},
+  "active": {"name": "Plate Peck", "desc": "Strike all enemies in range for 1.65× damage.", "target": "all_in_range", "cost": 11, "cooldown": 21, "effects": [{"type": "damage", "mult": 1.65}]},
+  "upgrades": [
+    {
+      "name": "Shieldpecker Attack",
+      "costs": [20, 44, 87, 166],
+      "tiers": [
+        {"name": "Forward Aim", "desc": "Gain 14% range.", "mods": {"range": 0.14}},
+        {"name": "Press the Edge", "desc": "Deal 20 percentage points more damage to favored targets.", "mods": {"bonus.mult": 0.2}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Finishing Signal", "desc": "Deal 28% more damage. Hits briefly mark their target.", "mods": {"damage": 0.28}, "add_effects": [{"type": "mark", "amount": 0.14, "time": 1.7}]}
+      ]
+    },
+    {
+      "name": "Plate Peck",
+      "costs": [16, 41, 82, 158],
+      "tiers": [
+        {"name": "First Signal", "desc": "Plate Peck recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Wider Sweep", "desc": "Gain 13% range for attacks and the active.", "mods": {"range": 0.13}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Open the Lane", "desc": "Plate Peck recharges 4s faster. Hits strip 0.75 armor.", "mods": {"active.cooldown": -4}, "add_effects": [{"type": "shred", "armor": 0.75}]}
+      ]
+    }
+  ],
+  "evolutions": [
+    {"level": 1, "name": "Shieldpecker", "look": {"atlas": "painted/growth-04-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 4, "foot_y": 0.8393, "faces_right": true}},
+    {"level": 25, "name": "Shieldpecker Fledge", "look": {"size": 0.93, "horns": 1, "pattern": "stripes", "atlas": "painted/growth-04-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 5, "foot_y": 0.8438, "faces_right": true}},
+    {"level": 50, "name": "Shieldpecker Pinion", "look": {"size": 1.0, "spikes": 3, "pattern": "rings", "atlas": "painted/growth-04-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 6, "foot_y": 0.8482, "faces_right": true}},
+    {"level": 75, "name": "Shieldpecker Soar", "look": {"size": 1.1, "spikes": 5, "horns": 2, "pattern": "rings", "glow": true, "atlas": "painted/growth-04-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 7, "foot_y": 0.817, "faces_right": true}}
+  ]
+}

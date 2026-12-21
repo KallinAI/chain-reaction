@@ -1,0 +1,33 @@
+{
+  "id": "Np",
+  "class": "radioactive",
+  "name": "Siltbeast",
+  "rarity": "rare",
+  "desc": "Lobs charged shots and leaves a damaging field.",
+  "look": {"body": "crawler", "size": 0.93, "legs": 4, "eyes": 2, "horns": 0, "spikes": 1, "tail": true, "hue": 0.0, "pattern": "spots", "glow": true, "motion": "pounce", "windup": 0.26, "attack_style": "salt_glob", "atlas": "painted/rare-03-v1.png", "atlas_columns": 3, "atlas_rows": 2, "sprite": 3, "foot_y": 0.7723, "faces_right": true},
+  "stats": {"damage": 16, "rate": 0.69, "range": 89},
+  "attack": {"delivery": "lob", "speed": 162, "targeting": "strong", "effects": [{"type": "field", "dps": 2.8, "time": 3.2, "radius": 21, "kind": "rad"}]},
+  "active": {"name": "Silt Anchor", "desc": "Leave a decay field dealing 7 damage/s for 5s.", "target": "cluster", "cost": 12, "cooldown": 21, "radius": 30, "effects": [{"type": "field", "dps": 7, "radius": 29, "time": 5, "kind": "rad"}]},
+  "upgrades": [
+    {
+      "name": "Siltbeast Attack",
+      "costs": [18, 42, 87, 166],
+      "tiers": [
+        {"name": "Quick Flight", "desc": "Lobs fly 22% faster.", "mods": {"speed": 0.22}},
+        {"name": "Broad Field", "desc": "Increase field radius by 6.", "mods": {"field.radius": 6}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Fragment Impact", "desc": "Deal 25% more damage. Every third lob scatters two smaller blasts.", "mods": {"damage": 0.25}, "add_effects": [{"type": "cluster", "count": 2, "radius": 15, "mult": 0.35, "every": 3}]}
+      ]
+    },
+    {
+      "name": "Silt Anchor",
+      "costs": [16, 39, 82, 156],
+      "tiers": [
+        {"name": "First Signal", "desc": "Silt Anchor recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Wider Order", "desc": "Silt Anchor covers a radius 8 wider.", "mods": {"active.radius": 8}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Follow-up", "desc": "Silt Anchor recharges 4s faster. Gain 12% range.", "mods": {"active.cooldown": -4, "range": 0.12}}
+      ]
+    }
+  ]
+}

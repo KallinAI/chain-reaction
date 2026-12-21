@@ -1,0 +1,39 @@
+{
+  "id": "Ga",
+  "class": "transition",
+  "name": "Meltmidge",
+  "rarity": "uncommon",
+  "desc": "Lobs charged shots and splashes nearby enemies.",
+  "look": {"body": "blob", "size": 0.97, "legs": 0, "eyes": 2, "horns": 1, "spikes": 3, "tail": false, "hue": 0.114, "pattern": "stripes", "glow": false, "motion": "spit", "windup": 0.25, "attack_style": "salt_glob", "atlas": "painted/growth-04-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 12, "foot_y": 0.7768, "faces_right": true},
+  "stats": {"damage": 12, "rate": 0.71, "range": 79},
+  "attack": {"delivery": "lob", "speed": 168, "effects": [{"type": "splash", "radius": 22, "mult": 0.3}]},
+  "active": {"name": "Soft Metal", "desc": "Strip 3 armor from all enemies in range, then deal 1.1× damage.", "target": "all_in_range", "cost": 14, "cooldown": 19, "effects": [{"type": "shred", "armor": 3.0}, {"type": "damage", "mult": 1.1}]},
+  "upgrades": [
+    {
+      "name": "Meltmidge Attack",
+      "costs": [20, 44, 87, 166],
+      "tiers": [
+        {"name": "Quick Flight", "desc": "Lobs fly 22% faster.", "mods": {"speed": 0.22}},
+        {"name": "Wider Impact", "desc": "Increase splash radius by 7.", "mods": {"splash.radius": 7}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Fragment Impact", "desc": "Deal 25% more damage. Every third lob scatters two smaller blasts.", "mods": {"damage": 0.25}, "add_effects": [{"type": "cluster", "count": 2, "radius": 15, "mult": 0.35, "every": 3}]}
+      ]
+    },
+    {
+      "name": "Soft Metal",
+      "costs": [16, 41, 82, 158],
+      "tiers": [
+        {"name": "First Signal", "desc": "Soft Metal recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Wider Sweep", "desc": "Gain 13% range for attacks and the active.", "mods": {"range": 0.13}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Open the Lane", "desc": "Soft Metal recharges 4s faster. Hits strip 0.75 armor.", "mods": {"active.cooldown": -4}, "add_effects": [{"type": "shred", "armor": 0.75}]}
+      ]
+    }
+  ],
+  "evolutions": [
+    {"level": 1, "name": "Meltmidge", "look": {"atlas": "painted/growth-04-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 12, "foot_y": 0.7768, "faces_right": true}},
+    {"level": 25, "name": "Meltmidge Pool", "look": {"size": 1.04, "horns": 2, "pattern": "stripes", "atlas": "painted/growth-04-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 13, "foot_y": 0.7857, "faces_right": true}},
+    {"level": 50, "name": "Meltmidge Crest", "look": {"size": 1.11, "spikes": 3, "pattern": "rings", "atlas": "painted/growth-04-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 14, "foot_y": 0.7768, "faces_right": true}},
+    {"level": 75, "name": "Meltmidge Surge", "look": {"size": 1.21, "spikes": 5, "horns": 3, "pattern": "rings", "glow": true, "atlas": "painted/growth-04-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 15, "foot_y": 0.8036, "faces_right": true}}
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "residue_time": 3.0,
+  "cooldown": 0.6,
+  "owner_share": 0.5,
+  "charge": 1,
+  "reactions": [
+    {
+      "id": "salt",
+      "name": "Salt Burst",
+      "pair": [
+        "alkali",
+        "halogen"
+      ],
+      "effect": "blast",
+      "mult": 2.5,
+      "radius": 32,
+      "desc": "Explodes for 2.5x damage around the target."
+    },
+    {
+      "id": "critical",
+      "name": "Critical Burst",
+      "pair": [
+        "alkali",
+        "radioactive"
+      ],
+      "effect": "blast",
+      "mult": 4.0,
+      "radius": 26,
+      "desc": "A violent 4x blast."
+    },
+    {
+      "id": "shrapnel",
+      "name": "Shrapnel Cloud",
+      "pair": [
+        "alkali",
+        "carbon"
+      ],
+      "effect": "shards",
+      "shards": 6,
+      "mult": 1.2,
+      "desc": "Bursts into 6 piercing shards."
+    },
+    {
+      "id": "galvanic",
+      "name": "Galvanic Corrosion",
+      "pair": [
+        "transition",
+        "halogen"
+      ],
+      "effect": "corrode",
+      "brittle": 0.35,
+      "time": 4,
+      "desc": "Strips all armor. The enemy takes +35% damage for 4s."
+    },
+    {
+      "id": "plasma",
+      "name": "Plasma Arc",
+      "pair": [
+        "noble",
+        "transition"
+      ],
+      "effect": "arc",
+      "jumps": 4,
+      "mult": 1.5,
+      "desc": "Lightning jumps to 4 nearby enemies for 1.5x damage."
+    },
+    {
+      "id": "semi",
+      "name": "Semiconductor",
+      "pair": [
+        "metalloid",
+        "transition"
+      ],
+      "effect": "mark_area",
+      "brittle": 0.25,
+      "time": 4,
+      "radius": 50,
+      "desc": "Every enemy nearby takes +25% damage for 4s."
+    },
+    {
+      "id": "neutral",
+      "name": "Neutralization",
+      "pair": [
+        "alkaline",
+        "halogen"
+      ],
+      "effect": "stun",
+      "stun": 1.2,
+      "mult": 1.5,
+      "desc": "Stuns for 1.2s and deals 1.5x damage."
+    },
+    {
+      "id": "glass",
+      "name": "Vitrify",
+      "pair": [
+        "metalloid",
+        "alkaline"
+      ],
+      "effect": "vitrify",
+      "slow": 0.5,
+      "brittle": 0.2,
+      "time": 3,
+      "radius": 36,
+      "desc": "Nearby enemies turn to glass: 50% slow, +20% damage taken."
+    },
+    {
+      "id": "glare",
+      "name": "Blinding Glare",
+      "pair": [
+        "noble",
+        "alkaline"
+      ],
+      "effect": "slow_area",
+      "slow": 0.6,
+      "time": 3,
+      "radius": 40,
+      "desc": "Slows every enemy nearby by 60% for 3s."
+    },
+    {
+      "id": "fission",
+      "name": "Moderated Fission",
+      "pair": [
+        "carbon",
+        "radioactive"
+      ],
+      "effect": "field",
+      "mult": 3.0,
+      "radius": 30,
+      "time": 4,
+      "desc": "Leaves a fierce radiation field."
+    },
+    {
+      "id": "etch",
+      "name": "Etched Lattice",
+      "pair": [
+        "carbon",
+        "halogen"
+      ],
+      "effect": "etch",
+      "shred": 3,
+      "mult": 2.0,
+      "desc": "Strips 3 armor and deals 2x damage."
+    },
+    {
+      "id": "doping",
+      "name": "Doped Signal",
+      "pair": [
+        "metalloid",
+        "noble"
+      ],
+      "effect": "mark_area",
+      "brittle": 0.3,
+      "time": 3,
+      "radius": 36,
+      "desc": "Nearby enemies take +30% damage for 3s."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "Es",
+  "class": "radioactive",
+  "name": "Afterbolt",
+  "rarity": "rare",
+  "desc": "Fires bolts and scatters smaller blasts around its impact.",
+  "look": {"body": "bird", "size": 0.83, "legs": 2, "eyes": 2, "horns": 1, "spikes": 3, "tail": false, "hue": 0.114, "pattern": "spots", "glow": true, "motion": "flutter", "windup": 0.21, "attack_style": "iron_scale", "atlas": "painted/rare-04-v1.png", "atlas_columns": 3, "atlas_rows": 2, "sprite": 1, "foot_y": 0.8438, "faces_right": true},
+  "stats": {"damage": 14, "rate": 0.83, "range": 102},
+  "attack": {"delivery": "bolt", "speed": 200, "effects": [{"type": "cluster", "count": 3, "mult": 0.29, "every": 3}]},
+  "active": {"name": "Wake Sparks", "desc": "Leave a decay field dealing 7 damage/s for 5s.", "target": "cluster", "cost": 14, "cooldown": 22, "radius": 30, "effects": [{"type": "field", "dps": 7, "radius": 29, "time": 5, "kind": "rad"}]},
+  "upgrades": [
+    {
+      "name": "Afterbolt Attack",
+      "costs": [18, 42, 87, 166],
+      "tiers": [
+        {"name": "Forward Aim", "desc": "Gain 14% range.", "mods": {"range": 0.14}},
+        {"name": "Dense Fragments", "desc": "Add one blast to each cluster.", "mods": {"cluster.count": 1}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Finishing Signal", "desc": "Deal 28% more damage. Hits briefly mark their target.", "mods": {"damage": 0.28}, "add_effects": [{"type": "mark", "amount": 0.14, "time": 1.7}]}
+      ]
+    },
+    {
+      "name": "Wake Sparks",
+      "costs": [16, 39, 82, 156],
+      "tiers": [
+        {"name": "First Signal", "desc": "Wake Sparks recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Wider Order", "desc": "Wake Sparks covers a radius 8 wider.", "mods": {"active.radius": 8}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Follow-up", "desc": "Wake Sparks recharges 4s faster. Gain 12% range.", "mods": {"active.cooldown": -4, "range": 0.12}}
+      ]
+    }
+  ]
+}

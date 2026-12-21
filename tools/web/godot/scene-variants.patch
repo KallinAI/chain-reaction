@@ -1,0 +1,12 @@
+--- a/drivers/gles3/shader_gles3.cpp
++++ b/drivers/gles3/shader_gles3.cpp
+@@ -711 +711,8 @@
+-		p_version->variants.push_back(AHashMap<uint64_t, Version::Specialization>());
++		p_version->variants.push_back(AHashMap<uint64_t, Version::Specialization>());
++#ifdef WEB_ENABLED
++		// Scene draws select their lighting and shadow specializations at bind time.
++		// Linking the four unspecialized programs first stalls the browser for every material.
++		if (name == "SceneShaderGLES3") {
++			continue;
++		}
++#endif

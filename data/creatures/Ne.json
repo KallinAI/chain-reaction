@@ -1,0 +1,266 @@
+{
+  "id": "Ne",
+  "class": "noble",
+  "name": "Lanternray",
+  "rarity": "common",
+  "desc": "A little floating manta with a lantern lure. Its steady light grows stronger while it holds one foe.",
+  "look": {
+    "body": "bird",
+    "size": 1,
+    "eyes": 2,
+    "tail": true,
+    "pattern": "spots",
+    "glow": true,
+    "atlas": "creatures-noble-radioactive-v1.png",
+    "sprite": 0,
+    "motion": "flutter",
+    "attack_style": "lantern_current",
+    "attack_color": "#ffa8ef",
+    "windup": 0.3,
+    "attack_reach": 3.5
+  },
+  "stats": {
+    "damage": 8,
+    "rate": 1,
+    "range": 78
+  },
+  "attack": {
+    "delivery": "beam",
+    "effects": [],
+    "ramp_rate": 0.65,
+    "ramp_max": 3,
+    "keep_ramp": 0
+  },
+  "active": {
+    "name": "High Tide",
+    "target": "self",
+    "effects": [
+      {
+        "type": "buff",
+        "ramp_full": true,
+        "range": 0.3
+      }
+    ],
+    "cost": 15,
+    "cooldown": 22,
+    "duration": 6,
+    "desc": "Immediately reach full beam ramp and gain 30% range for 6s."
+  },
+  "passives": [],
+  "upgrades": [
+    {
+      "name": "Lantern Heart",
+      "costs": [
+        20,
+        45,
+        90,
+        165
+      ],
+      "tiers": [
+        {
+          "name": "Deep Light",
+          "desc": "The beam ramps one step higher.",
+          "mods": {
+            "attack.ramp_max": 1
+          }
+        },
+        {
+          "name": "Quick Dawn",
+          "desc": "The beam ramps up 0.35 faster.",
+          "mods": {
+            "attack.ramp_rate": 0.35
+          }
+        },
+        {
+          "name": "Bright Lure",
+          "desc": "+25% damage; the beam slows foes 15% for 1s.",
+          "mods": {
+            "damage": 0.25
+          },
+          "add_effects": [
+            {
+              "type": "slow",
+              "amount": 0.15,
+              "time": 1
+            }
+          ]
+        },
+        {
+          "name": "Lighthouse",
+          "desc": "Capstone: ramps one more step; foes within 18 of its target take 40% splash damage.",
+          "mods": {
+            "attack.ramp_max": 1
+          },
+          "add_effects": [
+            {
+              "type": "splash",
+              "radius": 18,
+              "mult": 0.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gentle Current",
+      "costs": [
+        15,
+        40,
+        85,
+        155
+      ],
+      "tiers": [
+        {
+          "name": "Remembered Glow",
+          "desc": "Switching targets keeps half the beam's ramp.",
+          "mods": {
+            "attack.keep_ramp": 1
+          }
+        },
+        {
+          "name": "Wide Fins",
+          "desc": "+15% range; High Tide lasts 2s longer.",
+          "mods": {
+            "range": 0.15,
+            "active.duration": 2
+          }
+        },
+        {
+          "name": "Twin Lanterns",
+          "desc": "Beams 1 extra target.",
+          "mods": {
+            "targets": 1
+          }
+        },
+        {
+          "name": "Tide of Stars",
+          "desc": "Capstone: High Tide recharges 7s faster; the beam slows foes 20% for 2s.",
+          "mods": {
+            "active.cooldown": -7
+          },
+          "add_effects": [
+            {
+              "type": "slow",
+              "amount": 0.2,
+              "time": 2
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evolutions": [
+    {
+      "level": 1,
+      "name": "Lanternray",
+      "look": {
+        "atlas": "evolution-noble-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 0,
+        "size": 0.88,
+        "foot_y": 0.7893
+      }
+    },
+    {
+      "level": 25,
+      "name": "Glimmerray",
+      "look": {
+        "atlas": "evolution-noble-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 1,
+        "size": 0.96,
+        "foot_y": 0.8036
+      }
+    },
+    {
+      "level": 50,
+      "name": "Twin Lantern",
+      "look": {
+        "atlas": "evolution-noble-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 2,
+        "size": 1,
+        "foot_y": 0.8107
+      }
+    },
+    {
+      "level": 75,
+      "name": "Starlace Manta",
+      "look": {
+        "atlas": "evolution-noble-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 3,
+        "size": 1.06,
+        "foot_y": 0.8107
+      }
+    }
+  ],
+  "animation": {
+    "atlas": "attacks/Ne-attack-v2.png",
+    "scale": 1.3,
+    "anchors": [
+      0.93,
+      0.93,
+      0.93,
+      0.93
+    ],
+    "emitters": [
+      [
+        0.75,
+        0.45
+      ],
+      [
+        0.75,
+        0.43
+      ],
+      [
+        0.77,
+        0.42
+      ],
+      [
+        0.78,
+        0.52
+      ],
+      [
+        0.77,
+        0.58
+      ],
+      [
+        0.76,
+        0.45
+      ],
+      [
+        0.75,
+        0.45
+      ],
+      [
+        0.75,
+        0.45
+      ]
+    ],
+    "airborne": true,
+    "action": "Fin roots and tips bend through an upstroke and downstroke; the lure swings forward.",
+    "emitter_offsets": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        -0.005
+      ],
+      [
+        0,
+        -0.05
+      ],
+      [
+        0.04,
+        -0.085
+      ]
+    ]
+  }
+}

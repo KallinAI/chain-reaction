@@ -1,0 +1,247 @@
+{
+  "id": "Gr",
+  "class": "carbon",
+  "name": "Sootling",
+  "rarity": "common",
+  "desc": "A soot-black kitten. Quick graphite claws pierce a line; Black Rain sprays a ring of shards.",
+  "look": {
+    "body": "beetle",
+    "size": 0.85,
+    "legs": 4,
+    "tail": true,
+    "pattern": "spots",
+    "atlas": "creatures-carbon-halogen-v2.png",
+    "sprite": 0,
+    "motion": "pounce",
+    "attack_style": "soot_claw",
+    "attack_color": "#c9d5e5",
+    "windup": 0.22,
+    "attack_reach": 7
+  },
+  "stats": {
+    "damage": 11,
+    "rate": 1,
+    "range": 74,
+    "crit": 0.08
+  },
+  "attack": {
+    "delivery": "line",
+    "effects": [],
+    "speed": 330,
+    "pierce": 2,
+    "reach": 1.3
+  },
+  "active": {
+    "name": "Black Rain",
+    "target": "self",
+    "effects": [
+      {
+        "type": "shards",
+        "count": 8,
+        "mult": 1,
+        "pierce": 4
+      }
+    ],
+    "cost": 12,
+    "cooldown": 18,
+    "desc": "Scatter 8 shards around itself, each dealing 1x damage and piercing 4 foes."
+  },
+  "passives": [],
+  "upgrades": [
+    {
+      "name": "Velvet Claws",
+      "costs": [
+        15,
+        40,
+        85,
+        160
+      ],
+      "tiers": [
+        {
+          "name": "Nine Points",
+          "desc": "+10% critical hit chance.",
+          "mods": {
+            "crit": 0.1
+          }
+        },
+        {
+          "name": "Long Scratches",
+          "desc": "Claws pierce 2 more foes.",
+          "mods": {
+            "attack.pierce": 2
+          }
+        },
+        {
+          "name": "Sharp Mittens",
+          "desc": "Critical hits deal +0.75x.",
+          "mods": {
+            "crit_mult": 0.75
+          }
+        },
+        {
+          "name": "Midnight Pounce",
+          "desc": "Capstone: +20% damage; deals 60% more damage to foes at full health.",
+          "mods": {
+            "damage": 0.2
+          },
+          "add_effects": [
+            {
+              "type": "bonus",
+              "vs": "full_hp",
+              "mult": 1.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sootstorm",
+      "costs": [
+        20,
+        45,
+        90,
+        165
+      ],
+      "tiers": [
+        {
+          "name": "Twin Scratches",
+          "desc": "Scratches 1 extra target.",
+          "mods": {
+            "targets": 1
+          }
+        },
+        {
+          "name": "Soot Cloud",
+          "desc": "Scratches slow foes 20% for 1.5s.",
+          "mods": {},
+          "add_effects": [
+            {
+              "type": "slow",
+              "amount": 0.2,
+              "time": 1.5
+            }
+          ]
+        },
+        {
+          "name": "Heavy Rain",
+          "desc": "Black Rain recharges 4s faster and costs 4 less.",
+          "mods": {
+            "active.cooldown": -4,
+            "active.cost": -4
+          }
+        },
+        {
+          "name": "Black Blizzard",
+          "desc": "Capstone: +20% attack rate; every 5th scratch bursts for 100% damage within 48.",
+          "mods": {
+            "rate": 0.2
+          },
+          "add_effects": [
+            {
+              "type": "nova",
+              "mult": 1.0,
+              "radius": 48,
+              "every": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evolutions": [
+    {
+      "level": 1,
+      "name": "Sootling",
+      "look": {
+        "atlas": "evolution-carbon-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 0,
+        "size": 0.748,
+        "foot_y": 0.85
+      }
+    },
+    {
+      "level": 25,
+      "name": "Sootpelt",
+      "look": {
+        "atlas": "evolution-carbon-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 1,
+        "size": 0.816,
+        "foot_y": 0.8571
+      }
+    },
+    {
+      "level": 50,
+      "name": "Smokemane",
+      "look": {
+        "atlas": "evolution-carbon-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 2,
+        "size": 0.85,
+        "foot_y": 0.8571
+      }
+    },
+    {
+      "level": 75,
+      "name": "Nightlynx",
+      "look": {
+        "atlas": "evolution-carbon-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 3,
+        "size": 0.901,
+        "foot_y": 0.8643
+      }
+    }
+  ],
+  "animation": {
+    "atlas": "attacks/Gr-attack-v2.png",
+    "scale": 1.3,
+    "anchors": [
+      0.797,
+      0.779,
+      0.747,
+      0.725
+    ],
+    "emitters": [
+      [
+        0.58,
+        0.78
+      ],
+      [
+        0.6,
+        0.65
+      ],
+      [
+        0.55,
+        0.48
+      ],
+      [
+        0.78,
+        0.62
+      ],
+      [
+        0.8,
+        0.78
+      ],
+      [
+        0.64,
+        0.66
+      ],
+      [
+        0.59,
+        0.78
+      ],
+      [
+        0.58,
+        0.78
+      ]
+    ],
+    "airborne": false,
+    "action": "Soot-black fluffy kitten/lynx with a smoky curled tail. Animate a sharp three-claw rake using shoulder/elbow/wrist and separate toes, hind legs bracing, neck ducking and tail curling."
+  }
+}

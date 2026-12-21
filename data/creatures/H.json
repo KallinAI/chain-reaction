@@ -1,0 +1,39 @@
+{
+  "id": "H",
+  "class": "alkali",
+  "name": "Puffjack",
+  "rarity": "uncommon",
+  "desc": "Fires bolts and pushes enemies back.",
+  "look": {"body": "jelly", "size": 0.86, "legs": 0, "eyes": 2, "horns": 1, "spikes": 1, "tail": false, "hue": -0.133, "pattern": "stripes", "glow": true, "motion": "bell", "windup": 0.15, "attack_style": "iron_scale", "atlas": "painted/growth-01-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 0, "foot_y": 0.8438, "faces_right": true},
+  "stats": {"damage": 9, "rate": 1.2, "range": 76},
+  "attack": {"delivery": "bolt", "speed": 209, "effects": [{"type": "knockback", "distance": 15, "every": 2}]},
+  "active": {"name": "Backpressure", "desc": "Push enemies near the impact back 24 and deal 1.4× damage.", "target": "cluster", "cost": 12, "cooldown": 19, "radius": 32, "effects": [{"type": "knockback", "distance": 24}, {"type": "damage", "mult": 1.4}]},
+  "upgrades": [
+    {
+      "name": "Puffjack Attack",
+      "costs": [20, 44, 87, 166],
+      "tiers": [
+        {"name": "Forward Aim", "desc": "Gain 14% range.", "mods": {"range": 0.14}},
+        {"name": "More Pressure", "desc": "Knockback sends enemies 7 farther.", "mods": {"knockback.distance": 7}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Pressure Wave", "desc": "Every charged push goes 12 farther. Gain 22% attack rate.", "mods": {"knockback.distance": 12, "rate": 0.22}}
+      ]
+    },
+    {
+      "name": "Backpressure",
+      "costs": [16, 41, 82, 158],
+      "tiers": [
+        {"name": "First Signal", "desc": "Backpressure recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Wider Order", "desc": "Backpressure covers a radius 8 wider.", "mods": {"active.radius": 8}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Follow-up", "desc": "Backpressure recharges 4s faster. Gain 12% range.", "mods": {"active.cooldown": -4, "range": 0.12}}
+      ]
+    }
+  ],
+  "evolutions": [
+    {"level": 1, "name": "Puffjack", "look": {"atlas": "painted/growth-01-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 0, "foot_y": 0.8438, "faces_right": true}},
+    {"level": 25, "name": "Puffjack Drift", "look": {"size": 0.93, "horns": 2, "pattern": "stripes", "atlas": "painted/growth-01-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 1, "foot_y": 0.8304, "faces_right": true}},
+    {"level": 50, "name": "Puffjack Crown", "look": {"size": 1.0, "spikes": 3, "pattern": "rings", "atlas": "painted/growth-01-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 2, "foot_y": 0.817, "faces_right": true}},
+    {"level": 75, "name": "Puffjack Tide", "look": {"size": 1.1, "spikes": 5, "horns": 3, "pattern": "rings", "glow": true, "atlas": "painted/growth-01-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 3, "foot_y": 0.8125, "faces_right": true}}
+  ]
+}

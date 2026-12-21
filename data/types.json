@@ -1,0 +1,15 @@
+{
+  "strong_mult": 1.5,
+  "weak_mult": 0.5,
+  "order": ["alkali", "alkaline", "transition", "metalloid", "carbon", "halogen", "noble", "radioactive"],
+  "types": {
+    "alkali":      {"name": "Alkali",      "elements": ["Li", "Na", "K"],  "color": "#f5a623", "role": "Burst",   "blurb": "Unstable shells explode in an area. Slow reload.",           "strong": ["halogen", "carbon"],       "weak": ["metalloid", "noble"]},
+    "alkaline":    {"name": "Earth",    "elements": ["Mg", "Ca"],       "color": "#e9e4c8", "role": "Flare",   "blurb": "Magnesium-bright flashes slow or stun groups.",              "strong": ["halogen", "radioactive"],  "weak": ["carbon", "noble"]},
+    "transition":  {"name": "Metals",  "elements": ["Fe", "Cu", "Ti"], "color": "#4fb8ff", "role": "Conduct", "blurb": "Conductive arcs and metal strikes cut through groups.",                     "strong": ["metalloid", "radioactive"], "weak": ["carbon", "halogen"]},
+    "metalloid":   {"name": "Metalloid",   "elements": ["Si", "Ge"],       "color": "#a98bff", "role": "Signal",  "blurb": "Support: boosts neighbors' range and crits, marks targets.", "strong": ["alkali", "noble"],         "weak": ["transition", "radioactive"]},
+    "carbon":      {"name": "Lattice",      "elements": ["C"],              "color": "#b8c2cc", "role": "Lattice", "blurb": "Crystalline shards pierce through lines of enemies.",           "strong": ["transition", "alkaline"],  "weak": ["alkali", "radioactive"]},
+    "halogen":     {"name": "Halogen",     "elements": ["F", "Cl"],        "color": "#8fdc5a", "role": "Corrode", "blurb": "Acid shreds armor and deals damage over time.",             "strong": ["transition", "noble"],     "weak": ["alkali", "alkaline"]},
+    "noble":       {"name": "Noble",       "elements": ["Ne", "Ar", "Xe"], "color": "#ff5fa2", "role": "Glow",    "blurb": "A plasma beam that ramps up the longer it holds a target.",  "strong": ["alkali", "alkaline"],      "weak": ["metalloid", "halogen"]},
+    "radioactive": {"name": "Radioactive", "elements": ["U", "Pu"],        "color": "#f2e94e", "role": "Decay",   "blurb": "Lingering fields. Kills spread damage to nearby enemies.",   "strong": ["metalloid", "carbon"],     "weak": ["alkaline", "transition"]}
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "Mc",
+  "class": "transition",
+  "name": "Staggercrag",
+  "rarity": "rare",
+  "desc": "Lobs charged shots and splashes nearby enemies and briefly stuns enemies.",
+  "look": {"body": "beetle", "size": 1.07, "legs": 6, "eyes": 2, "horns": 1, "spikes": 3, "tail": false, "hue": 0.095, "pattern": "stripes", "glow": true, "motion": "stomp", "windup": 0.27, "attack_style": "salt_glob", "atlas": "painted/rare-06-v1.png", "atlas_columns": 3, "atlas_rows": 2, "sprite": 4, "foot_y": 0.7277, "faces_right": true},
+  "stats": {"damage": 20, "rate": 0.65, "range": 82},
+  "attack": {"delivery": "lob", "speed": 168, "effects": [{"type": "splash", "radius": 26, "mult": 0.44}, {"type": "stun", "time": 0.42, "every": 2}]},
+  "active": {"name": "Recoil Zone", "desc": "Stun a group for 1.25s and deal 1.5× damage.", "target": "cluster", "cost": 14, "cooldown": 18, "radius": 36, "effects": [{"type": "stun", "time": 1.25}, {"type": "damage", "mult": 1.5}]},
+  "upgrades": [
+    {
+      "name": "Staggercrag Attack",
+      "costs": [20, 44, 87, 166],
+      "tiers": [
+        {"name": "Quick Flight", "desc": "Lobs fly 22% faster.", "mods": {"speed": 0.22}},
+        {"name": "Wider Impact", "desc": "Increase splash radius by 7.", "mods": {"splash.radius": 7}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Fragment Impact", "desc": "Deal 25% more damage. Every third lob scatters two smaller blasts.", "mods": {"damage": 0.25}, "add_effects": [{"type": "cluster", "count": 2, "radius": 15, "mult": 0.35, "every": 3}]}
+      ]
+    },
+    {
+      "name": "Recoil Zone",
+      "costs": [16, 41, 82, 158],
+      "tiers": [
+        {"name": "First Signal", "desc": "Recoil Zone recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Wider Order", "desc": "Recoil Zone covers a radius 8 wider.", "mods": {"active.radius": 8}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Follow-up", "desc": "Recoil Zone recharges 4s faster. Gain 12% range.", "mods": {"active.cooldown": -4, "range": 0.12}}
+      ]
+    }
+  ]
+}

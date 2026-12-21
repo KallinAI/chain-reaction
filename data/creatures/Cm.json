@@ -1,0 +1,33 @@
+{
+  "id": "Cm",
+  "class": "radioactive",
+  "name": "Mossrelay",
+  "rarity": "rare",
+  "desc": "Sends out pulses and deals lingering damage and passes its radiation to nearby survivors.",
+  "look": {"body": "blob", "size": 1.03, "legs": 0, "eyes": 2, "horns": 0, "spikes": 0, "tail": false, "hue": 0.057, "pattern": "spots", "glow": true, "motion": "spit", "windup": 0.19, "attack_style": "chalk_tide", "atlas": "painted/rare-03-v1.png", "atlas_columns": 3, "atlas_rows": 2, "sprite": 5, "foot_y": 0.7589, "faces_right": true},
+  "stats": {"damage": 8, "rate": 0.95, "range": 65},
+  "attack": {"delivery": "pulse", "effects": [{"type": "dot", "kind": "rad", "dps": 2.7, "time": 3}, {"type": "contagion", "range": 43}]},
+  "active": {"name": "Spore Relay", "desc": "Leave a decay field dealing 7 damage/s for 5s.", "target": "cluster", "cost": 11, "cooldown": 19, "radius": 30, "effects": [{"type": "field", "dps": 7, "radius": 29, "time": 5, "kind": "rad"}]},
+  "upgrades": [
+    {
+      "name": "Mossrelay Attack",
+      "costs": [18, 42, 87, 166],
+      "tiers": [
+        {"name": "Widen Ring", "desc": "Gain 14% pulse range.", "mods": {"range": 0.14}},
+        {"name": "Long Burn", "desc": "Damage-over-time effects last 1s longer.", "mods": {"dot.time": 1}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Far-Flung Spores", "desc": "Radiation reaches survivors up to 18 farther away and lasts 0.8s longer.", "mods": {"contagion.range": 18, "dot.time": 0.8}}
+      ]
+    },
+    {
+      "name": "Spore Relay",
+      "costs": [16, 39, 82, 156],
+      "tiers": [
+        {"name": "First Signal", "desc": "Spore Relay recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Wider Order", "desc": "Spore Relay covers a radius 8 wider.", "mods": {"active.radius": 8}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Follow-up", "desc": "Spore Relay recharges 4s faster. Gain 12% range.", "mods": {"active.cooldown": -4, "range": 0.12}}
+      ]
+    }
+  ]
+}

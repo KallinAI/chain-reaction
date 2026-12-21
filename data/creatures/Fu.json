@@ -1,0 +1,260 @@
+{
+  "id": "Fu",
+  "class": "carbon",
+  "name": "Buckyorb",
+  "rarity": "common",
+  "desc": "A round graphite armadillo. Heavy shell-lobs splash and shove every third impact.",
+  "look": {
+    "body": "orb",
+    "size": 1.1,
+    "eyes": 2,
+    "legs": 4,
+    "pattern": "rings",
+    "atlas": "creatures-carbon-halogen-v2.png",
+    "sprite": 2,
+    "motion": "stomp",
+    "attack_style": "bucky_ball",
+    "attack_color": "#83e6df",
+    "windup": 0.3,
+    "attack_reach": 6.5
+  },
+  "stats": {
+    "damage": 22,
+    "rate": 0.65,
+    "range": 78
+  },
+  "attack": {
+    "delivery": "lob",
+    "effects": [
+      {
+        "type": "splash",
+        "radius": 25,
+        "mult": 0.4
+      },
+      {
+        "type": "knockback",
+        "distance": 10,
+        "every": 3
+      }
+    ],
+    "speed": 165
+  },
+  "active": {
+    "name": "Carbon Cage",
+    "target": "cluster",
+    "effects": [
+      {
+        "type": "stun",
+        "time": 1.2
+      },
+      {
+        "type": "damage",
+        "mult": 2.5
+      }
+    ],
+    "cost": 15,
+    "cooldown": 24,
+    "radius": 34,
+    "desc": "Trap a radius-34 pack: stun for 1.2s and deal 2.5x damage."
+  },
+  "passives": [],
+  "upgrades": [
+    {
+      "name": "Roundhouse",
+      "costs": [
+        20,
+        45,
+        90,
+        165
+      ],
+      "tiers": [
+        {
+          "name": "Wide Roll",
+          "desc": "The splash grows 10 wider.",
+          "mods": {
+            "splash.radius": 10
+          }
+        },
+        {
+          "name": "Rolling Thunder",
+          "desc": "It shoves every 2nd lob instead of every 3rd, 8 farther.",
+          "mods": {
+            "knockback.every": -1,
+            "knockback.distance": 8
+          }
+        },
+        {
+          "name": "Dense Shell",
+          "desc": "+25% damage; lobs fly 25% faster.",
+          "mods": {
+            "damage": 0.25,
+            "speed": 0.25
+          }
+        },
+        {
+          "name": "Craterball",
+          "desc": "Capstone: +30% damage; every 3rd lob scatters 3 bursts at 35% damage within 18.",
+          "mods": {
+            "damage": 0.3
+          },
+          "add_effects": [
+            {
+              "type": "cluster",
+              "count": 3,
+              "mult": 0.35,
+              "radius": 18,
+              "every": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pentagon Shell",
+      "costs": [
+        15,
+        40,
+        85,
+        160
+      ],
+      "tiers": [
+        {
+          "name": "Cracked Armor",
+          "desc": "Hits permanently remove 1 armor.",
+          "mods": {},
+          "add_effects": [
+            {
+              "type": "shred",
+              "armor": 1
+            }
+          ]
+        },
+        {
+          "name": "High Bounce",
+          "desc": "+18% range; Carbon Cage traps a 10 wider pack.",
+          "mods": {
+            "range": 0.18,
+            "active.radius": 10
+          }
+        },
+        {
+          "name": "Tight Cage",
+          "desc": "Carbon Cage's stun lasts 0.5s longer.",
+          "mods": {
+            "stun.time": 0.5
+          }
+        },
+        {
+          "name": "Closed Cage",
+          "desc": "Capstone: Carbon Cage recharges 7s faster; hits make foes take 20% more damage for 3s.",
+          "mods": {
+            "active.cooldown": -7
+          },
+          "add_effects": [
+            {
+              "type": "mark",
+              "amount": 0.2,
+              "time": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evolutions": [
+    {
+      "level": 1,
+      "name": "Buckyorb",
+      "look": {
+        "atlas": "evolution-carbon-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 10,
+        "size": 0.968,
+        "foot_y": 0.694
+      }
+    },
+    {
+      "level": 25,
+      "name": "Buckyshell",
+      "look": {
+        "atlas": "evolution-carbon-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 11,
+        "size": 1.056,
+        "foot_y": 0.7011
+      }
+    },
+    {
+      "level": 50,
+      "name": "Facetball",
+      "look": {
+        "atlas": "evolution-carbon-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 12,
+        "size": 1.1,
+        "foot_y": 0.6904
+      }
+    },
+    {
+      "level": 75,
+      "name": "Craterback",
+      "look": {
+        "atlas": "evolution-carbon-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 13,
+        "size": 1.166,
+        "foot_y": 0.7011
+      }
+    }
+  ],
+  "animation": {
+    "atlas": "attacks/Fu-attack-v2.png",
+    "scale": 1.3,
+    "anchors": [
+      0.784,
+      0.757,
+      0.715,
+      0.698
+    ],
+    "emitters": [
+      [
+        0.63,
+        0.66
+      ],
+      [
+        0.64,
+        0.67
+      ],
+      [
+        0.65,
+        0.57
+      ],
+      [
+        0.67,
+        0.63
+      ],
+      [
+        0.69,
+        0.66
+      ],
+      [
+        0.65,
+        0.65
+      ],
+      [
+        0.63,
+        0.66
+      ],
+      [
+        0.63,
+        0.66
+      ]
+    ],
+    "airborne": false,
+    "action": "Round graphite armadillo with polygon shell plates, cyan seams, small face and four clawed feet. Shell plates hinge apart at the shoulders, forelegs tuck and extend, neck retracts then mouth opens. Do not simply rotate a ball image."
+  }
+}

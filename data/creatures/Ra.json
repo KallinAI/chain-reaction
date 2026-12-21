@@ -1,0 +1,33 @@
+{
+  "id": "Ra",
+  "class": "alkaline",
+  "name": "Radialume",
+  "rarity": "rare",
+  "desc": "Sends out pulses and briefly stuns enemies.",
+  "look": {"body": "orb", "size": 1.07, "legs": 0, "eyes": 2, "horns": 0, "spikes": 0, "tail": false, "hue": -0.095, "pattern": "stripes", "glow": true, "motion": "spit", "windup": 0.2, "attack_style": "chalk_tide", "atlas": "painted/rare-03-v1.png", "atlas_columns": 3, "atlas_rows": 2, "sprite": 1, "foot_y": 0.8036, "faces_right": true},
+  "stats": {"damage": 10, "rate": 0.88, "range": 68},
+  "attack": {"delivery": "pulse", "effects": [{"type": "stun", "time": 0.5, "every": 3}]},
+  "active": {"name": "Glow Halt", "desc": "Stun a group for 1.25s and deal 1.5× damage.", "target": "cluster", "cost": 11, "cooldown": 21, "radius": 36, "effects": [{"type": "stun", "time": 1.25}, {"type": "damage", "mult": 1.5}]},
+  "upgrades": [
+    {
+      "name": "Radialume Attack",
+      "costs": [20, 44, 87, 166],
+      "tiers": [
+        {"name": "Widen Ring", "desc": "Gain 14% pulse range.", "mods": {"range": 0.14}},
+        {"name": "Long Glint", "desc": "Stuns last 0.25s longer.", "mods": {"stun.time": 0.25}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Echo Ring", "desc": "Deal 25% more damage. Every third pulse deals an extra burst within 35.", "mods": {"damage": 0.25}, "add_effects": [{"type": "nova", "radius": 35, "mult": 0.6, "every": 3}]}
+      ]
+    },
+    {
+      "name": "Glow Halt",
+      "costs": [16, 41, 82, 158],
+      "tiers": [
+        {"name": "First Signal", "desc": "Glow Halt recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Wider Order", "desc": "Glow Halt covers a radius 8 wider.", "mods": {"active.radius": 8}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Follow-up", "desc": "Glow Halt recharges 4s faster. Gain 12% range.", "mods": {"active.cooldown": -4, "range": 0.12}}
+      ]
+    }
+  ]
+}

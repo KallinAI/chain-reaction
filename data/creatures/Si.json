@@ -1,0 +1,262 @@
+{
+  "id": "Si",
+  "class": "metalloid",
+  "name": "Glassweaver",
+  "rarity": "common",
+  "desc": "A living-glass spider. Twin silk shards slow two lanes while a reach aura helps its neighbors.",
+  "look": {
+    "body": "beetle",
+    "size": 1,
+    "legs": 8,
+    "eyes": 4,
+    "pattern": "rings",
+    "glow": true,
+    "atlas": "creatures-transition-metalloid-v1.png",
+    "sprite": 5,
+    "motion": "weave",
+    "attack_style": "glass_thread",
+    "attack_color": "#bfbaff",
+    "windup": 0.3,
+    "attack_reach": 2.5
+  },
+  "stats": {
+    "damage": 7,
+    "rate": 0.6,
+    "range": 86
+  },
+  "attack": {
+    "delivery": "line",
+    "effects": [
+      {
+        "type": "slow",
+        "amount": 0.25,
+        "time": 2
+      }
+    ],
+    "speed": 260,
+    "pierce": 3,
+    "targets": 2,
+    "spread": 14,
+    "reach": 1.25
+  },
+  "active": {
+    "name": "Silk Prism",
+    "target": "cluster",
+    "effects": [
+      {
+        "type": "field",
+        "dps": 3,
+        "time": 5,
+        "radius": 34,
+        "kind": "acid"
+      },
+      {
+        "type": "slow",
+        "amount": 0.45,
+        "time": 4
+      }
+    ],
+    "cost": 15,
+    "cooldown": 24,
+    "radius": 34,
+    "desc": "Weave a radius-34 acid web: 3 damage/s for 5s. Slow the caught pack 45% for 4s."
+  },
+  "passives": [
+    {
+      "type": "aura",
+      "radius": 70,
+      "range": 0.1
+    }
+  ],
+  "upgrades": [
+    {
+      "name": "Glass Silk",
+      "costs": [
+        20,
+        45,
+        90,
+        160
+      ],
+      "tiers": [
+        {
+          "name": "Long Filaments",
+          "desc": "Silk shards pierce 2 more foes.",
+          "mods": {
+            "attack.pierce": 2
+          }
+        },
+        {
+          "name": "Sticky Facets",
+          "desc": "Its slow is 15% stronger.",
+          "mods": {
+            "slow.amount": 0.15
+          }
+        },
+        {
+          "name": "Cutting Thread",
+          "desc": "+25% damage; shards strip 0.5 armor.",
+          "mods": {
+            "damage": 0.25
+          },
+          "add_effects": [
+            {
+              "type": "shred",
+              "armor": 0.5
+            }
+          ]
+        },
+        {
+          "name": "Prismatic Web",
+          "desc": "Capstone: +2 targets; hits make foes take 15% more damage for 3s.",
+          "mods": {
+            "targets": 2
+          },
+          "add_effects": [
+            {
+              "type": "mark",
+              "amount": 0.15,
+              "time": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Webkeeper",
+      "costs": [
+        15,
+        35,
+        80,
+        150
+      ],
+      "tiers": [
+        {
+          "name": "Shared Horizon",
+          "desc": "Its aura gives another +10% range.",
+          "mods": {
+            "aura.range": 0.1
+          }
+        },
+        {
+          "name": "Wide Web",
+          "desc": "Its aura reaches 18 farther.",
+          "mods": {
+            "aura.radius": 18
+          }
+        },
+        {
+          "name": "Dewdrops",
+          "desc": "Silk Prism recharges 5s faster; its web lasts 2s longer.",
+          "mods": {
+            "active.cooldown": -5,
+            "field.time": 2
+          }
+        },
+        {
+          "name": "World Weaver",
+          "desc": "Capstone: aura 70% stronger; the web is 12 wider.",
+          "mods": {
+            "aura.strength": 0.7,
+            "field.radius": 12
+          }
+        }
+      ]
+    }
+  ],
+  "evolutions": [
+    {
+      "level": 1,
+      "name": "Glassweaver",
+      "look": {
+        "atlas": "evolution-metalloid-v3.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 5,
+        "size": 0.88,
+        "foot_y": 0.6548
+      }
+    },
+    {
+      "level": 25,
+      "name": "Silkglass",
+      "look": {
+        "atlas": "evolution-metalloid-v3.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 6,
+        "size": 0.96,
+        "foot_y": 0.6762
+      }
+    },
+    {
+      "level": 50,
+      "name": "Prismweaver",
+      "look": {
+        "atlas": "evolution-metalloid-v3.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 7,
+        "size": 1,
+        "foot_y": 0.7117
+      }
+    },
+    {
+      "level": 75,
+      "name": "Web Oracle",
+      "look": {
+        "atlas": "evolution-metalloid-v3.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 8,
+        "size": 1.06,
+        "foot_y": 0.726
+      }
+    }
+  ],
+  "animation": {
+    "atlas": "attacks/Si-attack-v2.png",
+    "scale": 1.3,
+    "anchors": [
+      0.856,
+      0.856,
+      0.805,
+      0.784
+    ],
+    "emitters": [
+      [
+        0.64,
+        0.66
+      ],
+      [
+        0.68,
+        0.53
+      ],
+      [
+        0.69,
+        0.52
+      ],
+      [
+        0.82,
+        0.6
+      ],
+      [
+        0.83,
+        0.6
+      ],
+      [
+        0.7,
+        0.64
+      ],
+      [
+        0.66,
+        0.65
+      ],
+      [
+        0.64,
+        0.66
+      ]
+    ],
+    "airborne": false,
+    "action": "Front legs draw back and throw the web while mandibles open and rear legs brace."
+  }
+}

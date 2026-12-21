@@ -1,0 +1,12 @@
+{
+  "id": "Og",
+  "class": "noble",
+  "name": "Voidbell",
+  "rarity": "legendary",
+  "desc": "A hanging jelly holds a beam up to 3x power. Defeating its focus target releases the stored energy nearby.",
+  "look": {"body": "jelly", "size": 1.22, "eyes": 3, "spikes": 4, "pattern": "rings", "glow": true, "motion": "bell", "attack_style": "void_discharge", "attack_color": "#ffc9fb", "windup": 0.24, "atlas": "painted/legendary-v1.png", "atlas_columns": 3, "atlas_rows": 2, "sprite": 4, "foot_y": 0.8571, "faces_right": true},
+  "stats": {"damage": 9, "rate": 1, "range": 85},
+  "attack": {"delivery": "beam", "ramp_rate": 0.62, "ramp_max": 3, "effects": [{"type": "burst_on_kill", "mult": 0.85, "radius": 32, "scale_with_ramp": true}]},
+  "active": {"name": "Critical Density", "desc": "Run the beam and its discharges at full power for 3s.", "target": "self", "duration": 3, "effects": [{"type": "buff", "ramp_full": true}], "cost": 19, "cooldown": 29},
+  "upgrades": []
+}

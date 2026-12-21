@@ -1,0 +1,39 @@
+{
+  "id": "Ru",
+  "class": "transition",
+  "name": "Forkfin",
+  "rarity": "uncommon",
+  "desc": "Sends out chain arcs and hits armored enemies harder.",
+  "look": {"body": "serpent", "size": 1.1, "legs": 0, "eyes": 2, "horns": 2, "spikes": 0, "tail": true, "hue": 0.038, "pattern": "rings", "glow": false, "motion": "coil", "windup": 0.2, "attack_style": "copper_arc", "atlas": "painted/growth-06-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 8, "foot_y": 0.7812, "faces_right": false},
+  "stats": {"damage": 12, "rate": 0.91, "range": 76},
+  "attack": {"delivery": "chain", "jumps": 1, "jump_range": 40, "falloff": 0.55, "targets": 2, "effects": [{"type": "bonus", "vs": "armored", "mult": 1.4}]},
+  "active": {"name": "Twin Fork", "desc": "Gain two chain jumps and 20% attack speed for 4.5s.", "target": "self", "cost": 11, "cooldown": 22, "duration": 4.5, "effects": [{"type": "buff", "jumps": 2, "rate": 0.2}]},
+  "upgrades": [
+    {
+      "name": "Forkfin Attack",
+      "costs": [22, 46, 87, 166],
+      "tiers": [
+        {"name": "Open Circuit", "desc": "Gain one chain jump.", "mods": {"attack.jumps": 1}},
+        {"name": "Press the Edge", "desc": "Deal 20 percentage points more damage to favored targets.", "mods": {"bonus.mult": 0.2}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Long Link", "desc": "Jumps reach 14 farther and retain 8 percentage points more damage.", "mods": {"attack.jump_range": 14, "attack.falloff": 0.08}}
+      ]
+    },
+    {
+      "name": "Twin Fork",
+      "costs": [16, 43, 82, 160],
+      "tiers": [
+        {"name": "First Signal", "desc": "Twin Fork recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Ready Signal", "desc": "Twin Fork costs 3 less Charge.", "mods": {"active.cost": -3}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Hold the Signal", "desc": "Twin Fork recharges 4s faster. Gain 20% base damage.", "mods": {"active.cooldown": -4, "damage": 0.2}}
+      ]
+    }
+  ],
+  "evolutions": [
+    {"level": 1, "name": "Forkfin", "look": {"atlas": "painted/growth-06-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 8, "foot_y": 0.7812, "faces_right": false}},
+    {"level": 25, "name": "Forkfin Coil", "look": {"size": 1.17, "horns": 3, "pattern": "stripes", "atlas": "painted/growth-06-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 9, "foot_y": 0.8304, "faces_right": false}},
+    {"level": 50, "name": "Forkfin Crest", "look": {"size": 1.24, "spikes": 3, "pattern": "rings", "atlas": "painted/growth-06-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 10, "foot_y": 0.8125, "faces_right": false}},
+    {"level": 75, "name": "Forkfin Wyrm", "look": {"size": 1.34, "spikes": 5, "horns": 3, "pattern": "rings", "glow": true, "atlas": "painted/growth-06-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 11, "foot_y": 0.817, "faces_right": false}}
+  ]
+}

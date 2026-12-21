@@ -1,0 +1,19 @@
+.godot/
+export/
+# Written by tools/web/build.py for the length of an export.
+data/wild_packs.json
+
+# Local OS and Python files.
+.DS_Store
+._*
+__pycache__/
+*.py[cod]
+
+# Local environment settings.
+.env
+.env.*
+!.env.example
+
+# Website deployment tools and local Cloudflare state.
+web/node_modules/
+web/.wrangler/

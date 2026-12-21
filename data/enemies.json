@@ -1,0 +1,150 @@
+{
+  "kinds": {
+    "crawler": {
+      "name": "Crawler",
+      "hp": 30,
+      "speed": 38,
+      "armor": 0,
+      "charge": 3,
+      "xp": 3,
+      "leak": 1,
+      "radius": 5,
+      "points": 1,
+      "interval": 0.8
+    },
+    "skitter": {
+      "name": "Skitter",
+      "hp": 18,
+      "speed": 64,
+      "armor": 0,
+      "charge": 3,
+      "xp": 3,
+      "leak": 1,
+      "radius": 4,
+      "points": 1,
+      "interval": 0.5
+    },
+    "shardwing": {
+      "name": "Shardwing",
+      "hp": 23,
+      "speed": 48,
+      "armor": 0,
+      "charge": 3,
+      "xp": 3,
+      "leak": 1,
+      "radius": 6,
+      "points": 1,
+      "interval": 0.72
+    },
+    "brute": {
+      "name": "Brute",
+      "hp": 95,
+      "speed": 25,
+      "armor": 3,
+      "charge": 8,
+      "xp": 8,
+      "leak": 3,
+      "radius": 7,
+      "points": 3,
+      "interval": 1.5
+    },
+    "titan": {
+      "name": "Titan",
+      "hp": 900,
+      "speed": 15,
+      "armor": 3,
+      "charge": 60,
+      "xp": 80,
+      "leak": 10,
+      "radius": 11,
+      "points": 30,
+      "interval": 0
+    },
+    "warden": {
+      "name": "Warden",
+      "hp": 1800,
+      "speed": 13,
+      "armor": 4,
+      "charge": 100,
+      "xp": 200,
+      "leak": 12,
+      "radius": 13,
+      "points": 80,
+      "interval": 0
+    },
+    "colossus": {
+      "name": "Colossus",
+      "hp": 3200,
+      "speed": 11,
+      "armor": 5,
+      "charge": 200,
+      "xp": 400,
+      "leak": 20,
+      "radius": 15,
+      "points": 150,
+      "interval": 0
+    },
+    "behemoth": {
+      "name": "Behemoth",
+      "hp": 2800,
+      "speed": 12,
+      "armor": 5,
+      "charge": 150,
+      "xp": 260,
+      "leak": 14,
+      "radius": 14,
+      "points": 120,
+      "interval": 0
+    }
+  },
+  "affixes": {
+    "swift": {
+      "name": "Swift",
+      "desc": "+50% speed, -15% HP",
+      "speed_mult": 1.5,
+      "hp_mult": 0.85
+    },
+    "armored": {
+      "name": "Armored",
+      "desc": "+3 armor",
+      "armor_add": 3
+    },
+    "regen": {
+      "name": "Regenerating",
+      "desc": "Heals 3% of max HP per second",
+      "regen": 0.03
+    },
+    "shielded": {
+      "name": "Shielded",
+      "desc": "A shield worth 40% of HP absorbs damage first",
+      "shield": 0.4
+    },
+    "splitting": {
+      "name": "Splitting",
+      "desc": "Splits into 2 crawlers when killed",
+      "split": 2
+    }
+  },
+  "natives": {
+    "_doc": "A region's own natives (enemies of its element) carry its trait from wave `from` of the wave set's ring: late enough that the squad is out and earning before the trait bites. A save's first region keeps its natives plain and its bosses without mechanics: the squad there is still three creatures. The finale has no home element, so every enemy there carries its element's trait. Bosses use `bosses` instead.",
+    "from": {"0": 4, "1": 6, "2": 5, "3": 4},
+    "traits": {
+      "alkali": {"id": "volatile", "name": "Volatile", "desc": "Bursts when it dies: creatures beside it are dazed for 0.6s.", "radius": 36, "daze": 0.6},
+      "alkaline": {"id": "flaring", "name": "Flaring", "desc": "Below a third of its health it flares up and runs 25% faster.", "threshold": 0.33, "speed": 0.25},
+      "transition": {"id": "tempered", "name": "Tempered", "desc": "No single hit takes more than 40% of its health. Damage over time ignores this.", "cap": 0.4},
+      "metalloid": {"id": "jamming", "name": "Jamming", "desc": "Creatures beside it can't use actives, and their auras go quiet.", "radius": 40},
+      "carbon": {"id": "bonded", "name": "Bonded", "desc": "Takes 30% less damage while another Bonded native walks close beside it.", "radius": 22, "reduce": 0.3},
+      "halogen": {"id": "shrouded", "name": "Shrouded", "desc": "Direct hits from long range deal 35% less. Close creatures, fields and damage over time cut through.", "range": 55, "reduce": 0.35},
+      "noble": {"id": "inert", "name": "Inert", "desc": "Can't be slowed, stunned or knocked back."},
+      "radioactive": {"id": "irradiating", "name": "Irradiating", "desc": "Leaves fallout where it dies for 5s: creatures standing in it attack 20% slower.", "radius": 36, "time": 5, "slow": 0.2}
+    },
+    "daze_guard": 3.0
+  },
+  "bosses": {
+    "_doc": "One mechanic per boss. None of them fire in a save's first region.",
+    "titan": {"id": "stomp", "name": "Stomp", "desc": "Rears up every 9s, then stomps: creatures beside it are dazed for 1.2s.", "every": 9, "windup": 1.0, "radius": 46, "daze": 1.2},
+    "warden": {"id": "rally", "name": "Rally", "desc": "At 66% and 33% health it calls a pack of natives into the lane.", "at": [0.66, 0.33], "pack": 0.3, "max": 10},
+    "behemoth": {"id": "charge", "name": "Charge", "desc": "At 75%, 50% and 25% health it shakes off every effect and charges for 2s.", "at": [0.75, 0.5, 0.25], "time": 2.0, "speed": 2.0},
+    "colossus": {"id": "siege", "name": "Siege", "desc": "Every 10s it marks the creature that has hurt it most, then knocks it out for 3s.", "every": 10, "windup": 1.2, "daze": 3.0}
+  }
+}

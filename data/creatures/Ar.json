@@ -1,0 +1,259 @@
+{
+  "id": "Ar",
+  "class": "noble",
+  "name": "Dreamdrift",
+  "rarity": "common",
+  "desc": "A sleepy pink jellyfish. Gentle pulses slow a crowd, with a stronger dream-wave every fourth beat.",
+  "look": {
+    "body": "jelly",
+    "size": 1.1,
+    "eyes": 2,
+    "pattern": "rings",
+    "glow": true,
+    "atlas": "creatures-noble-radioactive-v1.png",
+    "sprite": 1,
+    "motion": "bell",
+    "attack_style": "dream_ripple",
+    "attack_color": "#d9b1ff",
+    "windup": 0.32,
+    "attack_reach": 2.5
+  },
+  "stats": {
+    "damage": 6,
+    "rate": 0.6,
+    "range": 62
+  },
+  "attack": {
+    "delivery": "pulse",
+    "effects": [
+      {
+        "type": "slow",
+        "amount": 0.3,
+        "time": 1.8
+      },
+      {
+        "type": "nova",
+        "mult": 0.4,
+        "radius": 34,
+        "every": 4
+      }
+    ]
+  },
+  "active": {
+    "name": "Dreamtide",
+    "target": "all_in_range",
+    "effects": [
+      {
+        "type": "stun",
+        "time": 1.2
+      },
+      {
+        "type": "slow",
+        "amount": 0.5,
+        "time": 4
+      }
+    ],
+    "cost": 15,
+    "cooldown": 25,
+    "desc": "Stun every foe in range for 1.2s, then slow them 50% for 4s."
+  },
+  "passives": [],
+  "upgrades": [
+    {
+      "name": "Deep Sleep",
+      "costs": [
+        15,
+        40,
+        85,
+        160
+      ],
+      "tiers": [
+        {
+          "name": "Long Dreams",
+          "desc": "Its slow lasts 1.5s longer.",
+          "mods": {
+            "slow.time": 1.5
+          }
+        },
+        {
+          "name": "Drowsy Tide",
+          "desc": "Its slow is 15% stronger.",
+          "mods": {
+            "slow.amount": 0.15
+          }
+        },
+        {
+          "name": "Soft Bell",
+          "desc": "The dream-wave comes every 3rd pulse instead of every 4th.",
+          "mods": {
+            "nova.every": -1
+          }
+        },
+        {
+          "name": "Lucid Sea",
+          "desc": "Capstone: the dream-wave deals 60% more and reaches 20 farther; every 4th pulse stuns for 0.4s.",
+          "mods": {
+            "nova.mult": 0.6,
+            "nova.radius": 20
+          },
+          "add_effects": [
+            {
+              "type": "stun",
+              "time": 0.4,
+              "every": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cloud Dancer",
+      "costs": [
+        15,
+        35,
+        80,
+        150
+      ],
+      "tiers": [
+        {
+          "name": "Shared Dreams",
+          "desc": "Gains a support aura: allies within 84 get +10% range.",
+          "mods": {},
+          "add_passives": [
+            {
+              "type": "aura",
+              "radius": 84,
+              "range": 0.1
+            }
+          ]
+        },
+        {
+          "name": "Long Tendrils",
+          "desc": "+20% range; its aura reaches 10 farther.",
+          "mods": {
+            "range": 0.2,
+            "aura.radius": 10
+          }
+        },
+        {
+          "name": "Lullaby",
+          "desc": "Dreamtide's stun lasts 0.4s longer.",
+          "mods": {
+            "stun.time": 0.4
+          }
+        },
+        {
+          "name": "Dreamkeeper",
+          "desc": "Capstone: Dreamtide recharges 8s faster; deals 50% more damage to slowed foes; aura 50% stronger.",
+          "mods": {
+            "active.cooldown": -8,
+            "aura.strength": 0.5
+          },
+          "add_effects": [
+            {
+              "type": "bonus",
+              "vs": "slowed",
+              "mult": 1.5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evolutions": [
+    {
+      "level": 1,
+      "name": "Dreamdrift",
+      "look": {
+        "atlas": "evolution-noble-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 5,
+        "size": 0.968,
+        "foot_y": 0.7011
+      }
+    },
+    {
+      "level": 25,
+      "name": "Dreambell",
+      "look": {
+        "atlas": "evolution-noble-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 6,
+        "size": 1.056,
+        "foot_y": 0.758
+      }
+    },
+    {
+      "level": 50,
+      "name": "Reverie",
+      "look": {
+        "atlas": "evolution-noble-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 7,
+        "size": 1.1,
+        "foot_y": 0.7794
+      }
+    },
+    {
+      "level": 75,
+      "name": "Star Cathedral",
+      "look": {
+        "atlas": "evolution-noble-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 8,
+        "size": 1.166,
+        "foot_y": 0.7758
+      }
+    }
+  ],
+  "animation": {
+    "atlas": "attacks/Ar-attack-v2.png",
+    "scale": 1.3,
+    "anchors": [
+      0.93,
+      0.93,
+      0.93,
+      0.93
+    ],
+    "emitters": [
+      [
+        0.5,
+        0.62
+      ],
+      [
+        0.5,
+        0.62
+      ],
+      [
+        0.5,
+        0.62
+      ],
+      [
+        0.5,
+        0.62
+      ],
+      [
+        0.5,
+        0.62
+      ],
+      [
+        0.5,
+        0.62
+      ],
+      [
+        0.5,
+        0.62
+      ],
+      [
+        0.5,
+        0.62
+      ]
+    ],
+    "airborne": true,
+    "action": "Sleepy pink-violet jellyfish with scalloped bell, soft mouth and long separate tentacles. Bell rim lobes fold inward then open, underside contracts, each tentacle curls upward then unfurls with different arcs. No whole-image squash."
+  }
+}

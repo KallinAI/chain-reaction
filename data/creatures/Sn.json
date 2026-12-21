@@ -1,0 +1,39 @@
+{
+  "id": "Sn",
+  "class": "transition",
+  "name": "Tinskip",
+  "rarity": "common",
+  "desc": "Lobs charged shots and scatters smaller blasts around its impact.",
+  "look": {"body": "beetle", "size": 1.0, "legs": 6, "eyes": 2, "horns": 2, "spikes": 2, "tail": false, "hue": 0.152, "pattern": "rings", "glow": false, "motion": "stomp", "windup": 0.23, "attack_style": "salt_glob", "atlas": "painted/growth-07-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 12, "foot_y": 0.7679, "faces_right": false},
+  "stats": {"damage": 11, "rate": 0.79, "range": 75},
+  "attack": {"delivery": "lob", "speed": 156, "effects": [{"type": "cluster", "count": 3, "mult": 0.26, "every": 1}]},
+  "active": {"name": "Tin Shower", "desc": "Fire eight piercing shards outward at 80% damage each.", "target": "self", "cost": 13, "cooldown": 18, "effects": [{"type": "shards", "count": 8, "mult": 0.8, "pierce": 3}]},
+  "upgrades": [
+    {
+      "name": "Tinskip Attack",
+      "costs": [22, 46, 87, 166],
+      "tiers": [
+        {"name": "Quick Flight", "desc": "Lobs fly 22% faster.", "mods": {"speed": 0.22}},
+        {"name": "Dense Fragments", "desc": "Add one blast to each cluster.", "mods": {"cluster.count": 1}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Fragment Impact", "desc": "Deal 25% more damage. Every third lob scatters two smaller blasts.", "mods": {"damage": 0.25}, "add_effects": [{"type": "cluster", "count": 2, "radius": 15, "mult": 0.35, "every": 3}]}
+      ]
+    },
+    {
+      "name": "Tin Shower",
+      "costs": [16, 43, 82, 160],
+      "tiers": [
+        {"name": "First Signal", "desc": "Tin Shower recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Ready Signal", "desc": "Tin Shower costs 3 less Charge.", "mods": {"active.cost": -3}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Hold the Signal", "desc": "Tin Shower recharges 4s faster. Gain 20% base damage.", "mods": {"active.cooldown": -4, "damage": 0.2}}
+      ]
+    }
+  ],
+  "evolutions": [
+    {"level": 1, "name": "Tinskip", "look": {"atlas": "painted/growth-07-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 12, "foot_y": 0.7679, "faces_right": false}},
+    {"level": 25, "name": "Tinskip Carapace", "look": {"size": 1.07, "horns": 3, "pattern": "stripes", "atlas": "painted/growth-07-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 13, "foot_y": 0.7277, "faces_right": false}},
+    {"level": 50, "name": "Tinskip Plate", "look": {"size": 1.14, "spikes": 3, "pattern": "rings", "atlas": "painted/growth-07-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 14, "foot_y": 0.7589, "faces_right": false}},
+    {"level": 75, "name": "Tinskip Bastion", "look": {"size": 1.24, "spikes": 5, "horns": 3, "pattern": "rings", "glow": true, "atlas": "painted/growth-07-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 15, "foot_y": 0.7723, "faces_right": false}}
+  ]
+}

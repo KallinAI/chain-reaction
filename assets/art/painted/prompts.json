@@ -1,0 +1,267 @@
+{
+  "generator": "Built-in ImageGen",
+  "cell_pixels": 224,
+  "atlases": [
+    {
+      "file": "painted/legendary-v1.png",
+      "columns": 3,
+      "rows": 2,
+      "models": [
+        "Fr",
+        "Cf",
+        "Cn",
+        "Ts",
+        "Og",
+        "Tc"
+      ],
+      "reference": "assets/art/evolution-noble-v2.png",
+      "prompt": "Use case stylized-concept. Produce ONE production atlas, exactly 3 equal columns by 2 equal rows with six isolated full-body game sprites. Genuine transparent PNG, no text or background. Keep each animal centered within its equal quadrant with 18% completely transparent gutters. Existing sprite sheet is a style reference only. Match its beautifully detailed hand-painted pixel-art look, novel organic alien companion anatomy, three-quarter front view facing right, punchy large color clusters, crisp dark outlines, high-contrast eyes, top-left light. No character or element can cross cells. Legendary animals should read at 36 pixels and show rich anatomy and subtle material accents at full size. TOP LEFT Flashquake, an orange-red igneous hedgehog ball with a furnace belly and large plates like curled magma splinters, fierce short snout; TOP MIDDLE Fissionhorn, elegant six-legged graphite stag-beast, bifurcated ivory-chartreuse luminous antlers with a small fork at each tip, muscular obsidian shoulders and brilliant warm core, no harsh radiation symbol; TOP RIGHT Phaseorb, a living suspended blue-silver mercury sphere with two dark eyes and seven beautiful crescent carapace sections caught in a tight orbit, spectral teal inner ring, no external effect; BOTTOM LEFT Etchweaver, vivid emerald-violet long armored serpent in an S-shaped coil, copper corroded scales spilling into bright chartreuse edges, dorsal fins and crescent jaws; BOTTOM MIDDLE Voidbell, mysterious magenta indigo abyssal jelly with delicate ruffled bell in layered obsidian and pearlescent lavender, a three-eyed inner galaxy and elegant sharply readable ribbons; BOTTOM RIGHT Tracewing, rare technetium bird with a single lime-green tracer eye set in a dark feathered face, yellow chartreuse wing markings and coherent charcoal feather anatomy. No horizon, shadows outside silhouette, checkerboard, labels, panels, or words."
+    },
+    {
+      "file": "painted/growth-01-v1.png",
+      "columns": 4,
+      "rows": 4,
+      "models": [
+        "H",
+        "He",
+        "Be",
+        "N"
+      ],
+      "reference": "assets/art/evolution-transition-v2.png",
+      "prompt": "Use case stylized-concept. Production transparent sprite atlas for a Godot elemental animal game. Appearance reference only: match hand-painted pixel-art rendering, deeply modeled organic forms, crisp readable silhouettes and dark outlines, painterly materials with chunky pixel clusters and concentrated highlights. Consistent three-quarter right-facing view, slightly overhead, top-left light. No robots, glyphs, clothes, interface, shadows outside the creatures, floors, labels, checkerboards, scenery, borders, panels, or background. Absolute requirement: empty pixels alpha 0, including gutters and corners. No gradients, vignettes, or glows outside silhouettes. Each full body centered individually in its specified equal cell with at least 16% transparent margin. Entire tails, horns and wings fit. Strict placement in reading order. EXACT FOUR equal columns and 4 equal rows. Each row contains one creature lineage, exactly four distinct full bodies side-by-side. Columns: 1 base, 2 juvenile, 3 mature, 4 elder. Same facing and footprint within the cell. Evolution makes proportions and appendages visibly change. ROW 1: Puffjack (Hydrogen), pink-orange pressure jelly with a rubbery inflated red bell, tiny antenna and springlike tentacles; later develops vents and tiered gills, palette amber and coral ember. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4.\nROW 2: Floatfin (Helium), violet floating jelly with tall ear fins, translucent balloon bell and long pink streamer tentacles, palette amethyst, pink and violet. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4.\nROW 3: Flashquill (Beryllium), ivory falcon with angular translucent quartz feathers and a pale golden beak, palette warm ivory, champagne mineral and pale teal. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4.\nROW 4: Frostgill (Nitrogen), silver frost serpent with rime branch horns, overlapping ice plates and snow-white belly, palette silver graphite and chalk quartz. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4."
+    },
+    {
+      "file": "painted/growth-02-v1.png",
+      "columns": 4,
+      "rows": 4,
+      "models": [
+        "O",
+        "Al",
+        "P",
+        "S"
+      ],
+      "reference": "assets/art/evolution-transition-v2.png",
+      "prompt": "Use case stylized-concept. Production transparent sprite atlas for a Godot elemental animal game. Appearance reference only: match hand-painted pixel-art rendering, deeply modeled organic forms, crisp readable silhouettes and dark outlines, painterly materials with chunky pixel clusters and concentrated highlights. Consistent three-quarter right-facing view, slightly overhead, top-left light. No robots, glyphs, clothes, interface, shadows outside the creatures, floors, labels, checkerboards, scenery, borders, panels, or background. Absolute requirement: empty pixels alpha 0, including gutters and corners. No gradients, vignettes, or glows outside silhouettes. Each full body centered individually in its specified equal cell with at least 16% transparent margin. Entire tails, horns and wings fit. Strict placement in reading order. EXACT FOUR equal columns and 4 equal rows. Each row contains one creature lineage, exactly four distinct full bodies side-by-side. Columns: 1 base, 2 juvenile, 3 mature, 4 elder. Same facing and footprint within the cell. Evolution makes proportions and appendages visibly change. ROW 1: Cinderlung (Oxygen), pale segmented caterpillar with a bright ember breathing sac and gently smoking vents, palette silver graphite and chalk quartz. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4.\nROW 2: Foilback (Aluminium), quick-looking silver foil beetle, sharply folded aluminum elytra and cobalt eye lenses; later mirrored plate armor, palette cobalt steel, titanium blue or warm copper. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4.\nROW 3: Wickspine (Phosphorus), crystal wick imp with orange phosphorus candle crests, luminous orange-white side seams and graphite base, palette silver graphite and chalk quartz. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4.\nROW 4: Sulfurrow (Sulfur), sulfur-colored mineral beetle with friable pale yellow shards and brittle white shell flakes, palette silver graphite and chalk quartz. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4."
+    },
+    {
+      "file": "painted/growth-03-v1.png",
+      "columns": 4,
+      "rows": 4,
+      "models": [
+        "Sc",
+        "V",
+        "Cr",
+        "Mn"
+      ],
+      "reference": "assets/art/evolution-transition-v2.png",
+      "prompt": "Use case stylized-concept. Production transparent sprite atlas for a Godot elemental animal game. Appearance reference only: match hand-painted pixel-art rendering, deeply modeled organic forms, crisp readable silhouettes and dark outlines, painterly materials with chunky pixel clusters and concentrated highlights. Consistent three-quarter right-facing view, slightly overhead, top-left light. No robots, glyphs, clothes, interface, shadows outside the creatures, floors, labels, checkerboards, scenery, borders, panels, or background. Absolute requirement: empty pixels alpha 0, including gutters and corners. No gradients, vignettes, or glows outside silhouettes. Each full body centered individually in its specified equal cell with at least 16% transparent margin. Entire tails, horns and wings fit. Strict placement in reading order. EXACT FOUR equal columns and 4 equal rows. Each row contains one creature lineage, exactly four distinct full bodies side-by-side. Columns: 1 base, 2 juvenile, 3 mature, 4 elder. Same facing and footprint within the cell. Evolution makes proportions and appendages visibly change. ROW 1: Clipclaw (Scandium), four-legged crawling animal with articulated feet, palette cobalt steel, titanium blue or warm copper. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4.\nROW 2: Forkcrest (Vanadium), birdlike animal, feathered or mineral wings, beak and talons, palette cobalt steel, titanium blue or warm copper. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4.\nROW 3: Chrometail (Chromium), long serpentine animal with a broad readable head and curving tail, palette cobalt steel, titanium blue or warm copper. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4.\nROW 4: Rattlelink (Manganese), four-legged crawling animal with articulated feet, palette cobalt steel, titanium blue or warm copper. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4."
+    },
+    {
+      "file": "painted/growth-04-v1.png",
+      "columns": 4,
+      "rows": 4,
+      "models": [
+        "Co",
+        "Ni",
+        "Zn",
+        "Ga"
+      ],
+      "reference": "assets/art/evolution-transition-v2.png",
+      "prompt": "Use case stylized-concept. Production transparent sprite atlas for a Godot elemental animal game. Appearance reference only: match hand-painted pixel-art rendering, deeply modeled organic forms, crisp readable silhouettes and dark outlines, painterly materials with chunky pixel clusters and concentrated highlights. Consistent three-quarter right-facing view, slightly overhead, top-left light. No robots, glyphs, clothes, interface, shadows outside the creatures, floors, labels, checkerboards, scenery, borders, panels, or background. Absolute requirement: empty pixels alpha 0, including gutters and corners. No gradients, vignettes, or glows outside silhouettes. Each full body centered individually in its specified equal cell with at least 16% transparent margin. Entire tails, horns and wings fit. Strict placement in reading order. EXACT FOUR equal columns and 4 equal rows. Each row contains one creature lineage, exactly four distinct full bodies side-by-side. Columns: 1 base, 2 juvenile, 3 mature, 4 elder. Same facing and footprint within the cell. Evolution makes proportions and appendages visibly change. ROW 1: Blueplume (Cobalt), birdlike animal, feathered or mineral wings, beak and talons, palette cobalt steel, titanium blue or warm copper. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4.\nROW 2: Shieldpecker (Nickel), birdlike animal, feathered or mineral wings, beak and talons, palette cobalt steel, titanium blue or warm copper. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4.\nROW 3: Flakejaw (Zinc), low broad six-legged armored beetle creature, palette cobalt steel, titanium blue or warm copper. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4.\nROW 4: Meltmidge (Gallium), silver-gallium droplet with pendulous reflective limbs and fluid mirror surfaces, palette cobalt steel, titanium blue or warm copper. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4."
+    },
+    {
+      "file": "painted/growth-05-v1.png",
+      "columns": 4,
+      "rows": 4,
+      "models": [
+        "Se",
+        "Rb",
+        "Y",
+        "Zr"
+      ],
+      "reference": "assets/art/evolution-transition-v2.png",
+      "prompt": "Use case stylized-concept. Production transparent sprite atlas for a Godot elemental animal game. Appearance reference only: match hand-painted pixel-art rendering, deeply modeled organic forms, crisp readable silhouettes and dark outlines, painterly materials with chunky pixel clusters and concentrated highlights. Consistent three-quarter right-facing view, slightly overhead, top-left light. No robots, glyphs, clothes, interface, shadows outside the creatures, floors, labels, checkerboards, scenery, borders, panels, or background. Absolute requirement: empty pixels alpha 0, including gutters and corners. No gradients, vignettes, or glows outside silhouettes. Each full body centered individually in its specified equal cell with at least 16% transparent margin. Entire tails, horns and wings fit. Strict placement in reading order. EXACT FOUR equal columns and 4 equal rows. Each row contains one creature lineage, exactly four distinct full bodies side-by-side. Columns: 1 base, 2 juvenile, 3 mature, 4 elder. Same facing and footprint within the cell. Evolution makes proportions and appendages visibly change. ROW 1: Sunlens (Selenium), floating globular animal, expressive eyes in a round body, palette lavender and opalescent prismatic glass. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4.\nROW 2: Fusehare (Rubidium), four-legged crawling animal with articulated feet, palette amber and coral ember. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4.\nROW 3: Longfeather (Yttrium), birdlike animal, feathered or mineral wings, beak and talons, palette cobalt steel, titanium blue or warm copper. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4.\nROW 4: Zirconback (Zirconium), low broad six-legged armored beetle creature, palette cobalt steel, titanium blue or warm copper. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4."
+    },
+    {
+      "file": "painted/growth-06-v1.png",
+      "columns": 4,
+      "rows": 4,
+      "models": [
+        "Nb",
+        "Mo",
+        "Ru",
+        "Pd"
+      ],
+      "reference": "assets/art/evolution-transition-v2.png",
+      "prompt": "Use case stylized-concept. Production transparent sprite atlas for a Godot elemental animal game. Appearance reference only: match hand-painted pixel-art rendering, deeply modeled organic forms, crisp readable silhouettes and dark outlines, painterly materials with chunky pixel clusters and concentrated highlights. Consistent three-quarter right-facing view, slightly overhead, top-left light. No robots, glyphs, clothes, interface, shadows outside the creatures, floors, labels, checkerboards, scenery, borders, panels, or background. Absolute requirement: empty pixels alpha 0, including gutters and corners. No gradients, vignettes, or glows outside silhouettes. Each full body centered individually in its specified equal cell with at least 16% transparent margin. Entire tails, horns and wings fit. Strict placement in reading order. EXACT FOUR equal columns and 4 equal rows. Each row contains one creature lineage, exactly four distinct full bodies side-by-side. Columns: 1 base, 2 juvenile, 3 mature, 4 elder. Same facing and footprint within the cell. Evolution makes proportions and appendages visibly change. ROW 1: Arcantler (Niobium), four-legged crawling animal with articulated feet, palette cobalt steel, titanium blue or warm copper. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4.\nROW 2: Milljaw (Molybdenum), low broad six-legged armored beetle creature, palette cobalt steel, titanium blue or warm copper. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4.\nROW 3: Forkfin (Ruthenium), long serpentine animal with a broad readable head and curving tail, palette cobalt steel, titanium blue or warm copper. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4.\nROW 4: Sievekit (Palladium), four-legged crawling animal with articulated feet, palette cobalt steel, titanium blue or warm copper. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4."
+    },
+    {
+      "file": "painted/growth-07-v1.png",
+      "columns": 4,
+      "rows": 4,
+      "models": [
+        "Ag",
+        "Cd",
+        "In",
+        "Sn"
+      ],
+      "reference": "assets/art/evolution-transition-v2.png",
+      "prompt": "Use case stylized-concept. Production transparent sprite atlas for a Godot elemental animal game. Appearance reference only: match hand-painted pixel-art rendering, deeply modeled organic forms, crisp readable silhouettes and dark outlines, painterly materials with chunky pixel clusters and concentrated highlights. Consistent three-quarter right-facing view, slightly overhead, top-left light. No robots, glyphs, clothes, interface, shadows outside the creatures, floors, labels, checkerboards, scenery, borders, panels, or background. Absolute requirement: empty pixels alpha 0, including gutters and corners. No gradients, vignettes, or glows outside silhouettes. Each full body centered individually in its specified equal cell with at least 16% transparent margin. Entire tails, horns and wings fit. Strict placement in reading order. EXACT FOUR equal columns and 4 equal rows. Each row contains one creature lineage, exactly four distinct full bodies side-by-side. Columns: 1 base, 2 juvenile, 3 mature, 4 elder. Same facing and footprint within the cell. Evolution makes proportions and appendages visibly change. ROW 1: Silverswift (Silver), birdlike animal, feathered or mineral wings, beak and talons, palette cobalt steel, titanium blue or warm copper. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4.\nROW 2: Duskrail (Cadmium), faceted living mineral creature with an expressive face, palette cobalt steel, titanium blue or warm copper. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4.\nROW 3: Indiglow (Indium), soft-bodied amphibious beast with a puddinglike silhouette, palette cobalt steel, titanium blue or warm copper. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4.\nROW 4: Tinskip (Tin), low broad six-legged armored beetle creature, palette cobalt steel, titanium blue or warm copper. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4."
+    },
+    {
+      "file": "painted/growth-08-v1.png",
+      "columns": 4,
+      "rows": 4,
+      "models": [
+        "Te",
+        "La",
+        "Ce",
+        "Pr"
+      ],
+      "reference": "assets/art/evolution-transition-v2.png",
+      "prompt": "Use case stylized-concept. Production transparent sprite atlas for a Godot elemental animal game. Appearance reference only: match hand-painted pixel-art rendering, deeply modeled organic forms, crisp readable silhouettes and dark outlines, painterly materials with chunky pixel clusters and concentrated highlights. Consistent three-quarter right-facing view, slightly overhead, top-left light. No robots, glyphs, clothes, interface, shadows outside the creatures, floors, labels, checkerboards, scenery, borders, panels, or background. Absolute requirement: empty pixels alpha 0, including gutters and corners. No gradients, vignettes, or glows outside silhouettes. Each full body centered individually in its specified equal cell with at least 16% transparent margin. Entire tails, horns and wings fit. Strict placement in reading order. EXACT FOUR equal columns and 4 equal rows. Each row contains one creature lineage, exactly four distinct full bodies side-by-side. Columns: 1 base, 2 juvenile, 3 mature, 4 elder. Same facing and footprint within the cell. Evolution makes proportions and appendages visibly change. ROW 1: Signalspindle (Tellurium), faceted living mineral creature with an expressive face, palette lavender and opalescent prismatic glass. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4.\nROW 2: Lensling (Lanthanum), floating bell-shaped soft-bodied animal, tentacles and eyes, palette lavender and opalescent prismatic glass. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4.\nROW 3: Sparkplow (Cerium), low broad six-legged armored beetle creature, palette cobalt steel, titanium blue or warm copper. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4.\nROW 4: Prismjay (Praseodymium), birdlike animal, feathered or mineral wings, beak and talons, palette lavender and opalescent prismatic glass. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4."
+    },
+    {
+      "file": "painted/growth-09-v1.png",
+      "columns": 4,
+      "rows": 4,
+      "models": [
+        "Nd",
+        "Sm",
+        "Eu",
+        "Gd"
+      ],
+      "reference": "assets/art/evolution-transition-v2.png",
+      "prompt": "Use case stylized-concept. Production transparent sprite atlas for a Godot elemental animal game. Appearance reference only: match hand-painted pixel-art rendering, deeply modeled organic forms, crisp readable silhouettes and dark outlines, painterly materials with chunky pixel clusters and concentrated highlights. Consistent three-quarter right-facing view, slightly overhead, top-left light. No robots, glyphs, clothes, interface, shadows outside the creatures, floors, labels, checkerboards, scenery, borders, panels, or background. Absolute requirement: empty pixels alpha 0, including gutters and corners. No gradients, vignettes, or glows outside silhouettes. Each full body centered individually in its specified equal cell with at least 16% transparent margin. Entire tails, horns and wings fit. Strict placement in reading order. EXACT FOUR equal columns and 4 equal rows. Each row contains one creature lineage, exactly four distinct full bodies side-by-side. Columns: 1 base, 2 juvenile, 3 mature, 4 elder. Same facing and footprint within the cell. Evolution makes proportions and appendages visibly change. ROW 1: Magnetmaw (Neodymium), floating globular animal, expressive eyes in a round body, palette cobalt steel, titanium blue or warm copper. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4.\nROW 2: Hammerhoof (Samarium), four-legged crawling animal with articulated feet, palette cobalt steel, titanium blue or warm copper. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4.\nROW 3: Redbeacon (Europium), faceted living mineral creature with an expressive face, palette lavender and opalescent prismatic glass. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4.\nROW 4: Scanwing (Gadolinium), birdlike animal, feathered or mineral wings, beak and talons, palette lavender and opalescent prismatic glass. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4."
+    },
+    {
+      "file": "painted/growth-10-v1.png",
+      "columns": 4,
+      "rows": 4,
+      "models": [
+        "Tb",
+        "Dy",
+        "Ho",
+        "Er"
+      ],
+      "reference": "assets/art/evolution-transition-v2.png",
+      "prompt": "Use case stylized-concept. Production transparent sprite atlas for a Godot elemental animal game. Appearance reference only: match hand-painted pixel-art rendering, deeply modeled organic forms, crisp readable silhouettes and dark outlines, painterly materials with chunky pixel clusters and concentrated highlights. Consistent three-quarter right-facing view, slightly overhead, top-left light. No robots, glyphs, clothes, interface, shadows outside the creatures, floors, labels, checkerboards, scenery, borders, panels, or background. Absolute requirement: empty pixels alpha 0, including gutters and corners. No gradients, vignettes, or glows outside silhouettes. Each full body centered individually in its specified equal cell with at least 16% transparent margin. Entire tails, horns and wings fit. Strict placement in reading order. EXACT FOUR equal columns and 4 equal rows. Each row contains one creature lineage, exactly four distinct full bodies side-by-side. Columns: 1 base, 2 juvenile, 3 mature, 4 elder. Same facing and footprint within the cell. Evolution makes proportions and appendages visibly change. ROW 1: Verdantick (Terbium), floating bell-shaped soft-bodied animal, tentacles and eyes, palette lavender and opalescent prismatic glass. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4.\nROW 2: Dynamoose (Dysprosium), four-legged crawling animal with articulated feet, palette cobalt steel, titanium blue or warm copper. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4.\nROW 3: Coilharp (Holmium), long serpentine animal with a broad readable head and curving tail, palette cobalt steel, titanium blue or warm copper. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4.\nROW 4: Fiberfin (Erbium), long serpentine animal with a broad readable head and curving tail, palette lavender and opalescent prismatic glass. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4."
+    },
+    {
+      "file": "painted/growth-11-v1.png",
+      "columns": 4,
+      "rows": 4,
+      "models": [
+        "Yb",
+        "Hf",
+        "Ta",
+        "W"
+      ],
+      "reference": "assets/art/evolution-transition-v2.png",
+      "prompt": "Use case stylized-concept. Production transparent sprite atlas for a Godot elemental animal game. Appearance reference only: match hand-painted pixel-art rendering, deeply modeled organic forms, crisp readable silhouettes and dark outlines, painterly materials with chunky pixel clusters and concentrated highlights. Consistent three-quarter right-facing view, slightly overhead, top-left light. No robots, glyphs, clothes, interface, shadows outside the creatures, floors, labels, checkerboards, scenery, borders, panels, or background. Absolute requirement: empty pixels alpha 0, including gutters and corners. No gradients, vignettes, or glows outside silhouettes. Each full body centered individually in its specified equal cell with at least 16% transparent margin. Entire tails, horns and wings fit. Strict placement in reading order. EXACT FOUR equal columns and 4 equal rows. Each row contains one creature lineage, exactly four distinct full bodies side-by-side. Columns: 1 base, 2 juvenile, 3 mature, 4 elder. Same facing and footprint within the cell. Evolution makes proportions and appendages visibly change. ROW 1: Quickquill (Ytterbium), yellow-violet owl fledgling with pendulum tail feathers and wide wings, palette lavender and opalescent prismatic glass. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4.\nROW 2: Platemole (Hafnium), low broad six-legged armored beetle creature, palette cobalt steel, titanium blue or warm copper. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4.\nROW 3: Guardhorn (Tantalum), four-legged crawling animal with articulated feet, palette cobalt steel, titanium blue or warm copper. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4.\nROW 4: Anvilneedle (Tungsten), sleek spear-shaped tungsten creature, four anvil-like dark metallic fins and blue core, palette cobalt steel, titanium blue or warm copper. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4."
+    },
+    {
+      "file": "painted/growth-12-v1.png",
+      "columns": 4,
+      "rows": 3,
+      "models": [
+        "Pb",
+        "Bi",
+        "Ac"
+      ],
+      "reference": "assets/art/evolution-transition-v2.png",
+      "prompt": "Use case stylized-concept. Production transparent sprite atlas for a Godot elemental animal game. Appearance reference only: match hand-painted pixel-art rendering, deeply modeled organic forms, crisp readable silhouettes and dark outlines, painterly materials with chunky pixel clusters and concentrated highlights. Consistent three-quarter right-facing view, slightly overhead, top-left light. No robots, glyphs, clothes, interface, shadows outside the creatures, floors, labels, checkerboards, scenery, borders, panels, or background. Absolute requirement: empty pixels alpha 0, including gutters and corners. No gradients, vignettes, or glows outside silhouettes. Each full body centered individually in its specified equal cell with at least 16% transparent margin. Entire tails, horns and wings fit. Strict placement in reading order. EXACT FOUR equal columns and 3 equal rows. Each row contains one creature lineage, exactly four distinct full bodies side-by-side. Columns: 1 base, 2 juvenile, 3 mature, 4 elder. Same facing and footprint within the cell. Evolution makes proportions and appendages visibly change. ROW 1: Leadfoot (Lead), heavy squat black lead isopod, broad segmented dull gray plates and blunt broad feet, palette cobalt steel, titanium blue or warm copper. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4.\nROW 2: Stepglass (Bismuth), faceted living mineral creature with an expressive face, palette cobalt steel, titanium blue or warm copper. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4.\nROW 3: Blueghost (Actinium), floating bell-shaped soft-bodied animal, tentacles and eyes, palette charcoal with luminous yellow-green. Preserve eyes and anatomy across its four stages. Show unmistakably different anatomy from small soft base, through a more angular juvenile, developed wing, horn, fin or shell anatomy at stage 3, to richly plated, crested or adorned adult stage 4."
+    },
+    {
+      "file": "painted/rare-01-v1.png",
+      "columns": 3,
+      "rows": 2,
+      "models": [
+        "As",
+        "Rh",
+        "Pm",
+        "Tm",
+        "Lu",
+        "Re"
+      ],
+      "reference": "assets/art/evolution-noble-v2.png",
+      "prompt": "One 3:2 game sprite atlas with EXACTLY three equal columns and two equal rows. Each is a separate centered RARE elemental animal. Match the hand-painted pixel-art style, richer detail and material on the creature, clear silhouette, consistent three-quarter right-facing perspective and warm upper-left light. Each image is a proper isolated cutout with genuine transparent alpha zero in margins. 17% padding on all sides. No lettering, background, panels, scenery or cast shadow. Keep all limbs inside their own cell. Every design has its own head shape, materials and strong contrast at 28 pixels. Exact order: row 1 column 1, Veiladder: a sinister sinuous lavender dust-viper covered in smoky semi-transparent mineral scales, triangular head and smoky green hood, pale throat with arsenic-like white flecks, tapered ribbon tail. row 1 column 2, Mirrormantle: a broad low armored silver quartz beetle striding on distinct black legs, its two mirror-thin elytra rise like reflective polished rhodium shutters with cobalt reflection at the edges, one white eye. row 1 column 3, Lanternmold: a soft growth of layered charcoal fungal caps on a squat toadlike body with a broad mouth, small spherical pools of radioactive golden-green light under shelf mushrooms, velvety moss. row 2 column 1, Threadseer: a thin lavender crystal loom animal with four spindly mantis legs and two long translucent antennae stretched parallel toward its target, pale ice-purple fibers braided around a narrow body. row 2 column 2, Brightfinder: a freely floating round alien lantern with a large central ice-lilac eye, petal lobes of optical glass with pale rose distortion and trailing organic ribbons, round silhouette; no floating accessories. row 2 column 3, Rhenowl: a broad shadow-black owl perched in air, swept-back copper filigree along the wings, cobalt feather tips and a concentrated white-hot spot glowing in a ring around one eye, bulky broad shoulders"
+    },
+    {
+      "file": "painted/rare-02-v1.png",
+      "columns": 3,
+      "rows": 2,
+      "models": [
+        "Os",
+        "Ir",
+        "Pt",
+        "Hg",
+        "Tl",
+        "At"
+      ],
+      "reference": "assets/art/evolution-noble-v2.png",
+      "prompt": "One 3:2 game sprite atlas with EXACTLY three equal columns and two equal rows. Each is a separate centered RARE elemental animal. Match the hand-painted pixel-art style, richer detail and material on the creature, clear silhouette, consistent three-quarter right-facing perspective and warm upper-left light. Each image is a proper isolated cutout with genuine transparent alpha zero in margins. 17% padding on all sides. No lettering, background, panels, scenery or cast shadow. Keep all limbs inside their own cell. Every design has its own head shape, materials and strong contrast at 28 pixels. Exact order: row 1 column 1, Gravityshell: a squat heavy pangolin-isopod built from dull bluish osmium boulders, enormous outer shell like a single rounded anvil, broad tusks and tiny icy eyes, very dark navy. row 1 column 2, Splinterlynx: a long leaping slate-gray wildcat with pronounced crystal tuft ears, amethyst iridium split shards along the shoulders and a single big furred tail, feline anatomy with narrow waist. row 1 column 3, Catalyss: an elegant platinum ivory serpent with broad flattened hood formed from pale silver mesh scales, amber vent gills on long organic body, jade accents in rows of small spots. row 2 column 1, Mirrorpool: a silver articulated metallic droplet creature with heavy mirror-drip tendrils and one black white eye, a large reflective polished-metal face, colors mercury white and gunmetal gray. row 2 column 2, Veilslug: a plush low broad plum-colored sea slug, violet rim frills with thin lime iridescence, long antennae like organic wire, cobalt weakly glowing underside. row 2 column 3, Etchfang: a pale teal viper with two long mint-green fangs, dark pine axial scales actively pocked with citrine corrosion and tapered cobra hood, low horizontal coil"
+    },
+    {
+      "file": "painted/rare-03-v1.png",
+      "columns": 3,
+      "rows": 2,
+      "models": [
+        "Rn",
+        "Ra",
+        "Pa",
+        "Np",
+        "Am",
+        "Cm"
+      ],
+      "reference": "assets/art/evolution-noble-v2.png",
+      "prompt": "One 3:2 game sprite atlas with EXACTLY three equal columns and two equal rows. Each is a separate centered RARE elemental animal. Match the hand-painted pixel-art style, richer detail and material on the creature, clear silhouette, consistent three-quarter right-facing perspective and warm upper-left light. Each image is a proper isolated cutout with genuine transparent alpha zero in margins. 17% padding on all sides. No lettering, background, panels, scenery or cast shadow. Keep all limbs inside their own cell. Every design has its own head shape, materials and strong contrast at 28 pixels. Exact order: row 1 column 1, Mistbell: a radon jelly resembling a storm cloud, thin translucent smoky bells nested one in another, hot pink bioluminescent center and rose-lavender trailing arms. row 1 column 2, Radialume: a round ivory radium crust animal with four stubby feet and a creamy mineral ruff, tiny yellow rings marking its broad brow and a candle-white belly, ginger-shaded eyes. row 1 column 3, Thinstreak: a thin sinuous almost skeletal decay snake black along the back with white lime narrow longitudinal stripes and a striking spiked crest, a long whip tail and extremely small footprint. row 2 column 1, Siltbeast: a heavy four-legged muddy olive musk ox with oversized blunt feet, richly textured green-bronze river-silt fur and spiraling acid-yellow shoulder vents, crouches low with horns low. row 2 column 2, Meterling: a near-perfect round onyx floating creature with a huge gold crystal detector eye and three tiny orange fins with stepped edges, smooth obsidian shell, a hard amber highlight. row 2 column 3, Mossrelay: three fused lobes of purple-gray soft tissue form a ground-hugging shapeless slime, luminous marigold spores sprouting from each lobe, one warm eye at the front",
+      "cleanup_prompt": "Background extraction edit. Preserve all six detailed painted elemental creatures and their exact pose, proportions, palettes, boundaries and exact grid positions. Remove ONLY the dark gray or smoky background matte outside each anatomical silhouette. Keep the pink tentacles, translucent scales, glowing eyes, fine ribs, tiny legs and sparks that belong to each creature. True transparent PNG, alpha strictly 0 between silhouettes and around the outside. No white sticker borders, checkerboard, background, geometric outlines, or new objects. The six grid cells remain equal and the silhouettes remain separate."
+    },
+    {
+      "file": "painted/rare-04-v1.png",
+      "columns": 3,
+      "rows": 2,
+      "models": [
+        "Bk",
+        "Es",
+        "Fm",
+        "Md",
+        "No",
+        "Lr"
+      ],
+      "reference": "assets/art/painted/rare-05-v1.png",
+      "prompt": "One 3:2 game sprite atlas with EXACTLY three equal columns and two equal rows. Each is a separate centered RARE elemental animal. Match the hand-painted pixel-art style, richer detail and material on the creature, clear silhouette, consistent three-quarter right-facing perspective and warm upper-left light. Each image is a proper isolated cutout with genuine transparent alpha zero in margins. 17% padding on all sides. No lettering, background, panels, scenery or cast shadow. Keep all limbs inside their own cell. Every design has its own head shape, materials and strong contrast at 28 pixels. Exact order: row 1 column 1, Junctioncap: a stout tall mineral fungus with four plantlike feet, single boxy charcoal cap with yellow veins like tree roots spreading around square corners. Curled fiber tail and lime highlights. row 1 column 2, Afterbolt: streamlined high-headed black and gold kingfisher with a very long fine bill, charcoal angular wings with amber dotted bands. Floating in a steep diving pose, cropped floor excluded.. row 1 column 3, Cradlegrub: a soft pale amber segmented curled grub with huge mandibles hugging an oval bright green pearl under its head, three tiny feet contrasting in silhouette. row 2 column 1, Endcap: a flat broad solar-yellow scarab with broad inward-swept pincers and rich black carapace panels, simple amber diamond patterns organically embedded in its rounded shell. row 2 column 2, Pulsarling: a hovering deep-purple jellyfish with brilliant electric yellow crescent collar, room between eight slender tentacles with magenta tips, compact neon pearlescent bell. row 2 column 3, Lockflare: a tall angular four-legged mineral golem creature made from smoky olive glass, a clear lime visor and an asymmetrical fan of three bright shards plus glowing yellow feet, predatory tilt IMPORTANT: Match the reference's actual alpha background and hard outside cutout edge. The sprites are only individual animals, each with air between legs. No sticker-style white padding, no rim blur, no soft shapes attached to the silhouette, no white underneath them, no other pixels beyond their anatomy. Junctioncap is a mushroom-roof creature, Afterbolt is a bird, Cradlegrub is pale amber, Endcap is a low black-gold beetle, Pulsarling is a deep purple jelly, Lockflare is a tall glass crystal animal. Strongly different shapes and hues."
+    },
+    {
+      "file": "painted/rare-05-v1.png",
+      "columns": 3,
+      "rows": 2,
+      "models": [
+        "Rf",
+        "Db",
+        "Sg",
+        "Bh",
+        "Hs",
+        "Mt"
+      ],
+      "reference": "assets/art/evolution-noble-v2.png",
+      "prompt": "ONE actual transparent PNG sprite atlas, precisely 3 equal columns by 2 equal rows, six isolated creatures. No text, props, background pixels, cast shadows or checkerboard, keep every body 16% from cell edges. Match existing hand-painted pixel art of the style reference, deep textures and thick large color groups, three-quarter perspective facing RIGHT. All limbs and appendages within cell. These are highly detailed RARE game characters. Each needs a distinct silhouette, distinct main material, unique head shape and restrained saturated accents. Row 1 column 1 Railshear (rutherfordium): long slim smooth pewter ribbon-eel with a sickle-shaped jaw, massively elongated dorsal crest like a single icy razor and a narrow aquamarine glow down the tail, main color pale silver. Row 1 column 2 Twinrail (dubnium): black and bronze two-headed swift with a split forked tail and outstretched double wings, primary amber bronze, each beak one blue eye. Row 1 column 3 Keelspire (seaborgium): tall prismatic slate-blue living mineral urchin on short legs, a luminous needle projecting long and straight from the face, translucent glacier gradients on long asymmetric dorsal panes, main arctic cobalt. Row 2 column 1 Shieldchime (bohrium): lilac-violet jelly creature with a naturally bell-shaped scalloped clear mantle, brass ribs, three coherent curved pendulum-like fleshy tendrils. Row 2 column 2 Crushshell (hassium): very compact quarry-black six-legged beetle, orange fissures, enormous protective hammer-shaped forehead and two clearly raised crushing foreclaws, main obsidian black. Row 2 column 3 Escortbane (meitnerium): slender blue-white crane with unusually long thin talons, a spear beak and a magenta swept plume, lean silhouette, main cream and gunmetal blue."
+    },
+    {
+      "file": "painted/rare-06-v1.png",
+      "columns": 3,
+      "rows": 2,
+      "models": [
+        "Ds",
+        "Rg",
+        "Nh",
+        "Fl",
+        "Mc",
+        "Lv"
+      ],
+      "reference": "assets/art/evolution-noble-v2.png",
+      "prompt": "ONE actual transparent PNG sprite atlas, precisely 3 equal columns by 2 equal rows, six isolated creatures. No text, props, background pixels, cast shadows or checkerboard, keep every body 16% from cell edges. Match existing hand-painted pixel art of the style reference, deep textures and thick large color groups, three-quarter perspective facing RIGHT. All limbs and appendages within cell. These are highly detailed RARE game characters. Each needs a distinct silhouette, distinct main material, unique head shape and restrained saturated accents. Row 1 column 1 Deepstrike (darmstadtium): low tawny and steel-blue badger creature with enormous triangular shovel paws, compressed head and dark copper shield-plates, heavy and low. Row 1 column 2 Raystalk (roentgenium): tall thin angular cyan mineral creature standing on tripod crystal limbs, three pale lime eyes in a narrow crystal crest and translucent scan vanes, main teal glass. Row 1 column 3 Backflash (nihonium): quick snake with white-silver mirror scales and cobra hood, crimson rust seam running down the back and white flashing belly, coil stays low and broad, no wings. Row 2 column 1 Heavygleam (flerovium): large mirror-coated indigo soft-body slug with capillary arched tendrils around an aquamarine optically clear resonant chamber, low smooth surface. Row 2 column 2 Staggercrag (moscovium): squat iridescent aubergine trilobite with a hump of rough dark shale and paired sapphire pincers, broad segmented paddle feet, main deep plum and black. Row 2 column 3 Facetgale (livermorium): proud white-and-champagne crystal gryphon with gray graphite wing filaments, long white feather fan and massive collar of transparent colorless diamonds, bright silver and white."
+    }
+  ]
+}

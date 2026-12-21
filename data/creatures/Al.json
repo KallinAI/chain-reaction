@@ -1,0 +1,39 @@
+{
+  "id": "Al",
+  "class": "transition",
+  "name": "Foilback",
+  "rarity": "uncommon",
+  "desc": "A bright beetle ricochets bolts through armor, leaving every enemy struck softer for the next hit.",
+  "look": {"body": "beetle", "legs": 6, "pattern": "stripes", "hue": 0.04, "motion": "pounce", "attack_style": "foil_ricochet", "attack_color": "#b9e6ff", "windup": 0.17, "atlas": "painted/growth-02-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 4, "foot_y": 0.7232, "faces_right": false},
+  "stats": {"damage": 9, "rate": 0.85, "range": 80},
+  "attack": {"delivery": "chain", "jumps": 2, "jump_range": 38, "falloff": 0.7, "effects": [{"type": "shred", "armor": 1}]},
+  "active": {"name": "Peel Plate", "desc": "Strip 3 armor from every enemy in range.", "target": "all_in_range", "effects": [{"type": "shred", "armor": 3}], "cost": 12, "cooldown": 22},
+  "upgrades": [
+    {
+      "name": "Ricochet",
+      "costs": [18, 42, 88, 170],
+      "tiers": [
+        {"name": "Polished Edge", "desc": "Add one ricochet.", "mods": {"attack.jumps": 1}},
+        {"name": "Spring Plate", "desc": "Ricochets reach 12 farther.", "mods": {"attack.jump_range": 12}},
+        {"name": "Triple Fold", "desc": "Deal 25% more damage.", "mods": {"damage": 0.25}},
+        {"name": "Pinball", "desc": "Add two ricochets and retain 10% more damage per jump.", "mods": {"attack.jumps": 2, "attack.falloff": 0.1}}
+      ]
+    },
+    {
+      "name": "Peeling Strike",
+      "costs": [16, 38, 84, 160],
+      "tiers": [
+        {"name": "Lift a Corner", "desc": "Each hit strips one more armor.", "mods": {"shred.armor": 1}},
+        {"name": "Fast Unwind", "desc": "Attack 20% faster.", "mods": {"rate": 0.2}},
+        {"name": "Bare Metal", "desc": "Peel Plate recharges 5s faster.", "mods": {"active.cooldown": -5}},
+        {"name": "Exposed", "desc": "Hits mark enemies for 3s, increasing damage taken by 18%.", "mods": {}, "add_effects": [{"type": "mark", "amount": 0.18, "time": 3}]}
+      ]
+    }
+  ],
+  "evolutions": [
+    {"level": 1, "name": "Foilback", "look": {"size": 0.9, "atlas": "painted/growth-02-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 4, "foot_y": 0.7232, "faces_right": false}},
+    {"level": 25, "name": "Foldshell", "look": {"size": 1.0, "horns": 1, "pattern": "rings", "atlas": "painted/growth-02-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 5, "foot_y": 0.7232, "faces_right": false}},
+    {"level": 50, "name": "Alloyhorn", "look": {"size": 1.08, "horns": 2, "spikes": 2, "pattern": "stripes", "atlas": "painted/growth-02-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 6, "foot_y": 0.7545, "faces_right": false}},
+    {"level": 75, "name": "Mirrorcarapace", "look": {"size": 1.16, "horns": 2, "spikes": 4, "pattern": "rings", "glow": true, "atlas": "painted/growth-02-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 7, "foot_y": 0.7589, "faces_right": false}}
+  ]
+}

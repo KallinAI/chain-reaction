@@ -1,0 +1,257 @@
+{
+  "id": "U",
+  "class": "radioactive",
+  "name": "Glowmoss",
+  "rarity": "common",
+  "desc": "A cheerful glowing salamander. Irradiates one foe at a time and gathers extra Charge each wave.",
+  "look": {
+    "body": "serpent",
+    "size": 1,
+    "legs": 4,
+    "tail": true,
+    "spikes": 4,
+    "pattern": "spots",
+    "glow": true,
+    "atlas": "creatures-noble-radioactive-v1.png",
+    "sprite": 5,
+    "motion": "spit",
+    "attack_style": "moss_wisp",
+    "attack_color": "#c7f85a",
+    "windup": 0.26,
+    "attack_reach": 4.5
+  },
+  "stats": {
+    "damage": 7,
+    "rate": 0.8,
+    "range": 76
+  },
+  "attack": {
+    "delivery": "bolt",
+    "effects": [
+      {
+        "type": "dot",
+        "dps": 3,
+        "time": 3,
+        "kind": "rad"
+      }
+    ],
+    "speed": 220
+  },
+  "active": {
+    "name": "Afterglow",
+    "target": "all_in_range",
+    "effects": [
+      {
+        "type": "dot",
+        "dps": 8,
+        "time": 4,
+        "kind": "rad"
+      },
+      {
+        "type": "slow",
+        "amount": 0.25,
+        "time": 3
+      }
+    ],
+    "cost": 14,
+    "cooldown": 22,
+    "desc": "Irradiate every foe in range for 8 damage/s for 4s and slow them 25% for 3s."
+  },
+  "passives": [
+    {
+      "type": "income",
+      "charge": 2
+    }
+  ],
+  "upgrades": [
+    {
+      "name": "Glow Glands",
+      "costs": [
+        15,
+        40,
+        85,
+        160
+      ],
+      "tiers": [
+        {
+          "name": "Bright Moss",
+          "desc": "Radiation deals 2 more damage/s.",
+          "mods": {
+            "dot.dps": 2
+          }
+        },
+        {
+          "name": "Layered Light",
+          "desc": "Radiation stacks once more.",
+          "mods": {
+            "dot.stacks": 1
+          }
+        },
+        {
+          "name": "Deep Glow",
+          "desc": "Radiation lasts 2s longer.",
+          "mods": {
+            "dot.time": 2
+          }
+        },
+        {
+          "name": "Green Comet",
+          "desc": "Capstone: +35% damage; when an irradiated foe dies, the radiation jumps to a foe within 48.",
+          "mods": {
+            "damage": 0.35
+          },
+          "add_effects": [
+            {
+              "type": "contagion",
+              "range": 48
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gentle Gatherer",
+      "costs": [
+        15,
+        35,
+        80,
+        150
+      ],
+      "tiers": [
+        {
+          "name": "Moss Harvest",
+          "desc": "Earns 3 more Charge each cleared wave.",
+          "mods": {
+            "income.charge": 3
+          }
+        },
+        {
+          "name": "Quick Scurry",
+          "desc": "+20% attack rate and +15% range.",
+          "mods": {
+            "rate": 0.2,
+            "range": 0.15
+          }
+        },
+        {
+          "name": "Warm Glow",
+          "desc": "Afterglow slows 15% more and recharges 4s faster.",
+          "mods": {
+            "slow.amount": 0.15,
+            "active.cooldown": -4
+          }
+        },
+        {
+          "name": "Glowing Home",
+          "desc": "Capstone: gains a support aura (allies within 84 deal +12% damage); Afterglow recharges 4s faster.",
+          "mods": {
+            "active.cooldown": -4
+          },
+          "add_passives": [
+            {
+              "type": "aura",
+              "radius": 84,
+              "damage": 0.12
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evolutions": [
+    {
+      "level": 1,
+      "name": "Glowmoss",
+      "look": {
+        "atlas": "evolution-radioactive-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 5,
+        "size": 0.88,
+        "foot_y": 0.6797
+      }
+    },
+    {
+      "level": 25,
+      "name": "Glowsprout",
+      "look": {
+        "atlas": "evolution-radioactive-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 6,
+        "size": 0.96,
+        "foot_y": 0.6904
+      }
+    },
+    {
+      "level": 50,
+      "name": "Fernlight",
+      "look": {
+        "atlas": "evolution-radioactive-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 7,
+        "size": 1,
+        "foot_y": 0.7011
+      }
+    },
+    {
+      "level": 75,
+      "name": "Radiant Frond",
+      "look": {
+        "atlas": "evolution-radioactive-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 8,
+        "size": 1.06,
+        "foot_y": 0.7153
+      }
+    }
+  ],
+  "animation": {
+    "atlas": "attacks/U-attack-v2.png",
+    "scale": 1.3,
+    "anchors": [
+      0.838,
+      0.784,
+      0.733,
+      0.73
+    ],
+    "emitters": [
+      [
+        0.67,
+        0.59
+      ],
+      [
+        0.67,
+        0.61
+      ],
+      [
+        0.68,
+        0.53
+      ],
+      [
+        0.73,
+        0.61
+      ],
+      [
+        0.75,
+        0.66
+      ],
+      [
+        0.69,
+        0.6
+      ],
+      [
+        0.67,
+        0.6
+      ],
+      [
+        0.67,
+        0.59
+      ]
+    ],
+    "airborne": false,
+    "action": "Lime-spotted glowing salamander with leaf-like crest, curling moss tail and four jointed legs. Jaw hinges open, neck stretches, crest leaves unfold and tail tip spirals while fingers plant."
+  }
+}

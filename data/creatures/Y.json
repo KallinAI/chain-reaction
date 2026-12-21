@@ -1,0 +1,39 @@
+{
+  "id": "Y",
+  "class": "transition",
+  "name": "Longfeather",
+  "rarity": "uncommon",
+  "desc": "Fires piercing shards and hits uninjured enemies harder.",
+  "look": {"body": "bird", "size": 0.93, "legs": 2, "eyes": 2, "horns": 1, "spikes": 3, "tail": false, "hue": -0.057, "pattern": "spots", "glow": false, "motion": "flutter", "windup": 0.22, "attack_style": "rose_lance", "atlas": "painted/growth-05-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 8, "foot_y": 0.8393, "faces_right": false},
+  "stats": {"damage": 13, "rate": 0.81, "range": 97},
+  "attack": {"delivery": "line", "pierce": 2, "speed": 329, "targeting": "weak", "effects": [{"type": "bonus", "vs": "full_hp", "mult": 1.4}]},
+  "active": {"name": "High Arc", "desc": "Gain 35% range and 25% damage for 5s.", "target": "self", "cost": 14, "cooldown": 22, "duration": 5, "effects": [{"type": "buff", "range": 0.35, "damage": 0.25}]},
+  "upgrades": [
+    {
+      "name": "Longfeather Attack",
+      "costs": [18, 42, 87, 166],
+      "tiers": [
+        {"name": "Piercing Angle", "desc": "Pierce one additional target.", "mods": {"attack.pierce": 1}},
+        {"name": "Press the Edge", "desc": "Deal 20 percentage points more damage to favored targets.", "mods": {"bonus.mult": 0.2}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Clear Through", "desc": "Pierce one more target and deal 30% more damage.", "mods": {"attack.pierce": 1, "damage": 0.3}}
+      ]
+    },
+    {
+      "name": "High Arc",
+      "costs": [16, 39, 82, 156],
+      "tiers": [
+        {"name": "First Signal", "desc": "High Arc recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Ready Signal", "desc": "High Arc costs 3 less Charge.", "mods": {"active.cost": -3}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Hold the Signal", "desc": "High Arc recharges 4s faster. Gain 20% base damage.", "mods": {"active.cooldown": -4, "damage": 0.2}}
+      ]
+    }
+  ],
+  "evolutions": [
+    {"level": 1, "name": "Longfeather", "look": {"atlas": "painted/growth-05-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 8, "foot_y": 0.8393, "faces_right": false}},
+    {"level": 25, "name": "Longfeather Fledge", "look": {"size": 1.0, "horns": 2, "pattern": "stripes", "atlas": "painted/growth-05-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 9, "foot_y": 0.8125, "faces_right": false}},
+    {"level": 50, "name": "Longfeather Pinion", "look": {"size": 1.07, "spikes": 3, "pattern": "rings", "atlas": "painted/growth-05-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 10, "foot_y": 0.7589, "faces_right": false}},
+    {"level": 75, "name": "Longfeather Soar", "look": {"size": 1.17, "spikes": 5, "horns": 3, "pattern": "rings", "glow": true, "atlas": "painted/growth-05-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 11, "foot_y": 0.7679, "faces_right": false}}
+  ]
+}

@@ -1,0 +1,589 @@
+{
+ "cards": [
+  {
+   "id": "alk_fuse",
+   "scope": "alkali",
+   "rarity": "common",
+   "name": "Short Fuse",
+   "desc": "Alkali creatures attack 20% faster.",
+   "mods": {
+    "rate": 0.2
+   }
+  },
+  {
+   "id": "alk_volatile",
+   "scope": "alkali",
+   "rarity": "common",
+   "name": "Volatile Core",
+   "desc": "Alkali hits also splash foes within 22 for 30% damage.",
+   "mods": {},
+   "add_effects": [
+    {
+     "type": "splash",
+     "radius": 22,
+     "mult": 0.3
+    }
+   ]
+  },
+  {
+   "id": "alk_chain",
+   "scope": "alkali",
+   "rarity": "rare",
+   "name": "Chain Detonation",
+   "desc": "Foes killed by Alkali creatures explode for 50% damage within 26.",
+   "mods": {},
+   "add_effects": [
+    {
+     "type": "burst_on_kill",
+     "mult": 0.5,
+     "radius": 26
+    }
+   ]
+  },
+  {
+   "id": "alk_flashpoint",
+   "scope": "alkali",
+   "rarity": "epic",
+   "name": "Flashpoint",
+   "desc": "Alkali creatures deal +40% damage, and their actives recharge 4s faster.",
+   "mods": {
+    "damage": 0.4,
+    "active.cooldown": -4
+   }
+  },
+  {
+   "id": "ear_grit",
+   "scope": "alkaline",
+   "rarity": "common",
+   "name": "Grit",
+   "desc": "Earth hits slow foes 20% for 1.5s.",
+   "mods": {},
+   "add_effects": [
+    {
+     "type": "slow",
+     "amount": 0.2,
+     "time": 1.5
+    }
+   ]
+  },
+  {
+   "id": "ear_bedrock",
+   "scope": "alkaline",
+   "rarity": "common",
+   "name": "Bedrock",
+   "desc": "Earth creatures deal +30% damage to slowed foes.",
+   "mods": {},
+   "add_effects": [
+    {
+     "type": "bonus",
+     "vs": "slowed",
+     "mult": 1.3
+    }
+   ]
+  },
+  {
+   "id": "ear_quake",
+   "scope": "alkaline",
+   "rarity": "rare",
+   "name": "Aftershock",
+   "desc": "Every 4th Earth attack stuns its targets for 0.6s.",
+   "mods": {},
+   "add_effects": [
+    {
+     "type": "stun",
+     "time": 0.6,
+     "every": 4
+    }
+   ]
+  },
+  {
+   "id": "ear_avalanche",
+   "scope": "alkaline",
+   "rarity": "epic",
+   "name": "Avalanche",
+   "desc": "Earth creatures attack 25% faster and hit 1 more target.",
+   "mods": {
+    "rate": 0.25,
+    "targets": 1
+   }
+  },
+  {
+   "id": "tr_conduct",
+   "scope": "transition",
+   "rarity": "common",
+   "name": "Conductive",
+   "desc": "Transition hits strip 1 armor.",
+   "mods": {},
+   "add_effects": [
+    {
+     "type": "shred",
+     "armor": 1
+    }
+   ]
+  },
+  {
+   "id": "tr_overcharge",
+   "scope": "transition",
+   "rarity": "common",
+   "name": "Overcharge",
+   "desc": "Transition creatures deal +25% damage.",
+   "mods": {
+    "damage": 0.25
+   }
+  },
+  {
+   "id": "tr_arcflash",
+   "scope": "transition",
+   "rarity": "rare",
+   "name": "Arc Flash",
+   "desc": "Every 3rd Transition attack also shocks every foe within 40 for 60% damage.",
+   "mods": {},
+   "add_effects": [
+    {
+     "type": "nova",
+     "mult": 0.6,
+     "radius": 40,
+     "every": 3
+    }
+   ]
+  },
+  {
+   "id": "tr_magnet",
+   "scope": "transition",
+   "rarity": "epic",
+   "name": "Magnetic Field",
+   "desc": "Transition creatures get +20% range, and their hits make foes take +15% damage for 3s.",
+   "mods": {
+    "range": 0.2
+   },
+   "add_effects": [
+    {
+     "type": "mark",
+     "amount": 0.15,
+     "time": 3
+    }
+   ]
+  },
+  {
+   "id": "me_lattice",
+   "scope": "metalloid",
+   "rarity": "common",
+   "name": "Lattice",
+   "desc": "Metalloid creatures get +20% range.",
+   "mods": {
+    "range": 0.2
+   }
+  },
+  {
+   "id": "me_signal",
+   "scope": "metalloid",
+   "rarity": "common",
+   "name": "Signal Boost",
+   "desc": "Metalloid auras are 30% stronger.",
+   "mods": {
+    "aura.strength": 0.3
+   }
+  },
+  {
+   "id": "me_lock",
+   "scope": "metalloid",
+   "rarity": "rare",
+   "name": "Target Lock",
+   "desc": "Metalloid hits make foes take +20% damage for 4s.",
+   "mods": {},
+   "add_effects": [
+    {
+     "type": "mark",
+     "amount": 0.2,
+     "time": 4
+    }
+   ]
+  },
+  {
+   "id": "me_array",
+   "scope": "metalloid",
+   "rarity": "epic",
+   "name": "Array",
+   "desc": "Metalloid creatures hit 1 more target and attack 30% faster.",
+   "mods": {
+    "targets": 1,
+    "rate": 0.3
+   }
+  },
+  {
+   "id": "cb_hone",
+   "scope": "carbon",
+   "rarity": "common",
+   "name": "Honed Edges",
+   "desc": "Carbon creatures deal +25% damage.",
+   "mods": {
+    "damage": 0.25
+   }
+  },
+  {
+   "id": "cb_facets",
+   "scope": "carbon",
+   "rarity": "common",
+   "name": "Facets",
+   "desc": "Carbon creatures get +12% critical hit chance.",
+   "mods": {
+    "crit": 0.12
+   }
+  },
+  {
+   "id": "cb_ap",
+   "scope": "carbon",
+   "rarity": "rare",
+   "name": "Armor Piercing",
+   "desc": "Carbon hits ignore armor.",
+   "mods": {
+    "armor_pierce": 1
+   }
+  },
+  {
+   "id": "cb_rain",
+   "scope": "carbon",
+   "rarity": "epic",
+   "name": "Diamond Rain",
+   "desc": "Carbon creatures hit 1 more target, and their critical hits deal +50% more.",
+   "mods": {
+    "targets": 1,
+    "crit_mult": 0.5
+   }
+  },
+  {
+   "id": "ha_caustic",
+   "scope": "halogen",
+   "rarity": "common",
+   "name": "Caustic",
+   "desc": "Halogen hits leave acid: 4 damage/s for 3s.",
+   "mods": {},
+   "add_effects": [
+    {
+     "type": "dot",
+     "dps": 4,
+     "time": 3,
+     "kind": "acid"
+    }
+   ]
+  },
+  {
+   "id": "ha_eat",
+   "scope": "halogen",
+   "rarity": "common",
+   "name": "Eat Through",
+   "desc": "Halogen creatures deal +30% damage to foes already taking damage over time.",
+   "mods": {},
+   "add_effects": [
+    {
+     "type": "bonus",
+     "vs": "burning",
+     "mult": 1.3
+    }
+   ]
+  },
+  {
+   "id": "ha_contagion",
+   "scope": "halogen",
+   "rarity": "rare",
+   "name": "Contagion",
+   "desc": "When a foe dies while soaked in Halogen acid, the acid jumps to a neighbor within 40.",
+   "mods": {},
+   "add_effects": [
+    {
+     "type": "contagion",
+     "range": 40
+    }
+   ]
+  },
+  {
+   "id": "ha_storm",
+   "scope": "halogen",
+   "rarity": "epic",
+   "name": "Acid Storm",
+   "desc": "Halogen creatures attack 20% faster, and their hits splash foes within 24 for 40% damage.",
+   "mods": {
+    "rate": 0.2
+   },
+   "add_effects": [
+    {
+     "type": "splash",
+     "radius": 24,
+     "mult": 0.4
+    }
+   ]
+  },
+  {
+   "id": "no_glow",
+   "scope": "noble",
+   "rarity": "common",
+   "name": "Afterglow",
+   "desc": "Noble creatures get +20% range.",
+   "mods": {
+    "range": 0.2
+   }
+  },
+  {
+   "id": "no_dazzle",
+   "scope": "noble",
+   "rarity": "common",
+   "name": "Dazzle",
+   "desc": "Noble hits slow foes 25% for 1s.",
+   "mods": {},
+   "add_effects": [
+    {
+     "type": "slow",
+     "amount": 0.25,
+     "time": 1.0
+    }
+   ]
+  },
+  {
+   "id": "no_prism",
+   "scope": "noble",
+   "rarity": "rare",
+   "name": "Prism",
+   "desc": "Noble creatures hit 1 more target.",
+   "mods": {
+    "targets": 1
+   }
+  },
+  {
+   "id": "no_starlight",
+   "scope": "noble",
+   "rarity": "epic",
+   "name": "Starlight",
+   "desc": "Noble creatures deal +35% damage and get +10% critical hit chance.",
+   "mods": {
+    "damage": 0.35,
+    "crit": 0.1
+   }
+  },
+  {
+   "id": "ra_halflife",
+   "scope": "radioactive",
+   "rarity": "common",
+   "name": "Half-Life",
+   "desc": "Radioactive hits leave radiation: 3 damage/s for 4s.",
+   "mods": {},
+   "add_effects": [
+    {
+     "type": "dot",
+     "dps": 3,
+     "time": 4,
+     "kind": "rad"
+    }
+   ]
+  },
+  {
+   "id": "ra_isotope",
+   "scope": "radioactive",
+   "rarity": "common",
+   "name": "Isotope",
+   "desc": "Radioactive creatures deal +25% damage.",
+   "mods": {
+    "damage": 0.25
+   }
+  },
+  {
+   "id": "ra_chain",
+   "scope": "radioactive",
+   "rarity": "rare",
+   "name": "Chain Reaction",
+   "desc": "Foes killed by Radioactive creatures burst for 40% damage within 30.",
+   "mods": {},
+   "add_effects": [
+    {
+     "type": "burst_on_kill",
+     "mult": 0.4,
+     "radius": 30
+    }
+   ]
+  },
+  {
+   "id": "ra_critical",
+   "scope": "radioactive",
+   "rarity": "epic",
+   "name": "Critical Mass",
+   "desc": "Radioactive creatures attack 25% faster, and each of their kills gives +1 Charge.",
+   "mods": {
+    "rate": 0.25
+   },
+   "add_effects": [
+    {
+     "type": "charge_on_kill",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "g_core",
+   "scope": "all",
+   "rarity": "common",
+   "name": "Patch the Reactor",
+   "desc": "+4 max core HP, repaired now.",
+   "mods": {
+    "core_hp_add": 4
+   }
+  },
+  {
+   "id": "g_bounty",
+   "scope": "all",
+   "rarity": "common",
+   "name": "Bounty",
+   "desc": "+1 Charge per kill.",
+   "mods": {
+    "kill_charge_add": 1
+   }
+  },
+  {
+   "id": "g_savings",
+   "scope": "all",
+   "rarity": "common",
+   "name": "Savings",
+   "desc": "Interest cap +10 Charge.",
+   "mods": {
+    "interest_cap_add": 10
+   }
+  },
+  {
+   "id": "g_rapid",
+   "scope": "all",
+   "rarity": "common",
+   "name": "Rapid Deployment",
+   "desc": "Your next deploy costs 50% less.",
+   "mods": {
+    "deploy_discount": 0.5
+   }
+  },
+  {
+   "id": "g_bulk",
+   "scope": "all",
+   "rarity": "common",
+   "name": "Bulk Order",
+   "desc": "Upgrades cost 25% less.",
+   "mods": {
+    "oc_discount": 0.25
+   }
+  },
+  {
+   "id": "g_recharge",
+   "scope": "all",
+   "rarity": "common",
+   "name": "Quick Recharge",
+   "desc": "Every active recharges 3s faster.",
+   "mods": {
+    "active.cooldown": -3
+   }
+  },
+  {
+   "id": "g_tricks",
+   "scope": "all",
+   "rarity": "common",
+   "name": "Cheap Tricks",
+   "desc": "Every active costs 4 less Charge.",
+   "mods": {
+    "active.cost": -4
+   }
+  },
+  {
+   "id": "g_scopes",
+   "scope": "all",
+   "rarity": "common",
+   "name": "Scopes",
+   "desc": "Every creature gets +10% range.",
+   "mods": {
+    "range": 0.1
+   }
+  },
+  {
+   "id": "g_keen",
+   "scope": "all",
+   "rarity": "rare",
+   "name": "Keen Eyes",
+   "desc": "Every creature gets +8% critical hit chance.",
+   "mods": {
+    "crit": 0.08
+   }
+  },
+  {
+   "id": "g_volatile",
+   "scope": "all",
+   "rarity": "rare",
+   "name": "Volatile Air",
+   "desc": "Elemental reactions deal +50% damage.",
+   "mods": {
+    "reaction_dmg": 0.5
+   }
+  },
+  {
+   "id": "g_biggame",
+   "scope": "all",
+   "rarity": "rare",
+   "name": "Big Game",
+   "desc": "Each elite you destroy gives +15 more Charge.",
+   "mods": {
+    "elite_charge_add": 15
+   }
+  },
+  {
+   "id": "g_tempo",
+   "scope": "all",
+   "rarity": "rare",
+   "name": "Tempo",
+   "desc": "Every creature attacks 12% faster.",
+   "mods": {
+    "rate": 0.12
+   }
+  },
+  {
+   "id": "g_mercy",
+   "scope": "all",
+   "rarity": "rare",
+   "name": "Mercy",
+   "desc": "Every creature's hits finish off foes below 8% HP.",
+   "mods": {},
+   "add_effects": [
+    {
+     "type": "execute",
+     "threshold": 0.08
+    }
+   ]
+  },
+  {
+   "id": "g_spotter",
+   "scope": "all",
+   "rarity": "rare",
+   "name": "Spotter",
+   "desc": "Every hit makes foes take +8% damage for 2s.",
+   "mods": {},
+   "add_effects": [
+    {
+     "type": "mark",
+     "amount": 0.08,
+     "time": 2
+    }
+   ]
+  },
+  {
+   "id": "g_catalyst",
+   "scope": "all",
+   "rarity": "epic",
+   "name": "Catalyst",
+   "desc": "Type-advantage hits deal x2 instead of x1.5.",
+   "mods": {
+    "super_mult": 2.0
+   }
+  },
+  {
+   "id": "g_overdrive",
+   "scope": "all",
+   "rarity": "epic",
+   "name": "Overdrive",
+   "desc": "Every creature deals +25% damage.",
+   "mods": {
+    "damage": 0.25
+   }
+  }
+ ]
+}

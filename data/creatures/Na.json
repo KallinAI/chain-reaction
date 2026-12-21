@@ -1,0 +1,261 @@
+{
+  "id": "Na",
+  "class": "alkali",
+  "name": "Brineback",
+  "rarity": "common",
+  "desc": "A salt-bellied toad. Lobbed brine bombs splash and slow tightly packed foes.",
+  "look": {
+    "body": "blob",
+    "size": 1.1,
+    "legs": 4,
+    "pattern": "spots",
+    "atlas": "creatures-alkali-alkaline-v1.png",
+    "sprite": 1,
+    "motion": "spit",
+    "attack_style": "salt_glob",
+    "attack_color": "#ffd87c",
+    "windup": 0.28,
+    "attack_reach": 4
+  },
+  "stats": {
+    "damage": 22,
+    "rate": 0.72,
+    "range": 76
+  },
+  "attack": {
+    "delivery": "lob",
+    "effects": [
+      {
+        "type": "splash",
+        "radius": 28,
+        "mult": 0.55
+      },
+      {
+        "type": "slow",
+        "amount": 0.2,
+        "time": 1.4
+      }
+    ],
+    "speed": 180
+  },
+  "active": {
+    "name": "Saltbelch",
+    "target": "cluster",
+    "effects": [
+      {
+        "type": "damage",
+        "mult": 3.1
+      },
+      {
+        "type": "knockback",
+        "distance": 14
+      }
+    ],
+    "cost": 14,
+    "cooldown": 20,
+    "radius": 40,
+    "desc": "Belch into the densest pack: 3.1x damage and 14 knockback in a radius of 40."
+  },
+  "passives": [],
+  "upgrades": [
+    {
+      "name": "Salt Glands",
+      "costs": [
+        20,
+        45,
+        90,
+        165
+      ],
+      "tiers": [
+        {
+          "name": "Wide Cheeks",
+          "desc": "The splash grows: +9 radius and +15% splash damage.",
+          "mods": {
+            "splash.radius": 9,
+            "splash.mult": 0.15
+          }
+        },
+        {
+          "name": "Crystal Crust",
+          "desc": "Hits permanently remove 0.8 armor.",
+          "mods": {},
+          "add_effects": [
+            {
+              "type": "shred",
+              "armor": 0.8
+            }
+          ]
+        },
+        {
+          "name": "Brine Pools",
+          "desc": "Every 3rd lob leaves a brine pool: 5 damage/s for 3s, radius 22.",
+          "mods": {},
+          "add_effects": [
+            {
+              "type": "field",
+              "dps": 5,
+              "time": 3,
+              "radius": 22,
+              "kind": "acid",
+              "every": 3
+            }
+          ]
+        },
+        {
+          "name": "Saltstorm",
+          "desc": "Capstone: +35% damage; every lob leaves a brine pool, 7 wider.",
+          "mods": {
+            "damage": 0.35,
+            "field.every": -3,
+            "field.radius": 7
+          }
+        }
+      ]
+    },
+    {
+      "name": "Deep Croak",
+      "costs": [
+        15,
+        40,
+        85,
+        155
+      ],
+      "tiers": [
+        {
+          "name": "Sticky Salts",
+          "desc": "Its slow is 15% stronger and lasts 1s longer.",
+          "mods": {
+            "slow.amount": 0.15,
+            "slow.time": 1
+          }
+        },
+        {
+          "name": "Long Tongue",
+          "desc": "+18% range; lobs fly 30% faster, so they miss less.",
+          "mods": {
+            "range": 0.18,
+            "speed": 0.3
+          }
+        },
+        {
+          "name": "Big Gulp",
+          "desc": "Saltbelch hits a 14 wider area and costs 4 less.",
+          "mods": {
+            "active.radius": 14,
+            "active.cost": -4
+          }
+        },
+        {
+          "name": "Thunderbelch",
+          "desc": "Capstone: Saltbelch recharges 6s faster; every 3rd lob stuns its targets for 0.6s.",
+          "mods": {
+            "active.cooldown": -6
+          },
+          "add_effects": [
+            {
+              "type": "stun",
+              "time": 0.6,
+              "every": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evolutions": [
+    {
+      "level": 1,
+      "name": "Brineback",
+      "look": {
+        "atlas": "evolution-alkali-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 5,
+        "size": 0.968,
+        "foot_y": 0.7082
+      }
+    },
+    {
+      "level": 25,
+      "name": "Saltcheek",
+      "look": {
+        "atlas": "evolution-alkali-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 6,
+        "size": 1.056,
+        "foot_y": 0.7367
+      }
+    },
+    {
+      "level": 50,
+      "name": "Cragtoad",
+      "look": {
+        "atlas": "evolution-alkali-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 7,
+        "size": 1.1,
+        "foot_y": 0.7438
+      }
+    },
+    {
+      "level": 75,
+      "name": "Reefback",
+      "look": {
+        "atlas": "evolution-alkali-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 8,
+        "size": 1.166,
+        "foot_y": 0.7402
+      }
+    }
+  ],
+  "animation": {
+    "atlas": "attacks/Na-attack-v3.png",
+    "scale": 1.3,
+    "anchors": [
+      0.838,
+      0.842,
+      0.82,
+      0.838
+    ],
+    "emitters": [
+      [
+        0.7,
+        0.59
+      ],
+      [
+        0.71,
+        0.56
+      ],
+      [
+        0.72,
+        0.54
+      ],
+      [
+        0.81,
+        0.6
+      ],
+      [
+        0.82,
+        0.62
+      ],
+      [
+        0.75,
+        0.61
+      ],
+      [
+        0.71,
+        0.6
+      ],
+      [
+        0.7,
+        0.59
+      ]
+    ],
+    "airborne": false,
+    "action": "Throat swells, jaw opens, tongue thrusts; forelegs absorb the recoil."
+  }
+}

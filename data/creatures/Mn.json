@@ -1,0 +1,39 @@
+{
+  "id": "Mn",
+  "class": "transition",
+  "name": "Rattlelink",
+  "rarity": "common",
+  "desc": "Sends out chain arcs and hits uninjured enemies harder.",
+  "look": {"body": "crawler", "size": 1.07, "legs": 4, "eyes": 2, "horns": 1, "spikes": 1, "tail": true, "hue": 0.0, "pattern": "stripes", "glow": false, "motion": "pounce", "windup": 0.15, "attack_style": "copper_arc", "atlas": "painted/growth-03-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 12, "foot_y": 0.7188, "faces_right": false},
+  "stats": {"damage": 8, "rate": 1.23, "range": 72},
+  "attack": {"delivery": "chain", "jumps": 2, "jump_range": 42, "falloff": 0.68, "effects": [{"type": "bonus", "vs": "full_hp", "mult": 1.25}]},
+  "active": {"name": "Sweep Arc", "desc": "Gain two chain jumps and 20% attack speed for 4.5s.", "target": "self", "cost": 12, "cooldown": 18, "duration": 4.5, "effects": [{"type": "buff", "jumps": 2, "rate": 0.2}]},
+  "upgrades": [
+    {
+      "name": "Rattlelink Attack",
+      "costs": [20, 44, 87, 166],
+      "tiers": [
+        {"name": "Open Circuit", "desc": "Gain one chain jump.", "mods": {"attack.jumps": 1}},
+        {"name": "Press the Edge", "desc": "Deal 20 percentage points more damage to favored targets.", "mods": {"bonus.mult": 0.2}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Long Link", "desc": "Jumps reach 14 farther and retain 8 percentage points more damage.", "mods": {"attack.jump_range": 14, "attack.falloff": 0.08}}
+      ]
+    },
+    {
+      "name": "Sweep Arc",
+      "costs": [16, 41, 82, 158],
+      "tiers": [
+        {"name": "First Signal", "desc": "Sweep Arc recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Ready Signal", "desc": "Sweep Arc costs 3 less Charge.", "mods": {"active.cost": -3}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Hold the Signal", "desc": "Sweep Arc recharges 4s faster. Gain 20% base damage.", "mods": {"active.cooldown": -4, "damage": 0.2}}
+      ]
+    }
+  ],
+  "evolutions": [
+    {"level": 1, "name": "Rattlelink", "look": {"atlas": "painted/growth-03-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 12, "foot_y": 0.7188, "faces_right": false}},
+    {"level": 25, "name": "Rattlelink Stride", "look": {"size": 1.14, "horns": 2, "pattern": "stripes", "atlas": "painted/growth-03-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 13, "foot_y": 0.7679, "faces_right": false}},
+    {"level": 50, "name": "Rattlelink Mantle", "look": {"size": 1.21, "spikes": 3, "pattern": "rings", "atlas": "painted/growth-03-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 14, "foot_y": 0.7946, "faces_right": false}},
+    {"level": 75, "name": "Rattlelink Prowler", "look": {"size": 1.31, "spikes": 5, "horns": 3, "pattern": "rings", "glow": true, "atlas": "painted/growth-03-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 15, "foot_y": 0.808, "faces_right": false}}
+  ]
+}

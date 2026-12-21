@@ -1,0 +1,44 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Chain Reaction"
+config/description="Build your squad. Combine the elements. Hold the Beacon."
+; Keep this game separate from the original combined campaign and its sibling.
+config/use_custom_user_dir=true
+config/custom_user_dir_name="Godot/app_userdata/ChainReaction"
+config/custom_user_dir_name.linuxbsd="godot/app_userdata/ChainReaction"
+config/custom_user_dir_name.web="godot/app_userdata/ChainReaction"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+config/icon="res://icon.svg"
+
+[autoload]
+
+Game="*res://scripts/game.gd"
+
+[display]
+
+window/size/viewport_width=640
+window/size/viewport_height=360
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+window/stretch/scale_mode="integer"
+window/stretch/scale_mode.web="fractional"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+lights_and_shadows/directional_shadow/size=1024
+environment/defaults/default_clear_color=Color(0.0588, 0.0706, 0.0902, 1)

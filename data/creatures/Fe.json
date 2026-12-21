@@ -1,0 +1,269 @@
+{
+  "id": "Fe",
+  "class": "transition",
+  "name": "Lodestone",
+  "rarity": "common",
+  "desc": "An iron-scaled pangolin. Twin magnetic scales strip armor; its active drags a crowd backward.",
+  "look": {
+    "body": "beetle",
+    "size": 1.05,
+    "legs": 4,
+    "tail": true,
+    "pattern": "stripes",
+    "glow": true,
+    "atlas": "creatures-transition-metalloid-v1.png",
+    "sprite": 0,
+    "motion": "stomp",
+    "attack_style": "iron_scale",
+    "attack_color": "#75d9f4",
+    "windup": 0.26,
+    "attack_reach": 5
+  },
+  "stats": {
+    "damage": 14,
+    "rate": 0.85,
+    "range": 78
+  },
+  "attack": {
+    "delivery": "bolt",
+    "effects": [
+      {
+        "type": "shred",
+        "armor": 0.5
+      },
+      {
+        "type": "bonus",
+        "vs": "armored",
+        "mult": 1.3
+      }
+    ],
+    "speed": 260,
+    "targets": 2
+  },
+  "active": {
+    "name": "Magnetic Drag",
+    "target": "all_in_range",
+    "effects": [
+      {
+        "type": "knockback",
+        "distance": 28
+      },
+      {
+        "type": "slow",
+        "amount": 0.4,
+        "time": 3
+      }
+    ],
+    "cost": 14,
+    "cooldown": 22,
+    "desc": "Pull every foe in range back 28 and slow them 40% for 3s. Bosses resist the pull."
+  },
+  "passives": [],
+  "upgrades": [
+    {
+      "name": "Iron Scales",
+      "costs": [
+        20,
+        45,
+        90,
+        165
+      ],
+      "tiers": [
+        {
+          "name": "Magnetized Claws",
+          "desc": "Hits remove 0.5 more armor.",
+          "mods": {
+            "shred.armor": 0.5
+          }
+        },
+        {
+          "name": "Lodestar",
+          "desc": "Hits splash foes within 20 for 35% damage.",
+          "mods": {},
+          "add_effects": [
+            {
+              "type": "splash",
+              "radius": 20,
+              "mult": 0.35
+            }
+          ]
+        },
+        {
+          "name": "Dense Scales",
+          "desc": "Armored foes take another 25% more damage from it.",
+          "mods": {
+            "bonus.mult": 0.25
+          }
+        },
+        {
+          "name": "Iron Eclipse",
+          "desc": "Capstone: +35% damage; deals 50% more damage to bosses.",
+          "mods": {
+            "damage": 0.35
+          },
+          "add_effects": [
+            {
+              "type": "bonus",
+              "vs": "boss",
+              "mult": 1.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Northbound",
+      "costs": [
+        15,
+        40,
+        85,
+        155
+      ],
+      "tiers": [
+        {
+          "name": "Magnetic Wake",
+          "desc": "Hits make foes take 15% more damage for 3s.",
+          "mods": {},
+          "add_effects": [
+            {
+              "type": "mark",
+              "amount": 0.15,
+              "time": 3
+            }
+          ]
+        },
+        {
+          "name": "Compass Nose",
+          "desc": "+18% range; Magnetic Drag pulls 8 farther.",
+          "mods": {
+            "range": 0.18,
+            "knockback.distance": 8
+          }
+        },
+        {
+          "name": "Quick Burrow",
+          "desc": "Magnetic Drag recharges 5s faster and slows 15% more.",
+          "mods": {
+            "active.cooldown": -5,
+            "slow.amount": 0.15
+          }
+        },
+        {
+          "name": "Polar Vortex",
+          "desc": "Capstone: +20% attack rate; every 4th volley shoves foes back 12; hits slow 20% for 2s.",
+          "mods": {
+            "rate": 0.2
+          },
+          "add_effects": [
+            {
+              "type": "knockback",
+              "distance": 12,
+              "every": 4
+            },
+            {
+              "type": "slow",
+              "amount": 0.2,
+              "time": 2
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evolutions": [
+    {
+      "level": 1,
+      "name": "Lodestone",
+      "look": {
+        "atlas": "evolution-transition-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 0,
+        "size": 0.924,
+        "foot_y": 0.8464
+      }
+    },
+    {
+      "level": 25,
+      "name": "Ironcurl",
+      "look": {
+        "atlas": "evolution-transition-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 1,
+        "size": 1.008,
+        "foot_y": 0.8536
+      }
+    },
+    {
+      "level": 50,
+      "name": "Magnetail",
+      "look": {
+        "atlas": "evolution-transition-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 2,
+        "size": 1.05,
+        "foot_y": 0.8607
+      }
+    },
+    {
+      "level": 75,
+      "name": "Lodestar Guard",
+      "look": {
+        "atlas": "evolution-transition-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 3,
+        "size": 1.113,
+        "foot_y": 0.8607
+      }
+    }
+  ],
+  "animation": {
+    "atlas": "attacks/Fe-attack-v2.png",
+    "scale": 1.3,
+    "anchors": [
+      0.779,
+      0.734,
+      0.701,
+      0.689
+    ],
+    "emitters": [
+      [
+        0.53,
+        0.5
+      ],
+      [
+        0.53,
+        0.54
+      ],
+      [
+        0.58,
+        0.44
+      ],
+      [
+        0.64,
+        0.48
+      ],
+      [
+        0.68,
+        0.55
+      ],
+      [
+        0.58,
+        0.52
+      ],
+      [
+        0.54,
+        0.51
+      ],
+      [
+        0.53,
+        0.5
+      ]
+    ],
+    "airborne": false,
+    "action": "Iron-scaled pangolin with cyan eyes, armored tail and four clawed jointed legs. Individual shoulder plates lift as a hinged fan; right claw rakes forward; tail braces behind."
+  }
+}

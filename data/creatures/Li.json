@@ -1,0 +1,252 @@
+{
+  "id": "Li",
+  "class": "alkali",
+  "name": "Cinderkit",
+  "rarity": "common",
+  "desc": "A nimble ember fox. Every fourth spark splashes a nearby pack.",
+  "look": {
+    "body": "beetle",
+    "size": 0.85,
+    "legs": 4,
+    "tail": true,
+    "pattern": "spots",
+    "glow": true,
+    "atlas": "creatures-alkali-alkaline-v1.png",
+    "sprite": 0,
+    "motion": "pounce",
+    "attack_style": "ember_paw",
+    "attack_color": "#ff9c38",
+    "windup": 0.24,
+    "attack_reach": 6
+  },
+  "stats": {
+    "damage": 11,
+    "rate": 1.25,
+    "range": 78
+  },
+  "attack": {
+    "delivery": "bolt",
+    "effects": [
+      {
+        "type": "splash",
+        "radius": 20,
+        "mult": 0.75,
+        "every": 4
+      }
+    ],
+    "speed": 260
+  },
+  "active": {
+    "name": "Foxfire",
+    "target": "self",
+    "effects": [
+      {
+        "type": "buff",
+        "rate": 0.9,
+        "range": 0.15
+      }
+    ],
+    "cost": 12,
+    "cooldown": 18,
+    "duration": 5,
+    "desc": "For 5s, attack 90% faster with 15% more range."
+  },
+  "passives": [],
+  "upgrades": [
+    {
+      "name": "Emberheart",
+      "costs": [
+        15,
+        40,
+        85,
+        160
+      ],
+      "tiers": [
+        {
+          "name": "Hot Paws",
+          "desc": "The splash grows: +8 radius and +15% splash damage.",
+          "mods": {
+            "splash.radius": 8,
+            "splash.mult": 0.15
+          }
+        },
+        {
+          "name": "Scorch Marks",
+          "desc": "Sparks set foes burning: 3 damage/s for 3s.",
+          "mods": {},
+          "add_effects": [
+            {
+              "type": "dot",
+              "dps": 3,
+              "time": 3,
+              "kind": "burn"
+            }
+          ]
+        },
+        {
+          "name": "Kindling",
+          "desc": "The splash fires every 2nd spark instead of every 4th.",
+          "mods": {
+            "splash.every": -2
+          }
+        },
+        {
+          "name": "Wildfire",
+          "desc": "Capstone: kills explode for 45% damage within 24, and burning foes take 25% more damage.",
+          "mods": {},
+          "add_effects": [
+            {
+              "type": "burst_on_kill",
+              "mult": 0.45,
+              "radius": 24
+            },
+            {
+              "type": "bonus",
+              "vs": "burning",
+              "mult": 1.25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Quickstep",
+      "costs": [
+        20,
+        45,
+        80,
+        150
+      ],
+      "tiers": [
+        {
+          "name": "Twin Sparks",
+          "desc": "Fires at 1 extra target, but each spark deals 15% less.",
+          "mods": {
+            "targets": 1,
+            "damage": -0.15
+          }
+        },
+        {
+          "name": "Bright Eyes",
+          "desc": "+15% range and +8% critical hit chance.",
+          "mods": {
+            "range": 0.15,
+            "crit": 0.08
+          }
+        },
+        {
+          "name": "Fox Trot",
+          "desc": "Foxfire lasts 3s longer.",
+          "mods": {
+            "active.duration": 3
+          }
+        },
+        {
+          "name": "Nine Lives",
+          "desc": "Capstone: Foxfire recharges 7s faster; +12% critical hit chance and +0.5x critical damage.",
+          "mods": {
+            "active.cooldown": -7,
+            "crit": 0.12,
+            "crit_mult": 0.5
+          }
+        }
+      ]
+    }
+  ],
+  "evolutions": [
+    {
+      "level": 1,
+      "name": "Cinderkit",
+      "look": {
+        "atlas": "evolution-alkali-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 0,
+        "size": 0.748,
+        "foot_y": 0.8357
+      }
+    },
+    {
+      "level": 25,
+      "name": "Cinderfox",
+      "look": {
+        "atlas": "evolution-alkali-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 1,
+        "size": 0.816,
+        "foot_y": 0.8357
+      }
+    },
+    {
+      "level": 50,
+      "name": "Embermane",
+      "look": {
+        "atlas": "evolution-alkali-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 2,
+        "size": 0.85,
+        "foot_y": 0.8536
+      }
+    },
+    {
+      "level": 75,
+      "name": "Pyretail",
+      "look": {
+        "atlas": "evolution-alkali-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 3,
+        "size": 0.901,
+        "foot_y": 0.8536
+      }
+    }
+  ],
+  "animation": {
+    "atlas": "attacks/Li-attack-v2.png",
+    "scale": 1.3,
+    "anchors": [
+      0.824,
+      0.797,
+      0.792,
+      0.788
+    ],
+    "emitters": [
+      [
+        0.58,
+        0.78
+      ],
+      [
+        0.6,
+        0.65
+      ],
+      [
+        0.55,
+        0.48
+      ],
+      [
+        0.78,
+        0.62
+      ],
+      [
+        0.8,
+        0.78
+      ],
+      [
+        0.64,
+        0.66
+      ],
+      [
+        0.59,
+        0.78
+      ],
+      [
+        0.58,
+        0.78
+      ]
+    ],
+    "airborne": false,
+    "action": "Orange ember fox with a white chest and flame-tipped tail. Animate the right foreleg through shoulder, elbow and wrist, hind knees crouching, jaw opening and the tail fanning."
+  }
+}

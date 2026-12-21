@@ -1,0 +1,33 @@
+{
+  "id": "Am",
+  "class": "radioactive",
+  "name": "Meterling",
+  "rarity": "rare",
+  "desc": "Sends out pulses and marks enemies for allied follow-up and hits burning enemies harder.",
+  "look": {"body": "orb", "size": 1.0, "legs": 0, "eyes": 2, "horns": 1, "spikes": 3, "tail": false, "hue": 0.038, "pattern": "rings", "glow": true, "motion": "spit", "windup": 0.17, "attack_style": "chalk_tide", "atlas": "painted/rare-03-v1.png", "atlas_columns": 3, "atlas_rows": 2, "sprite": 4, "foot_y": 0.8571, "faces_right": true},
+  "stats": {"damage": 8, "rate": 1.05, "range": 72},
+  "attack": {"delivery": "pulse", "effects": [{"type": "mark", "amount": 0.16, "time": 2.7}, {"type": "bonus", "vs": "burning", "mult": 1.28}]},
+  "active": {"name": "Detector Sweep", "desc": "Mark all enemies in range for 4.5s. Marked enemies take 19% more damage.", "target": "all_in_range", "cost": 14, "cooldown": 18, "effects": [{"type": "mark", "amount": 0.19, "time": 4.5}]},
+  "upgrades": [
+    {
+      "name": "Meterling Attack",
+      "costs": [22, 46, 87, 166],
+      "tiers": [
+        {"name": "Widen Ring", "desc": "Gain 14% pulse range.", "mods": {"range": 0.14}},
+        {"name": "Clear Mark", "desc": "Mark effects last 1s longer.", "mods": {"mark.time": 1}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Echo Ring", "desc": "Deal 25% more damage. Every third pulse deals an extra burst within 35.", "mods": {"damage": 0.25}, "add_effects": [{"type": "nova", "radius": 35, "mult": 0.6, "every": 3}]}
+      ]
+    },
+    {
+      "name": "Detector Sweep",
+      "costs": [16, 43, 82, 160],
+      "tiers": [
+        {"name": "First Signal", "desc": "Detector Sweep recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Wider Sweep", "desc": "Gain 13% range for attacks and the active.", "mods": {"range": 0.13}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Open the Lane", "desc": "Detector Sweep recharges 4s faster. Hits strip 0.75 armor.", "mods": {"active.cooldown": -4}, "add_effects": [{"type": "shred", "armor": 0.75}]}
+      ]
+    }
+  ]
+}

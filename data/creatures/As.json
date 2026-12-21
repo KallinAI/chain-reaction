@@ -1,0 +1,33 @@
+{
+  "id": "As",
+  "class": "metalloid",
+  "name": "Veiladder",
+  "rarity": "rare",
+  "desc": "Fires piercing shards and marks enemies for allied follow-up and deals lingering damage.",
+  "look": {"body": "serpent", "size": 1.03, "legs": 0, "eyes": 2, "horns": 0, "spikes": 1, "tail": true, "hue": 0.152, "pattern": "spots", "glow": true, "motion": "coil", "windup": 0.24, "attack_style": "rose_lance", "atlas": "painted/rare-01-v1.png", "atlas_columns": 3, "atlas_rows": 2, "sprite": 0, "foot_y": 0.8616, "faces_right": true},
+  "stats": {"damage": 13, "rate": 0.73, "range": 92},
+  "attack": {"delivery": "line", "pierce": 2, "speed": 287, "targeting": "strong", "effects": [{"type": "mark", "amount": 0.22, "time": 3, "primary_only": true}, {"type": "dot", "kind": "acid", "dps": 2.5, "time": 3}]},
+  "active": {"name": "Toxic Wake", "desc": "Strip 1.5 armor from a group and apply 6 damage/s for 4s.", "target": "cluster", "cost": 12, "cooldown": 21, "radius": 29, "effects": [{"type": "dot", "dps": 6, "time": 4, "kind": "acid"}, {"type": "shred", "armor": 1.5}]},
+  "upgrades": [
+    {
+      "name": "Veiladder Attack",
+      "costs": [18, 42, 87, 166],
+      "tiers": [
+        {"name": "Piercing Angle", "desc": "Pierce one additional target.", "mods": {"attack.pierce": 1}},
+        {"name": "Clear Mark", "desc": "Mark effects last 1s longer.", "mods": {"mark.time": 1}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Clear Through", "desc": "Pierce one more target and deal 30% more damage.", "mods": {"attack.pierce": 1, "damage": 0.3}}
+      ]
+    },
+    {
+      "name": "Toxic Wake",
+      "costs": [16, 39, 82, 156],
+      "tiers": [
+        {"name": "First Signal", "desc": "Toxic Wake recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Wider Order", "desc": "Toxic Wake covers a radius 8 wider.", "mods": {"active.radius": 8}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Follow-up", "desc": "Toxic Wake recharges 4s faster. Gain 12% range.", "mods": {"active.cooldown": -4, "range": 0.12}}
+      ]
+    }
+  ]
+}

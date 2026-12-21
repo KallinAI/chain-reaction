@@ -1,0 +1,247 @@
+{
+  "id": "B",
+  "class": "metalloid",
+  "name": "Prismite",
+  "rarity": "common",
+  "desc": "A crystal crab with one oversized claw. Marks one foe and sharpens nearby allies' critical hits.",
+  "look": {
+    "body": "crystal",
+    "size": 0.85,
+    "legs": 6,
+    "eyes": 2,
+    "horns": 1,
+    "glow": true,
+    "atlas": "creatures-transition-metalloid-v1.png",
+    "sprite": 4,
+    "motion": "weave",
+    "attack_style": "prism_facet",
+    "attack_color": "#e2a3ff",
+    "windup": 0.26,
+    "attack_reach": 3
+  },
+  "stats": {
+    "damage": 5,
+    "rate": 1,
+    "range": 78
+  },
+  "attack": {
+    "delivery": "bolt",
+    "effects": [
+      {
+        "type": "mark",
+        "amount": 0.12,
+        "time": 3
+      }
+    ],
+    "speed": 300
+  },
+  "active": {
+    "name": "Facet Flare",
+    "target": "cluster",
+    "effects": [
+      {
+        "type": "mark",
+        "amount": 0.35,
+        "time": 6
+      },
+      {
+        "type": "damage",
+        "mult": 2
+      }
+    ],
+    "cost": 12,
+    "cooldown": 20,
+    "radius": 32,
+    "desc": "Hit a radius-32 pack for 2x damage and mark them to take 35% more damage for 6s."
+  },
+  "passives": [
+    {
+      "type": "aura",
+      "radius": 72,
+      "crit": 0.05
+    }
+  ],
+  "upgrades": [
+    {
+      "name": "Crystal Claw",
+      "costs": [
+        15,
+        40,
+        85,
+        160
+      ],
+      "tiers": [
+        {
+          "name": "Fracture Mark",
+          "desc": "Its marks make foes take 12% more damage.",
+          "mods": {
+            "mark.amount": 0.12
+          }
+        },
+        {
+          "name": "Sharp Facet",
+          "desc": "+30% damage and +8% critical hit chance.",
+          "mods": {
+            "damage": 0.3,
+            "crit": 0.08
+          }
+        },
+        {
+          "name": "Lingering Glint",
+          "desc": "Its marks, Facet Flare's included, last 2s longer.",
+          "mods": {
+            "mark.time": 2
+          }
+        },
+        {
+          "name": "Shatterpoint",
+          "desc": "Capstone: deals double damage to marked foes.",
+          "mods": {},
+          "add_effects": [
+            {
+              "type": "bonus",
+              "vs": "marked",
+              "mult": 2.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lucky Prism",
+      "costs": [
+        15,
+        35,
+        80,
+        150
+      ],
+      "tiers": [
+        {
+          "name": "Bright Shell",
+          "desc": "Its aura reaches 16 farther.",
+          "mods": {
+            "aura.radius": 16
+          }
+        },
+        {
+          "name": "Shared Glint",
+          "desc": "Its aura also gives +10% damage.",
+          "mods": {
+            "aura.damage": 0.1
+          }
+        },
+        {
+          "name": "Clear Angles",
+          "desc": "Facet Flare recharges 5s faster and costs 3 less.",
+          "mods": {
+            "active.cooldown": -5,
+            "active.cost": -3
+          }
+        },
+        {
+          "name": "Sevenfold Luck",
+          "desc": "Capstone: aura 70% stronger.",
+          "mods": {
+            "aura.strength": 0.7
+          }
+        }
+      ]
+    }
+  ],
+  "evolutions": [
+    {
+      "level": 1,
+      "name": "Prismite",
+      "look": {
+        "atlas": "evolution-metalloid-v3.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 0,
+        "size": 0.748,
+        "foot_y": 0.7679
+      }
+    },
+    {
+      "level": 25,
+      "name": "Prismclaw",
+      "look": {
+        "atlas": "evolution-metalloid-v3.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 1,
+        "size": 0.816,
+        "foot_y": 0.7786
+      }
+    },
+    {
+      "level": 50,
+      "name": "Facetback",
+      "look": {
+        "atlas": "evolution-metalloid-v3.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 2,
+        "size": 0.85,
+        "foot_y": 0.7821
+      }
+    },
+    {
+      "level": 75,
+      "name": "Crowncrab",
+      "look": {
+        "atlas": "evolution-metalloid-v3.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 3,
+        "size": 0.901,
+        "foot_y": 0.7821
+      }
+    }
+  ],
+  "animation": {
+    "atlas": "attacks/B-attack-v2.png",
+    "scale": 1.3,
+    "anchors": [
+      0.829,
+      0.784,
+      0.747,
+      0.743
+    ],
+    "emitters": [
+      [
+        0.6,
+        0.65
+      ],
+      [
+        0.64,
+        0.44
+      ],
+      [
+        0.64,
+        0.25
+      ],
+      [
+        0.48,
+        0.59
+      ],
+      [
+        0.81,
+        0.6
+      ],
+      [
+        0.64,
+        0.48
+      ],
+      [
+        0.61,
+        0.62
+      ],
+      [
+        0.6,
+        0.65
+      ]
+    ],
+    "airborne": false,
+    "action": "Violet crystal crab with one oversized prism claw, small opposite pincer and six jointed legs. Oversized claw shoulder rotates up, elbow extends and PINCER halves visibly hinge wide then snap shut. Rear feet stay anchored."
+  }
+}

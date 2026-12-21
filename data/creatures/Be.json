@@ -1,0 +1,39 @@
+{
+  "id": "Be",
+  "class": "alkaline",
+  "name": "Flashquill",
+  "rarity": "uncommon",
+  "desc": "Fires piercing shards and strips armor and marks enemies for allied follow-up.",
+  "look": {"body": "bird", "size": 0.97, "legs": 2, "eyes": 2, "horns": 0, "spikes": 0, "tail": false, "hue": -0.076, "pattern": "stripes", "glow": false, "motion": "flutter", "windup": 0.19, "attack_style": "rose_lance", "atlas": "painted/growth-01-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 8, "foot_y": 0.8393, "faces_right": true},
+  "stats": {"damage": 10, "rate": 0.94, "range": 78},
+  "attack": {"delivery": "line", "pierce": 2, "speed": 308, "effects": [{"type": "shred", "armor": 1}, {"type": "mark", "amount": 0.11, "time": 2}]},
+  "active": {"name": "White Glint", "desc": "Mark a group for 4s. Marked enemies take 25% more damage.", "target": "cluster", "cost": 11, "cooldown": 22, "radius": 35, "effects": [{"type": "mark", "amount": 0.25, "time": 4.0}]},
+  "upgrades": [
+    {
+      "name": "Flashquill Attack",
+      "costs": [20, 44, 87, 166],
+      "tiers": [
+        {"name": "Piercing Angle", "desc": "Pierce one additional target.", "mods": {"attack.pierce": 1}},
+        {"name": "Deep Cut", "desc": "Each armor-stripping hit removes 0.75 more armor.", "mods": {"shred.armor": 0.75}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Clear Through", "desc": "Pierce one more target and deal 30% more damage.", "mods": {"attack.pierce": 1, "damage": 0.3}}
+      ]
+    },
+    {
+      "name": "White Glint",
+      "costs": [16, 41, 82, 158],
+      "tiers": [
+        {"name": "First Signal", "desc": "White Glint recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Wider Order", "desc": "White Glint covers a radius 8 wider.", "mods": {"active.radius": 8}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Follow-up", "desc": "White Glint recharges 4s faster. Gain 12% range.", "mods": {"active.cooldown": -4, "range": 0.12}}
+      ]
+    }
+  ],
+  "evolutions": [
+    {"level": 1, "name": "Flashquill", "look": {"atlas": "painted/growth-01-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 8, "foot_y": 0.8393, "faces_right": true}},
+    {"level": 25, "name": "Flashquill Fledge", "look": {"size": 1.04, "horns": 1, "pattern": "stripes", "atlas": "painted/growth-01-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 9, "foot_y": 0.8393, "faces_right": true}},
+    {"level": 50, "name": "Flashquill Pinion", "look": {"size": 1.11, "spikes": 3, "pattern": "rings", "atlas": "painted/growth-01-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 10, "foot_y": 0.7991, "faces_right": true}},
+    {"level": 75, "name": "Flashquill Soar", "look": {"size": 1.21, "spikes": 5, "horns": 2, "pattern": "rings", "glow": true, "atlas": "painted/growth-01-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 11, "foot_y": 0.7857, "faces_right": true}}
+  ]
+}

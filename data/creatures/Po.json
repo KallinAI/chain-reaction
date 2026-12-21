@@ -1,0 +1,259 @@
+{
+  "id": "Po",
+  "class": "radioactive",
+  "name": "Witherwing",
+  "rarity": "uncommon",
+  "desc": "A black moth with lime-veined wings. Seeks weak prey; venom and executions carry its blight onward.",
+  "look": {
+    "body": "bird",
+    "size": 1.1,
+    "eyes": 2,
+    "pattern": "spots",
+    "hue": 0.025,
+    "glow": true,
+    "atlas": "creatures-noble-radioactive-v1.png",
+    "sprite": 7,
+    "motion": "flutter",
+    "attack_style": "wither_dust",
+    "attack_color": "#e6ed73",
+    "windup": 0.26,
+    "attack_reach": 4.5
+  },
+  "stats": {
+    "damage": 17,
+    "rate": 0.65,
+    "range": 104,
+    "crit": 0.08
+  },
+  "attack": {
+    "delivery": "bolt",
+    "effects": [
+      {
+        "type": "dot",
+        "dps": 4,
+        "time": 3,
+        "kind": "rad"
+      },
+      {
+        "type": "execute",
+        "threshold": 0.12
+      },
+      {
+        "type": "contagion",
+        "range": 44
+      }
+    ],
+    "speed": 310,
+    "targeting": "weak"
+  },
+  "active": {
+    "name": "Last Light",
+    "target": "all_in_range",
+    "effects": [
+      {
+        "type": "damage",
+        "mult": 1.8
+      },
+      {
+        "type": "execute",
+        "threshold": 0.2
+      }
+    ],
+    "cost": 18,
+    "cooldown": 24,
+    "desc": "Hit every foe in range for 1.8x damage. Finish non-boss foes at 20% HP or below."
+  },
+  "passives": [],
+  "upgrades": [
+    {
+      "name": "Deathdust",
+      "costs": [
+        20,
+        50,
+        95,
+        175
+      ],
+      "tiers": [
+        {
+          "name": "Bitter Wings",
+          "desc": "Blight deals 2 more damage/s.",
+          "mods": {
+            "dot.dps": 2
+          }
+        },
+        {
+          "name": "Fatal Scent",
+          "desc": "Its finishing threshold (hits and Last Light) rises by 3% health.",
+          "mods": {
+            "execute.threshold": 0.03
+          }
+        },
+        {
+          "name": "Black Pollen",
+          "desc": "Blight stacks once more.",
+          "mods": {
+            "dot.stacks": 1
+          }
+        },
+        {
+          "name": "Reaper Bloom",
+          "desc": "Capstone: finishing threshold +4% more; blight jumps 18 farther; kills explode for 50% damage within 26.",
+          "mods": {
+            "execute.threshold": 0.04,
+            "contagion.range": 18
+          },
+          "add_effects": [
+            {
+              "type": "burst_on_kill",
+              "mult": 0.5,
+              "radius": 26
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Last Flight",
+      "costs": [
+        20,
+        45,
+        90,
+        170
+      ],
+      "tiers": [
+        {
+          "name": "Moonlit Quarry",
+          "desc": "Deals 60% more damage to elites.",
+          "mods": {},
+          "add_effects": [
+            {
+              "type": "bonus",
+              "vs": "elite",
+              "mult": 1.6
+            }
+          ]
+        },
+        {
+          "name": "Far Antennae",
+          "desc": "+18% range and +15% attack rate.",
+          "mods": {
+            "range": 0.18,
+            "rate": 0.15
+          }
+        },
+        {
+          "name": "Night Vision",
+          "desc": "+12% critical hit chance.",
+          "mods": {
+            "crit": 0.12
+          }
+        },
+        {
+          "name": "Nightfall",
+          "desc": "Capstone: Last Light recharges 8s faster; +20% damage and +0.5x critical damage.",
+          "mods": {
+            "active.cooldown": -8,
+            "damage": 0.2,
+            "crit_mult": 0.5
+          }
+        }
+      ]
+    }
+  ],
+  "evolutions": [
+    {
+      "level": 1,
+      "name": "Witherwing",
+      "look": {
+        "atlas": "evolution-radioactive-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 15,
+        "size": 0.968,
+        "foot_y": 0.5071
+      }
+    },
+    {
+      "level": 25,
+      "name": "Duskflutter",
+      "look": {
+        "atlas": "evolution-radioactive-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 16,
+        "size": 1.056,
+        "foot_y": 0.5286
+      }
+    },
+    {
+      "level": 50,
+      "name": "Deathveil",
+      "look": {
+        "atlas": "evolution-radioactive-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 17,
+        "size": 1.1,
+        "foot_y": 0.5643
+      }
+    },
+    {
+      "level": 75,
+      "name": "Night Reaper",
+      "look": {
+        "atlas": "evolution-radioactive-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 18,
+        "size": 1.166,
+        "foot_y": 0.5929
+      }
+    }
+  ],
+  "animation": {
+    "atlas": "attacks/Po-attack-v2.png",
+    "scale": 1.3,
+    "anchors": [
+      0.93,
+      0.93,
+      0.93,
+      0.93
+    ],
+    "emitters": [
+      [
+        0.62,
+        0.59
+      ],
+      [
+        0.63,
+        0.58
+      ],
+      [
+        0.76,
+        0.56
+      ],
+      [
+        0.86,
+        0.51
+      ],
+      [
+        0.86,
+        0.5
+      ],
+      [
+        0.66,
+        0.56
+      ],
+      [
+        0.63,
+        0.58
+      ],
+      [
+        0.62,
+        0.59
+      ]
+    ],
+    "airborne": true,
+    "action": "Black moth with lime-veined wings, skull markings and pale furry thorax. Distinct asymmetric attack: wing roots rise, elbow-like folds close, proboscis uncoils, wings snap open and tilt independently; antennae flex."
+  }
+}

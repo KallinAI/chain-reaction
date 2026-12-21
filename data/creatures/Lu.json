@@ -1,0 +1,33 @@
+{
+  "id": "Lu",
+  "class": "metalloid",
+  "name": "Brightfinder",
+  "rarity": "rare",
+  "desc": "Fires bolts and marks a target and lets allies refresh the mark.",
+  "look": {"body": "orb", "size": 1.1, "legs": 0, "eyes": 2, "horns": 1, "spikes": 3, "tail": false, "hue": -0.095, "pattern": "rings", "glow": true, "motion": "spit", "windup": 0.25, "attack_style": "iron_scale", "atlas": "painted/rare-01-v1.png", "atlas_columns": 3, "atlas_rows": 2, "sprite": 4, "foot_y": 0.8571, "faces_right": true},
+  "stats": {"damage": 16, "rate": 0.71, "range": 92},
+  "attack": {"delivery": "bolt", "speed": 245, "targeting": "strong", "effects": [{"type": "tracer", "amount": 0.19, "time": 2.6}]},
+  "active": {"name": "Top Signal", "desc": "Stun the strongest foe for 2s and make it take 25% more damage for 4s.", "target": "strongest", "cost": 14, "cooldown": 19, "effects": [{"type": "stun", "time": 2.0}, {"type": "mark", "amount": 0.25, "time": 4.0}]},
+  "upgrades": [
+    {
+      "name": "Brightfinder Attack",
+      "costs": [22, 46, 87, 166],
+      "tiers": [
+        {"name": "Forward Aim", "desc": "Gain 14% range.", "mods": {"range": 0.14}},
+        {"name": "Stable Tracer", "desc": "Tracers last 1s longer between hits.", "mods": {"tracer.time": 1}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Brighter Signal", "desc": "Tracers amplify damage by 8 more percentage points. Gain 16% range.", "mods": {"tracer.amount": 0.08, "range": 0.16}}
+      ]
+    },
+    {
+      "name": "Top Signal",
+      "costs": [16, 43, 82, 160],
+      "tiers": [
+        {"name": "First Signal", "desc": "Top Signal recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Aim Assist", "desc": "Gain 15% range to reach more targets.", "mods": {"range": 0.15}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Second Order", "desc": "Top Signal recharges 4s faster. Gain 20% damage.", "mods": {"active.cooldown": -4, "damage": 0.2}}
+      ]
+    }
+  ]
+}

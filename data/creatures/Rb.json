@@ -1,0 +1,39 @@
+{
+  "id": "Rb",
+  "class": "alkali",
+  "name": "Fusehare",
+  "rarity": "uncommon",
+  "desc": "Lobs charged shots and splashes nearby enemies and scatters smaller blasts around its impact.",
+  "look": {"body": "crawler", "size": 0.86, "legs": 4, "eyes": 2, "horns": 1, "spikes": 1, "tail": true, "hue": -0.095, "pattern": "stripes", "glow": false, "motion": "pounce", "windup": 0.28, "attack_style": "salt_glob", "atlas": "painted/growth-05-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 4, "foot_y": 0.8393, "faces_right": false},
+  "stats": {"damage": 16, "rate": 0.62, "range": 78},
+  "attack": {"delivery": "lob", "speed": 162, "effects": [{"type": "splash", "radius": 22, "mult": 0.48}, {"type": "cluster", "count": 2, "mult": 0.26, "every": 3}]},
+  "active": {"name": "Double Crack", "desc": "Strike a cluster of enemies for 2.6× damage.", "target": "cluster", "cost": 12, "cooldown": 20, "radius": 31, "effects": [{"type": "damage", "mult": 2.6}]},
+  "upgrades": [
+    {
+      "name": "Fusehare Attack",
+      "costs": [20, 44, 87, 166],
+      "tiers": [
+        {"name": "Quick Flight", "desc": "Lobs fly 22% faster.", "mods": {"speed": 0.22}},
+        {"name": "Wider Impact", "desc": "Increase splash radius by 7.", "mods": {"splash.radius": 7}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Fuse Relay", "desc": "Scatters two additional blasts and increases their radius by 5.", "mods": {"cluster.count": 2, "cluster.radius": 5}}
+      ]
+    },
+    {
+      "name": "Double Crack",
+      "costs": [16, 41, 82, 158],
+      "tiers": [
+        {"name": "First Signal", "desc": "Double Crack recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Wider Order", "desc": "Double Crack covers a radius 8 wider.", "mods": {"active.radius": 8}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Follow-up", "desc": "Double Crack recharges 4s faster. Gain 12% range.", "mods": {"active.cooldown": -4, "range": 0.12}}
+      ]
+    }
+  ],
+  "evolutions": [
+    {"level": 1, "name": "Fusehare", "look": {"atlas": "painted/growth-05-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 4, "foot_y": 0.8393, "faces_right": false}},
+    {"level": 25, "name": "Fusehare Stride", "look": {"size": 0.93, "horns": 2, "pattern": "stripes", "atlas": "painted/growth-05-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 5, "foot_y": 0.817, "faces_right": false}},
+    {"level": 50, "name": "Fusehare Mantle", "look": {"size": 1.0, "spikes": 3, "pattern": "rings", "atlas": "painted/growth-05-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 6, "foot_y": 0.7679, "faces_right": false}},
+    {"level": 75, "name": "Fusehare Prowler", "look": {"size": 1.1, "spikes": 5, "horns": 3, "pattern": "rings", "glow": true, "atlas": "painted/growth-05-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 7, "foot_y": 0.7812, "faces_right": false}}
+  ]
+}

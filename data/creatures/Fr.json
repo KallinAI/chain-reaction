@@ -1,0 +1,12 @@
+{
+  "id": "Fr",
+  "class": "alkali",
+  "name": "Flashquake",
+  "rarity": "legendary",
+  "desc": "A slow lob with a wide blast and knockback. Its active clears breathing room around a dense pack.",
+  "look": {"body": "orb", "size": 1.14, "legs": 0, "eyes": 2, "horns": 1, "spikes": 3, "tail": false, "hue": -0.114, "pattern": "spots", "glow": true, "motion": "spit", "windup": 0.34, "attack_style": "salt_glob", "atlas": "painted/legendary-v1.png", "atlas_columns": 3, "atlas_rows": 2, "sprite": 0, "foot_y": 0.7991, "faces_right": true},
+  "stats": {"damage": 28, "rate": 0.5, "range": 83},
+  "attack": {"delivery": "lob", "speed": 168, "effects": [{"type": "splash", "radius": 39, "mult": 0.68}, {"type": "knockback", "distance": 13}]},
+  "active": {"name": "Runaway Burst", "desc": "Blast a wide group for 3.2× damage and push survivors back 32.", "target": "cluster", "cost": 18, "cooldown": 30, "radius": 48, "effects": [{"type": "damage", "mult": 3.2}, {"type": "knockback", "distance": 32}]},
+  "upgrades": []
+}

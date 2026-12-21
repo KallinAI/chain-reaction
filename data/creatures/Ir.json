@@ -1,0 +1,33 @@
+{
+  "id": "Ir",
+  "class": "transition",
+  "name": "Splinterlynx",
+  "rarity": "rare",
+  "desc": "Fires piercing shards and scatters smaller blasts around its impact.",
+  "look": {"body": "crawler", "size": 1.0, "legs": 4, "eyes": 2, "horns": 2, "spikes": 1, "tail": true, "hue": 0.019, "pattern": "rings", "glow": true, "motion": "pounce", "windup": 0.23, "attack_style": "rose_lance", "atlas": "painted/rare-02-v1.png", "atlas_columns": 3, "atlas_rows": 2, "sprite": 1, "foot_y": 0.7679, "faces_right": true},
+  "stats": {"damage": 17, "rate": 0.76, "range": 92, "armor_pierce": true},
+  "attack": {"delivery": "line", "pierce": 2, "speed": 315, "effects": [{"type": "cluster", "count": 3, "mult": 0.28, "every": 2}]},
+  "active": {"name": "Splinter Fan", "desc": "Fire eight piercing shards outward at 80% damage each.", "target": "self", "cost": 12, "cooldown": 20, "effects": [{"type": "shards", "count": 8, "mult": 0.8, "pierce": 3}]},
+  "upgrades": [
+    {
+      "name": "Splinterlynx Attack",
+      "costs": [22, 46, 87, 166],
+      "tiers": [
+        {"name": "Piercing Angle", "desc": "Pierce one additional target.", "mods": {"attack.pierce": 1}},
+        {"name": "Dense Fragments", "desc": "Add one blast to each cluster.", "mods": {"cluster.count": 1}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Clear Through", "desc": "Pierce one more target and deal 30% more damage.", "mods": {"attack.pierce": 1, "damage": 0.3}}
+      ]
+    },
+    {
+      "name": "Splinter Fan",
+      "costs": [16, 43, 82, 160],
+      "tiers": [
+        {"name": "First Signal", "desc": "Splinter Fan recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Ready Signal", "desc": "Splinter Fan costs 3 less Charge.", "mods": {"active.cost": -3}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Hold the Signal", "desc": "Splinter Fan recharges 4s faster. Gain 20% base damage.", "mods": {"active.cooldown": -4, "damage": 0.2}}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "id": "Cs",
+  "class": "alkali",
+  "name": "Sunbelly",
+  "rarity": "uncommon",
+  "desc": "An axolotl with a little sun inside. Every third lob scatters burning starlets.",
+  "look": {
+    "body": "serpent",
+    "size": 1.1,
+    "legs": 4,
+    "tail": true,
+    "spikes": 4,
+    "glow": true,
+    "atlas": "creatures-alkali-alkaline-v1.png",
+    "sprite": 3,
+    "motion": "spit",
+    "attack_style": "solar_star",
+    "attack_color": "#ffcf47",
+    "windup": 0.3,
+    "attack_reach": 4.5
+  },
+  "stats": {
+    "damage": 36,
+    "rate": 0.5,
+    "range": 88
+  },
+  "attack": {
+    "delivery": "lob",
+    "effects": [
+      {
+        "type": "cluster",
+        "count": 3,
+        "mult": 0.25,
+        "radius": 14,
+        "every": 3
+      },
+      {
+        "type": "dot",
+        "dps": 5,
+        "time": 2,
+        "kind": "burn"
+      }
+    ],
+    "speed": 150
+  },
+  "active": {
+    "name": "Solar Molt",
+    "target": "cluster",
+    "effects": [
+      {
+        "type": "damage",
+        "mult": 2.5
+      },
+      {
+        "type": "field",
+        "dps": 10,
+        "time": 5,
+        "radius": 38,
+        "kind": "fire"
+      }
+    ],
+    "cost": 20,
+    "cooldown": 26,
+    "radius": 38,
+    "desc": "Scorch a radius-38 pack for 2.5x damage. Leave a 10 damage/s sunpool for 5s."
+  },
+  "passives": [],
+  "upgrades": [
+    {
+      "name": "Little Sun",
+      "costs": [
+        20,
+        50,
+        100,
+        180
+      ],
+      "tiers": [
+        {
+          "name": "Falling Stars",
+          "desc": "Each scatter throws 2 more starlets.",
+          "mods": {
+            "cluster.count": 2
+          }
+        },
+        {
+          "name": "Sunspots",
+          "desc": "Burns deal 3 more damage/s.",
+          "mods": {
+            "dot.dps": 3
+          }
+        },
+        {
+          "name": "Solar Flare",
+          "desc": "Starlets scatter every 2nd lob instead of every 3rd.",
+          "mods": {
+            "cluster.every": -1
+          }
+        },
+        {
+          "name": "Daybreak",
+          "desc": "Capstone: starlets deal 20% more; kills explode for 60% damage within 30.",
+          "mods": {
+            "cluster.mult": 0.2
+          },
+          "add_effects": [
+            {
+              "type": "burst_on_kill",
+              "mult": 0.6,
+              "radius": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sundancer",
+      "costs": [
+        20,
+        45,
+        95,
+        175
+      ],
+      "tiers": [
+        {
+          "name": "Warm Blood",
+          "desc": "+20% attack rate; lobs fly 30% faster.",
+          "mods": {
+            "rate": 0.2,
+            "speed": 0.3
+          }
+        },
+        {
+          "name": "Long Gills",
+          "desc": "+18% range; Solar Molt's sunpool lasts 2s longer.",
+          "mods": {
+            "range": 0.18,
+            "field.time": 2
+          }
+        },
+        {
+          "name": "Heat Haze",
+          "desc": "Lobs slow foes 25% for 2s.",
+          "mods": {},
+          "add_effects": [
+            {
+              "type": "slow",
+              "amount": 0.25,
+              "time": 2
+            }
+          ]
+        },
+        {
+          "name": "Twin Suns",
+          "desc": "Capstone: +1 target; the sunpool is 10 wider; Solar Molt recharges 5s faster.",
+          "mods": {
+            "targets": 1,
+            "field.radius": 10,
+            "active.cooldown": -5
+          }
+        }
+      ]
+    }
+  ],
+  "evolutions": [
+    {
+      "level": 1,
+      "name": "Sunbelly",
+      "look": {
+        "atlas": "evolution-alkali-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 15,
+        "size": 0.968,
+        "foot_y": 0.6179
+      }
+    },
+    {
+      "level": 25,
+      "name": "Sunfrill",
+      "look": {
+        "atlas": "evolution-alkali-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 16,
+        "size": 1.056,
+        "foot_y": 0.6321
+      }
+    },
+    {
+      "level": 50,
+      "name": "Solargill",
+      "look": {
+        "atlas": "evolution-alkali-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 17,
+        "size": 1.1,
+        "foot_y": 0.6429
+      }
+    },
+    {
+      "level": 75,
+      "name": "Dawncrest",
+      "look": {
+        "atlas": "evolution-alkali-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 18,
+        "size": 1.166,
+        "foot_y": 0.65
+      }
+    }
+  ],
+  "animation": {
+    "atlas": "attacks/Cs-attack-v2.png",
+    "scale": 1.3,
+    "anchors": [
+      0.829,
+      0.784,
+      0.751,
+      0.752
+    ],
+    "emitters": [
+      [
+        0.53,
+        0.7
+      ],
+      [
+        0.53,
+        0.7
+      ],
+      [
+        0.56,
+        0.59
+      ],
+      [
+        0.6,
+        0.64
+      ],
+      [
+        0.63,
+        0.68
+      ],
+      [
+        0.55,
+        0.71
+      ],
+      [
+        0.53,
+        0.7
+      ],
+      [
+        0.53,
+        0.7
+      ]
+    ],
+    "airborne": false,
+    "action": "Golden-orange axolotl with solar frilled gills and a large translucent finned tail. Animate individual external gill fronds, hinged jaw, throat and forefeet; tail fin curls then fans."
+  }
+}

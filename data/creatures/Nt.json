@@ -1,0 +1,247 @@
+{
+  "id": "Nt",
+  "class": "carbon",
+  "name": "Needletail",
+  "rarity": "uncommon",
+  "desc": "A long-tailed porcupine. Three silver quills fan across the lane, each piercing one foe.",
+  "look": {
+    "body": "crawler",
+    "size": 1.05,
+    "legs": 4,
+    "tail": true,
+    "spikes": 6,
+    "pattern": "stripes",
+    "atlas": "creatures-carbon-halogen-v2.png",
+    "sprite": 1,
+    "motion": "stomp",
+    "attack_style": "silver_quill",
+    "attack_color": "#d3e8ff",
+    "windup": 0.26,
+    "attack_reach": 3.5
+  },
+  "stats": {
+    "damage": 9,
+    "rate": 0.75,
+    "range": 100
+  },
+  "attack": {
+    "delivery": "line",
+    "effects": [],
+    "speed": 380,
+    "pierce": 1,
+    "targets": 3,
+    "spread": 9,
+    "reach": 1.4
+  },
+  "active": {
+    "name": "Pincushion",
+    "target": "self",
+    "effects": [
+      {
+        "type": "shards",
+        "count": 14,
+        "mult": 0.9,
+        "pierce": 3
+      }
+    ],
+    "cost": 14,
+    "cooldown": 22,
+    "desc": "Fan 14 quills around itself, each dealing 0.9x damage and piercing 3 foes."
+  },
+  "passives": [],
+  "upgrades": [
+    {
+      "name": "Silver Quills",
+      "costs": [
+        20,
+        45,
+        90,
+        165
+      ],
+      "tiers": [
+        {
+          "name": "Barbed Ends",
+          "desc": "Quills pierce 1 more foe and slow 15% for 1s.",
+          "mods": {
+            "attack.pierce": 1
+          },
+          "add_effects": [
+            {
+              "type": "slow",
+              "amount": 0.15,
+              "time": 1
+            }
+          ]
+        },
+        {
+          "name": "Thread the Eye",
+          "desc": "+10% critical hit chance.",
+          "mods": {
+            "crit": 0.1
+          }
+        },
+        {
+          "name": "Needle Points",
+          "desc": "+20% damage; critical hits deal +0.5x.",
+          "mods": {
+            "damage": 0.2,
+            "crit_mult": 0.5
+          }
+        },
+        {
+          "name": "Silver Rain",
+          "desc": "Capstone: quills pierce 3 more foes; +25% damage.",
+          "mods": {
+            "attack.pierce": 3,
+            "damage": 0.25
+          }
+        }
+      ]
+    },
+    {
+      "name": "Tailwind",
+      "costs": [
+        15,
+        40,
+        85,
+        160
+      ],
+      "tiers": [
+        {
+          "name": "Wide Fan",
+          "desc": "Fans 1 more quill, a little wider.",
+          "mods": {
+            "targets": 1,
+            "attack.spread": 2
+          }
+        },
+        {
+          "name": "Long Tail",
+          "desc": "+15% range; quills fly 30% faster.",
+          "mods": {
+            "range": 0.15,
+            "speed": 0.3
+          }
+        },
+        {
+          "name": "Quick Rattle",
+          "desc": "Pincushion recharges 5s faster.",
+          "mods": {
+            "active.cooldown": -5
+          }
+        },
+        {
+          "name": "Thousand Needles",
+          "desc": "Capstone: +20% attack rate; quills poison for 3 damage/s over 3s.",
+          "mods": {
+            "rate": 0.2
+          },
+          "add_effects": [
+            {
+              "type": "dot",
+              "dps": 3,
+              "time": 3,
+              "kind": "acid"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evolutions": [
+    {
+      "level": 1,
+      "name": "Needletail",
+      "look": {
+        "atlas": "evolution-carbon-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 5,
+        "size": 0.924,
+        "foot_y": 0.7616
+      }
+    },
+    {
+      "level": 25,
+      "name": "Quillback",
+      "look": {
+        "atlas": "evolution-carbon-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 6,
+        "size": 1.008,
+        "foot_y": 0.7758
+      }
+    },
+    {
+      "level": 50,
+      "name": "Silvercrest",
+      "look": {
+        "atlas": "evolution-carbon-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 7,
+        "size": 1.05,
+        "foot_y": 0.8043
+      }
+    },
+    {
+      "level": 75,
+      "name": "Needle Crown",
+      "look": {
+        "atlas": "evolution-carbon-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 8,
+        "size": 1.113,
+        "foot_y": 0.8007
+      }
+    }
+  ],
+  "animation": {
+    "atlas": "attacks/Nt-attack-v2.png",
+    "scale": 1.3,
+    "anchors": [
+      0.838,
+      0.856,
+      0.837,
+      0.824
+    ],
+    "emitters": [
+      [
+        0.48,
+        0.47
+      ],
+      [
+        0.48,
+        0.49
+      ],
+      [
+        0.49,
+        0.37
+      ],
+      [
+        0.68,
+        0.48
+      ],
+      [
+        0.7,
+        0.54
+      ],
+      [
+        0.56,
+        0.49
+      ],
+      [
+        0.49,
+        0.48
+      ],
+      [
+        0.48,
+        0.47
+      ]
+    ],
+    "airborne": false,
+    "action": "Feet plant, quills fan upright and the jointed tail snaps forward over the back."
+  }
+}

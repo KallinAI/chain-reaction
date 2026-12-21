@@ -1,0 +1,33 @@
+{
+  "id": "Rh",
+  "class": "transition",
+  "name": "Mirrormantle",
+  "rarity": "rare",
+  "desc": "Holds a beam and continues through enemies behind the focus.",
+  "look": {"body": "crystal", "size": 0.83, "legs": 0, "eyes": 1, "horns": 1, "spikes": 1, "tail": false, "hue": 0.057, "pattern": "spots", "glow": true, "motion": "weave", "windup": 0.18, "attack_style": "galaxy_stream", "atlas": "painted/rare-01-v1.png", "atlas_columns": 3, "atlas_rows": 2, "sprite": 1, "foot_y": 0.8214, "faces_right": true},
+  "stats": {"damage": 11, "rate": 1, "range": 89, "armor_pierce": true},
+  "attack": {"delivery": "beam", "effects": [{"type": "lance", "mult": 0.8}]},
+  "active": {"name": "Silvered Angle", "desc": "Gain 35% range and 25% damage for 5s.", "target": "self", "cost": 12, "cooldown": 18, "duration": 5, "effects": [{"type": "buff", "range": 0.35, "damage": 0.25}]},
+  "upgrades": [
+    {
+      "name": "Mirrormantle Attack",
+      "costs": [18, 42, 87, 166],
+      "tiers": [
+        {"name": "Bright Focus", "desc": "Deal 23% more beam damage.", "mods": {"damage": 0.23}},
+        {"name": "Long Focus", "desc": "Deal 12 percentage points more beam damage along the lance.", "mods": {"lance.mult": 0.12}},
+        {"name": "Expanded Lens", "desc": "Gain 13% attack range.", "mods": {"range": 0.13}},
+        {"name": "Split Light", "desc": "Deal 20% more damage. The beam also damages enemies along its line of fire.", "mods": {"damage": 0.2}, "add_effects": [{"type": "lance", "mult": 0.28}]}
+      ]
+    },
+    {
+      "name": "Silvered Angle",
+      "costs": [16, 39, 82, 156],
+      "tiers": [
+        {"name": "First Signal", "desc": "Silvered Angle recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Ready Signal", "desc": "Silvered Angle costs 3 less Charge.", "mods": {"active.cost": -3}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Hold the Signal", "desc": "Silvered Angle recharges 4s faster. Gain 20% base damage.", "mods": {"active.cooldown": -4, "damage": 0.2}}
+      ]
+    }
+  ]
+}

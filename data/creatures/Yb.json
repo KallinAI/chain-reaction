@@ -1,0 +1,40 @@
+{
+  "id": "Yb",
+  "class": "metalloid",
+  "name": "Quickquill",
+  "rarity": "uncommon",
+  "desc": "Sends out pulses and slows enemies. Speeds up nearby allies.",
+  "look": {"body": "bird", "size": 1.07, "legs": 2, "eyes": 2, "horns": 0, "spikes": 2, "tail": false, "hue": -0.114, "pattern": "stripes", "glow": false, "motion": "flutter", "windup": 0.16, "attack_style": "chalk_tide", "atlas": "painted/growth-11-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 0, "foot_y": 0.8438, "faces_right": true},
+  "stats": {"damage": 8, "rate": 1.15, "range": 62},
+  "attack": {"delivery": "pulse", "effects": [{"type": "slow", "amount": 0.19, "time": 1.4}]},
+  "active": {"name": "Quick Count", "desc": "Amplify this creature's support aura by 25% for 5s.", "target": "self", "cost": 13, "cooldown": 18, "duration": 5, "effects": [{"type": "buff", "aura": 0.25}]},
+  "passives": [{"type": "aura", "radius": 67, "rate": 0.12}],
+  "upgrades": [
+    {
+      "name": "Quickquill Attack",
+      "costs": [20, 44, 87, 166],
+      "tiers": [
+        {"name": "Widen Ring", "desc": "Gain 14% pulse range.", "mods": {"range": 0.14}},
+        {"name": "Deep Chill", "desc": "Slow effects last 0.8s longer.", "mods": {"slow.time": 0.8}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Echo Ring", "desc": "Deal 25% more damage. Every third pulse deals an extra burst within 35.", "mods": {"damage": 0.25}, "add_effects": [{"type": "nova", "radius": 35, "mult": 0.6, "every": 3}]}
+      ]
+    },
+    {
+      "name": "Quick Count",
+      "costs": [16, 41, 82, 158],
+      "tiers": [
+        {"name": "First Signal", "desc": "Quick Count recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Ready Signal", "desc": "Quick Count costs 3 less Charge.", "mods": {"active.cost": -3}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Quick Tempo", "desc": "Quick Count lasts 2s longer and the support aura grants 6 more percentage points of attack rate.", "mods": {"active.duration": 2, "aura.rate": 0.06}}
+      ]
+    }
+  ],
+  "evolutions": [
+    {"level": 1, "name": "Quickquill", "look": {"atlas": "painted/growth-11-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 0, "foot_y": 0.8438, "faces_right": true}},
+    {"level": 25, "name": "Quickquill Fledge", "look": {"size": 1.14, "horns": 1, "pattern": "stripes", "atlas": "painted/growth-11-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 1, "foot_y": 0.8482, "faces_right": true}},
+    {"level": 50, "name": "Quickquill Pinion", "look": {"size": 1.21, "spikes": 3, "pattern": "rings", "atlas": "painted/growth-11-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 2, "foot_y": 0.8393, "faces_right": true}},
+    {"level": 75, "name": "Quickquill Soar", "look": {"size": 1.31, "spikes": 5, "horns": 2, "pattern": "rings", "glow": true, "atlas": "painted/growth-11-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 3, "foot_y": 0.8393, "faces_right": true}}
+  ]
+}

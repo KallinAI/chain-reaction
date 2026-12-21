@@ -1,0 +1,267 @@
+{
+  "id": "Cl",
+  "class": "halogen",
+  "name": "Mireling",
+  "rarity": "common",
+  "desc": "A leaf-eared frog. Sticky acid splashes nearby foes, eats armor, and keeps burning after impact.",
+  "look": {
+    "body": "blob",
+    "size": 0.95,
+    "legs": 4,
+    "eyes": 2,
+    "pattern": "spots",
+    "glow": true,
+    "atlas": "creatures-carbon-halogen-v2.png",
+    "sprite": 4,
+    "motion": "spit",
+    "attack_style": "acid_leaf",
+    "attack_color": "#bbf448",
+    "windup": 0.26,
+    "attack_reach": 4
+  },
+  "stats": {
+    "damage": 6,
+    "rate": 1,
+    "range": 80
+  },
+  "attack": {
+    "delivery": "bolt",
+    "effects": [
+      {
+        "type": "dot",
+        "dps": 5,
+        "time": 3,
+        "kind": "acid"
+      },
+      {
+        "type": "shred",
+        "armor": 0.5
+      },
+      {
+        "type": "splash",
+        "radius": 18,
+        "mult": 0.2
+      }
+    ],
+    "speed": 220
+  },
+  "active": {
+    "name": "Caustic Croak",
+    "target": "all_in_range",
+    "effects": [
+      {
+        "type": "dot",
+        "dps": 9,
+        "time": 4,
+        "kind": "acid"
+      },
+      {
+        "type": "shred",
+        "armor": 1
+      }
+    ],
+    "cost": 14,
+    "cooldown": 20,
+    "desc": "Coat every foe in range with acid: 9 damage/s for 4s and 1 armor removed."
+  },
+  "passives": [],
+  "upgrades": [
+    {
+      "name": "Acid Belly",
+      "costs": [
+        15,
+        40,
+        85,
+        160
+      ],
+      "tiers": [
+        {
+          "name": "Sharp Sap",
+          "desc": "Acid deals 2 more damage/s.",
+          "mods": {
+            "dot.dps": 2
+          }
+        },
+        {
+          "name": "Wide Spit",
+          "desc": "The splash grows 7 wider.",
+          "mods": {
+            "splash.radius": 7
+          }
+        },
+        {
+          "name": "Sour Scales",
+          "desc": "Hits remove 0.5 more armor.",
+          "mods": {
+            "shred.armor": 0.5
+          }
+        },
+        {
+          "name": "Mireheart",
+          "desc": "Capstone: acid deals 3 more damage/s and stacks once more; when a soaked foe dies, its acid jumps to a foe within 36.",
+          "mods": {
+            "dot.dps": 3,
+            "dot.stacks": 1
+          },
+          "add_effects": [
+            {
+              "type": "contagion",
+              "range": 36
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Leafsong",
+      "costs": [
+        20,
+        45,
+        90,
+        160
+      ],
+      "tiers": [
+        {
+          "name": "Sticky Leaves",
+          "desc": "Spit slows foes 25% for 2s.",
+          "mods": {},
+          "add_effects": [
+            {
+              "type": "slow",
+              "amount": 0.25,
+              "time": 2
+            }
+          ]
+        },
+        {
+          "name": "Quick Croak",
+          "desc": "+20% attack rate and +10% range.",
+          "mods": {
+            "rate": 0.2,
+            "range": 0.1
+          }
+        },
+        {
+          "name": "Long Rain",
+          "desc": "Acid lasts 2s longer.",
+          "mods": {
+            "dot.time": 2
+          }
+        },
+        {
+          "name": "Monsoon Choir",
+          "desc": "Capstone: every 3rd spit leaves an acid pool (3 damage/s for 3s, radius 20); Caustic Croak recharges 7s faster.",
+          "mods": {
+            "active.cooldown": -7
+          },
+          "add_effects": [
+            {
+              "type": "field",
+              "dps": 3,
+              "time": 3,
+              "radius": 20,
+              "kind": "acid",
+              "every": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evolutions": [
+    {
+      "level": 1,
+      "name": "Mireling",
+      "look": {
+        "atlas": "evolution-halogen-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 0,
+        "size": 0.836,
+        "foot_y": 0.7893
+      }
+    },
+    {
+      "level": 25,
+      "name": "Leafcheek",
+      "look": {
+        "atlas": "evolution-halogen-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 1,
+        "size": 0.912,
+        "foot_y": 0.8
+      }
+    },
+    {
+      "level": 50,
+      "name": "Fernback",
+      "look": {
+        "atlas": "evolution-halogen-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 2,
+        "size": 0.95,
+        "foot_y": 0.8071
+      }
+    },
+    {
+      "level": 75,
+      "name": "Canopy Croaker",
+      "look": {
+        "atlas": "evolution-halogen-v2.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 3,
+        "size": 1.007,
+        "foot_y": 0.8179
+      }
+    }
+  ],
+  "animation": {
+    "atlas": "attacks/Cl-attack-v2.png",
+    "scale": 1.3,
+    "anchors": [
+      0.739,
+      0.707,
+      0.697,
+      0.698
+    ],
+    "emitters": [
+      [
+        0.67,
+        0.59
+      ],
+      [
+        0.67,
+        0.61
+      ],
+      [
+        0.68,
+        0.53
+      ],
+      [
+        0.73,
+        0.56
+      ],
+      [
+        0.75,
+        0.62
+      ],
+      [
+        0.69,
+        0.6
+      ],
+      [
+        0.67,
+        0.6
+      ],
+      [
+        0.67,
+        0.59
+      ]
+    ],
+    "airborne": false,
+    "action": "Bright green leaf-eared frog with slender forearms and powerful hind knees. Cheek pouches inflate independently, throat swells, mouth hinges open and a short tongue flicks RIGHT; leaves fold and spread at their bases."
+  }
+}

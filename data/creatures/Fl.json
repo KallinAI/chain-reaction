@@ -1,0 +1,33 @@
+{
+  "id": "Fl",
+  "class": "transition",
+  "name": "Heavygleam",
+  "rarity": "rare",
+  "desc": "Fires bolts and hits armored enemies harder and splashes nearby enemies.",
+  "look": {"body": "blob", "size": 1.03, "legs": 0, "eyes": 2, "horns": 0, "spikes": 2, "tail": false, "hue": 0.076, "pattern": "spots", "glow": true, "motion": "spit", "windup": 0.3, "attack_style": "iron_scale", "atlas": "painted/rare-06-v1.png", "atlas_columns": 3, "atlas_rows": 2, "sprite": 3, "foot_y": 0.7768, "faces_right": true},
+  "stats": {"damage": 23, "rate": 0.59, "range": 83},
+  "attack": {"delivery": "bolt", "speed": 236, "effects": [{"type": "bonus", "vs": "armored", "mult": 1.75}, {"type": "splash", "radius": 23, "mult": 0.32}]},
+  "active": {"name": "Gleamshot", "desc": "Strip 3 armor from all enemies in range, then deal 1.1× damage.", "target": "all_in_range", "cost": 13, "cooldown": 22, "effects": [{"type": "shred", "armor": 3.0}, {"type": "damage", "mult": 1.1}]},
+  "upgrades": [
+    {
+      "name": "Heavygleam Attack",
+      "costs": [18, 42, 87, 166],
+      "tiers": [
+        {"name": "Forward Aim", "desc": "Gain 14% range.", "mods": {"range": 0.14}},
+        {"name": "Press the Edge", "desc": "Deal 20 percentage points more damage to favored targets.", "mods": {"bonus.mult": 0.2}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Finishing Signal", "desc": "Deal 28% more damage. Hits briefly mark their target.", "mods": {"damage": 0.28}, "add_effects": [{"type": "mark", "amount": 0.14, "time": 1.7}]}
+      ]
+    },
+    {
+      "name": "Gleamshot",
+      "costs": [16, 39, 82, 156],
+      "tiers": [
+        {"name": "First Signal", "desc": "Gleamshot recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Wider Sweep", "desc": "Gain 13% range for attacks and the active.", "mods": {"range": 0.13}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Open the Lane", "desc": "Gleamshot recharges 4s faster. Hits strip 0.75 armor.", "mods": {"active.cooldown": -4}, "add_effects": [{"type": "shred", "armor": 0.75}]}
+      ]
+    }
+  ]
+}

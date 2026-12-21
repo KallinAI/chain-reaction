@@ -1,0 +1,33 @@
+{
+  "id": "Lr",
+  "class": "radioactive",
+  "name": "Lockflare",
+  "rarity": "rare",
+  "desc": "Builds up beam power on one target and splashes nearby enemies at full power.",
+  "look": {"body": "crystal", "size": 0.97, "legs": 0, "eyes": 1, "horns": 1, "spikes": 3, "tail": false, "hue": -0.133, "pattern": "stripes", "glow": true, "motion": "weave", "windup": 0.18, "attack_style": "galaxy_stream", "atlas": "painted/rare-04-v1.png", "atlas_columns": 3, "atlas_rows": 2, "sprite": 5, "foot_y": 0.8304, "faces_right": true},
+  "stats": {"damage": 10, "rate": 1, "range": 88},
+  "attack": {"delivery": "beam", "ramp_rate": 0.52, "ramp_max": 2.6, "effects": [{"type": "splash", "radius": 28, "mult": 0.53, "full_ramp_only": true}]},
+  "active": {"name": "Hold the Line", "desc": "Set the beam to maximum power and gain 15% range for 4s.", "target": "self", "cost": 14, "cooldown": 21, "duration": 4, "effects": [{"type": "buff", "ramp_full": true, "range": 0.15}]},
+  "upgrades": [
+    {
+      "name": "Lockflare Attack",
+      "costs": [20, 44, 87, 166],
+      "tiers": [
+        {"name": "Bright Focus", "desc": "Deal 23% more beam damage.", "mods": {"damage": 0.23}},
+        {"name": "Wider Impact", "desc": "Increase splash radius by 7.", "mods": {"splash.radius": 7}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Focused Corona", "desc": "At maximum power, splash reaches 11 farther. The beam ramps 25 percentage points faster.", "mods": {"splash.radius": 11, "attack.ramp_rate": 0.25}}
+      ]
+    },
+    {
+      "name": "Hold the Line",
+      "costs": [16, 41, 82, 158],
+      "tiers": [
+        {"name": "First Signal", "desc": "Hold the Line recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Ready Signal", "desc": "Hold the Line costs 3 less Charge.", "mods": {"active.cost": -3}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Hold the Signal", "desc": "Hold the Line recharges 4s faster. Gain 20% base damage.", "mods": {"active.cooldown": -4, "damage": 0.2}}
+      ]
+    }
+  ]
+}

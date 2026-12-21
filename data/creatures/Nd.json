@@ -1,0 +1,39 @@
+{
+  "id": "Nd",
+  "class": "transition",
+  "name": "Magnetmaw",
+  "rarity": "uncommon",
+  "desc": "Sends out pulses and briefly stuns enemies.",
+  "look": {"body": "orb", "size": 1.03, "legs": 0, "eyes": 2, "horns": 0, "spikes": 0, "tail": false, "hue": 0.019, "pattern": "spots", "glow": false, "motion": "spit", "windup": 0.25, "attack_style": "chalk_tide", "atlas": "painted/growth-09-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 0, "foot_y": 0.8304, "faces_right": false},
+  "stats": {"damage": 9, "rate": 0.72, "range": 64},
+  "attack": {"delivery": "pulse", "effects": [{"type": "stun", "time": 0.45, "every": 3}]},
+  "active": {"name": "Magnetic Lock", "desc": "Stun a group for 1.25s and deal 1.5× damage.", "target": "cluster", "cost": 11, "cooldown": 18, "radius": 36, "effects": [{"type": "stun", "time": 1.25}, {"type": "damage", "mult": 1.5}]},
+  "upgrades": [
+    {
+      "name": "Magnetmaw Attack",
+      "costs": [18, 42, 87, 166],
+      "tiers": [
+        {"name": "Widen Ring", "desc": "Gain 14% pulse range.", "mods": {"range": 0.14}},
+        {"name": "Long Glint", "desc": "Stuns last 0.25s longer.", "mods": {"stun.time": 0.25}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Echo Ring", "desc": "Deal 25% more damage. Every third pulse deals an extra burst within 35.", "mods": {"damage": 0.25}, "add_effects": [{"type": "nova", "radius": 35, "mult": 0.6, "every": 3}]}
+      ]
+    },
+    {
+      "name": "Magnetic Lock",
+      "costs": [16, 39, 82, 156],
+      "tiers": [
+        {"name": "First Signal", "desc": "Magnetic Lock recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Wider Order", "desc": "Magnetic Lock covers a radius 8 wider.", "mods": {"active.radius": 8}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Follow-up", "desc": "Magnetic Lock recharges 4s faster. Gain 12% range.", "mods": {"active.cooldown": -4, "range": 0.12}}
+      ]
+    }
+  ],
+  "evolutions": [
+    {"level": 1, "name": "Magnetmaw", "look": {"atlas": "painted/growth-09-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 0, "foot_y": 0.8304, "faces_right": false}},
+    {"level": 25, "name": "Magnetmaw Halo", "look": {"size": 1.1, "horns": 1, "pattern": "stripes", "atlas": "painted/growth-09-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 1, "foot_y": 0.8304, "faces_right": false}},
+    {"level": 50, "name": "Magnetmaw Corona", "look": {"size": 1.17, "spikes": 3, "pattern": "rings", "atlas": "painted/growth-09-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 2, "foot_y": 0.808, "faces_right": false}},
+    {"level": 75, "name": "Magnetmaw Radiance", "look": {"size": 1.27, "spikes": 5, "horns": 2, "pattern": "rings", "glow": true, "atlas": "painted/growth-09-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 3, "foot_y": 0.8214, "faces_right": false}}
+  ]
+}

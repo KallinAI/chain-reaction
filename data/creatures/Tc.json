@@ -1,0 +1,33 @@
+{
+  "id": "Tc",
+  "class": "radioactive",
+  "name": "Tracewing",
+  "rarity": "rare",
+  "desc": "A bright tracer makes a foe take 18% more damage for 2s. Direct hits from allies refresh it.",
+  "look": {"body": "bird", "eyes": 1, "size": 1.05, "spikes": 3, "pattern": "rings", "glow": true, "motion": "flutter", "attack_style": "tracer_signal", "attack_color": "#f6ffa6", "windup": 0.21, "atlas": "painted/legendary-v1.png", "atlas_columns": 3, "atlas_rows": 2, "sprite": 5, "foot_y": 0.8571, "faces_right": true},
+  "stats": {"damage": 8, "rate": 0.75, "range": 91},
+  "attack": {"delivery": "bolt", "speed": 260, "targeting": "strong", "effects": [{"type": "tracer", "amount": 0.18, "time": 2}]},
+  "active": {"name": "Wide Scan", "desc": "Trace a cluster for 3s. Direct hits from allies refresh each tracer.", "target": "cluster", "radius": 29, "effects": [{"type": "tracer", "amount": 0.18, "time": 3}], "cost": 15, "cooldown": 23},
+  "upgrades": [
+    {
+      "name": "Tracer Half-Life",
+      "costs": [17, 40, 85, 160],
+      "tiers": [
+        {"name": "Longer Signal", "desc": "Tracers last 0.75s longer.", "mods": {"tracer.time": 0.75}},
+        {"name": "Fine Aim", "desc": "Increase range by 15%.", "mods": {"range": 0.15}},
+        {"name": "Clearer Image", "desc": "Traced targets take 5 percentage points more damage.", "mods": {"tracer.amount": 0.05}},
+        {"name": "Persistent Signal", "desc": "Tracers last 1s longer and amplify damage by 7 more percentage points.", "mods": {"tracer.time": 1, "tracer.amount": 0.07}}
+      ]
+    },
+    {
+      "name": "Wide Scan",
+      "costs": [16, 38, 80, 155],
+      "tiers": [
+        {"name": "Wide Aperture", "desc": "Wide Scan has 10 more radius.", "mods": {"active.radius": 10}},
+        {"name": "Repeat Exposure", "desc": "Wide Scan recharges 5s faster.", "mods": {"active.cooldown": -5}},
+        {"name": "Light Footprint", "desc": "Bolts fly 25% faster and Wide Scan costs 3 less Charge.", "mods": {"speed": 0.25, "active.cost": -3}},
+        {"name": "Twin Lens", "desc": "Fire an extra bolt and attack 20% faster.", "mods": {"targets": 1, "rate": 0.2}}
+      ]
+    }
+  ]
+}

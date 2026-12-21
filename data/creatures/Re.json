@@ -1,0 +1,33 @@
+{
+  "id": "Re",
+  "class": "transition",
+  "name": "Rhenowl",
+  "rarity": "rare",
+  "desc": "Builds up beam power on one target and hits elites harder.",
+  "look": {"body": "bird", "size": 0.93, "legs": 2, "eyes": 2, "horns": 1, "spikes": 3, "tail": false, "hue": -0.019, "pattern": "spots", "glow": true, "motion": "flutter", "windup": 0.18, "attack_style": "galaxy_stream", "atlas": "painted/rare-01-v1.png", "atlas_columns": 3, "atlas_rows": 2, "sprite": 5, "foot_y": 0.8259, "faces_right": true},
+  "stats": {"damage": 12, "rate": 1, "range": 85},
+  "attack": {"delivery": "beam", "ramp_rate": 0.36, "ramp_max": 2.4, "targeting": "strong", "effects": [{"type": "bonus", "vs": "elite", "mult": 1.65}]},
+  "active": {"name": "White Hot", "desc": "Set the beam to maximum power and gain 15% range for 4s.", "target": "self", "cost": 14, "cooldown": 18, "duration": 4, "effects": [{"type": "buff", "ramp_full": true, "range": 0.15}]},
+  "upgrades": [
+    {
+      "name": "Rhenowl Attack",
+      "costs": [18, 42, 87, 166],
+      "tiers": [
+        {"name": "Bright Focus", "desc": "Deal 23% more beam damage.", "mods": {"damage": 0.23}},
+        {"name": "Press the Edge", "desc": "Deal 20 percentage points more damage to favored targets.", "mods": {"bonus.mult": 0.2}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Rhenium Core", "desc": "The beam climbs 45 percentage points faster and its damage ceiling rises by 0.6×.", "mods": {"attack.ramp_rate": 0.45, "attack.ramp_max": 0.6}}
+      ]
+    },
+    {
+      "name": "White Hot",
+      "costs": [16, 39, 82, 156],
+      "tiers": [
+        {"name": "First Signal", "desc": "White Hot recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Ready Signal", "desc": "White Hot costs 3 less Charge.", "mods": {"active.cost": -3}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Hold the Signal", "desc": "White Hot recharges 4s faster. Gain 20% base damage.", "mods": {"active.cooldown": -4, "damage": 0.2}}
+      ]
+    }
+  ]
+}

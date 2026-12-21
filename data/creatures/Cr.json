@@ -1,0 +1,39 @@
+{
+  "id": "Cr",
+  "class": "transition",
+  "name": "Chrometail",
+  "rarity": "common",
+  "desc": "Sends out chain arcs and strips armor.",
+  "look": {"body": "serpent", "size": 1.03, "legs": 0, "eyes": 2, "horns": 0, "spikes": 0, "tail": true, "hue": -0.019, "pattern": "spots", "glow": false, "motion": "coil", "windup": 0.22, "attack_style": "copper_arc", "atlas": "painted/growth-03-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 8, "foot_y": 0.8438, "faces_right": false},
+  "stats": {"damage": 12, "rate": 0.8, "range": 77},
+  "attack": {"delivery": "chain", "jumps": 2, "jump_range": 41, "falloff": 0.68, "effects": [{"type": "shred", "armor": 1.25, "primary_only": true}]},
+  "active": {"name": "Flake Cut", "desc": "Strip 3 armor from all enemies in range, then deal 1.1× damage.", "target": "all_in_range", "cost": 11, "cooldown": 22, "effects": [{"type": "shred", "armor": 3.0}, {"type": "damage", "mult": 1.1}]},
+  "upgrades": [
+    {
+      "name": "Chrometail Attack",
+      "costs": [18, 42, 87, 166],
+      "tiers": [
+        {"name": "Open Circuit", "desc": "Gain one chain jump.", "mods": {"attack.jumps": 1}},
+        {"name": "Deep Cut", "desc": "Each armor-stripping hit removes 0.75 more armor.", "mods": {"shred.armor": 0.75}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Long Link", "desc": "Jumps reach 14 farther and retain 8 percentage points more damage.", "mods": {"attack.jump_range": 14, "attack.falloff": 0.08}}
+      ]
+    },
+    {
+      "name": "Flake Cut",
+      "costs": [16, 39, 82, 156],
+      "tiers": [
+        {"name": "First Signal", "desc": "Flake Cut recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Wider Sweep", "desc": "Gain 13% range for attacks and the active.", "mods": {"range": 0.13}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Open the Lane", "desc": "Flake Cut recharges 4s faster. Hits strip 0.75 armor.", "mods": {"active.cooldown": -4}, "add_effects": [{"type": "shred", "armor": 0.75}]}
+      ]
+    }
+  ],
+  "evolutions": [
+    {"level": 1, "name": "Chrometail", "look": {"atlas": "painted/growth-03-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 8, "foot_y": 0.8438, "faces_right": false}},
+    {"level": 25, "name": "Chrometail Coil", "look": {"size": 1.1, "horns": 1, "pattern": "stripes", "atlas": "painted/growth-03-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 9, "foot_y": 0.8482, "faces_right": false}},
+    {"level": 50, "name": "Chrometail Crest", "look": {"size": 1.17, "spikes": 3, "pattern": "rings", "atlas": "painted/growth-03-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 10, "foot_y": 0.8527, "faces_right": false}},
+    {"level": 75, "name": "Chrometail Wyrm", "look": {"size": 1.27, "spikes": 5, "horns": 2, "pattern": "rings", "glow": true, "atlas": "painted/growth-03-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 11, "foot_y": 0.8348, "faces_right": false}}
+  ]
+}

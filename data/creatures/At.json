@@ -1,0 +1,33 @@
+{
+  "id": "At",
+  "class": "halogen",
+  "name": "Etchfang",
+  "rarity": "rare",
+  "desc": "Fires bolts and deals lingering damage and strips armor.",
+  "look": {"body": "serpent", "size": 0.97, "legs": 0, "eyes": 2, "horns": 1, "spikes": 1, "tail": true, "hue": -0.152, "pattern": "stripes", "glow": true, "motion": "coil", "windup": 0.2, "attack_style": "iron_scale", "atlas": "painted/rare-02-v1.png", "atlas_columns": 3, "atlas_rows": 2, "sprite": 5, "foot_y": 0.7991, "faces_right": true},
+  "stats": {"damage": 13, "rate": 0.9, "range": 79},
+  "attack": {"delivery": "bolt", "speed": 272, "targeting": "strong", "effects": [{"type": "dot", "kind": "acid", "dps": 4, "time": 3}, {"type": "shred", "armor": 1.25}]},
+  "active": {"name": "Etch Seal", "desc": "Strip 3 armor from all enemies in range, then deal 1.1× damage.", "target": "all_in_range", "cost": 12, "cooldown": 18, "effects": [{"type": "shred", "armor": 3.0}, {"type": "damage", "mult": 1.1}]},
+  "upgrades": [
+    {
+      "name": "Etchfang Attack",
+      "costs": [20, 44, 87, 166],
+      "tiers": [
+        {"name": "Forward Aim", "desc": "Gain 14% range.", "mods": {"range": 0.14}},
+        {"name": "Long Burn", "desc": "Damage-over-time effects last 1s longer.", "mods": {"dot.time": 1}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Finishing Signal", "desc": "Deal 28% more damage. Hits briefly mark their target.", "mods": {"damage": 0.28}, "add_effects": [{"type": "mark", "amount": 0.14, "time": 1.7}]}
+      ]
+    },
+    {
+      "name": "Etch Seal",
+      "costs": [16, 41, 82, 158],
+      "tiers": [
+        {"name": "First Signal", "desc": "Etch Seal recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Wider Sweep", "desc": "Gain 13% range for attacks and the active.", "mods": {"range": 0.13}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Open the Lane", "desc": "Etch Seal recharges 4s faster. Hits strip 0.75 armor.", "mods": {"active.cooldown": -4}, "add_effects": [{"type": "shred", "armor": 0.75}]}
+      ]
+    }
+  ]
+}

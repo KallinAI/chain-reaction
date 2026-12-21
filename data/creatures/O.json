@@ -1,0 +1,39 @@
+{
+  "id": "O",
+  "class": "carbon",
+  "name": "Cinderlung",
+  "rarity": "common",
+  "desc": "Fires bolts and hits burning enemies harder.",
+  "look": {"body": "crawler", "size": 1.1, "legs": 4, "eyes": 2, "horns": 2, "spikes": 0, "tail": true, "hue": 0.0, "pattern": "rings", "glow": false, "motion": "pounce", "windup": 0.14, "attack_style": "iron_scale", "atlas": "painted/growth-02-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 0, "foot_y": 0.7857, "faces_right": false},
+  "stats": {"damage": 9, "rate": 1.35, "range": 71},
+  "attack": {"delivery": "bolt", "speed": 272, "effects": [{"type": "bonus", "vs": "burning", "mult": 1.55}]},
+  "active": {"name": "Feed the Flame", "desc": "Burn all enemies in range for 5 damage/s for 4s.", "target": "all_in_range", "cost": 11, "cooldown": 21, "effects": [{"type": "dot", "dps": 5, "time": 4, "kind": "burn"}]},
+  "upgrades": [
+    {
+      "name": "Cinderlung Attack",
+      "costs": [22, 46, 87, 166],
+      "tiers": [
+        {"name": "Forward Aim", "desc": "Gain 14% range.", "mods": {"range": 0.14}},
+        {"name": "Press the Edge", "desc": "Deal 20 percentage points more damage to favored targets.", "mods": {"bonus.mult": 0.2}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Flashover", "desc": "Hits deal 30 percentage points more damage to burning targets. Every third bolt also burns.", "mods": {"bonus.mult": 0.3}, "add_effects": [{"type": "dot", "kind": "burn", "dps": 3.2, "time": 2.4, "every": 3}]}
+      ]
+    },
+    {
+      "name": "Feed the Flame",
+      "costs": [16, 43, 82, 160],
+      "tiers": [
+        {"name": "First Signal", "desc": "Feed the Flame recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Wider Sweep", "desc": "Gain 13% range for attacks and the active.", "mods": {"range": 0.13}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Open the Lane", "desc": "Feed the Flame recharges 4s faster. Hits strip 0.75 armor.", "mods": {"active.cooldown": -4}, "add_effects": [{"type": "shred", "armor": 0.75}]}
+      ]
+    }
+  ],
+  "evolutions": [
+    {"level": 1, "name": "Cinderlung", "look": {"atlas": "painted/growth-02-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 0, "foot_y": 0.7857, "faces_right": false}},
+    {"level": 25, "name": "Cinderlung Stride", "look": {"size": 1.17, "horns": 3, "pattern": "stripes", "atlas": "painted/growth-02-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 1, "foot_y": 0.817, "faces_right": false}},
+    {"level": 50, "name": "Cinderlung Mantle", "look": {"size": 1.24, "spikes": 3, "pattern": "rings", "atlas": "painted/growth-02-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 2, "foot_y": 0.7991, "faces_right": false}},
+    {"level": 75, "name": "Cinderlung Prowler", "look": {"size": 1.34, "spikes": 5, "horns": 3, "pattern": "rings", "glow": true, "atlas": "painted/growth-02-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 3, "foot_y": 0.8214, "faces_right": false}}
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "Ce",
+  "class": "transition",
+  "name": "Sparkplow",
+  "rarity": "common",
+  "desc": "Fires piercing shards and strips armor.",
+  "look": {"body": "beetle", "size": 0.97, "legs": 6, "eyes": 2, "horns": 1, "spikes": 2, "tail": false, "hue": -0.019, "pattern": "stripes", "glow": false, "motion": "stomp", "windup": 0.2, "attack_style": "rose_lance", "atlas": "painted/growth-08-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 8, "foot_y": 0.75, "faces_right": false},
+  "stats": {"damage": 12, "rate": 0.91, "range": 71},
+  "attack": {"delivery": "line", "pierce": 2, "speed": 294, "effects": [{"type": "shred", "armor": 0.8}]},
+  "active": {"name": "Strip Seam", "desc": "Strip 3 armor from all enemies in range, then deal 1.1× damage.", "target": "all_in_range", "cost": 13, "cooldown": 21, "effects": [{"type": "shred", "armor": 3.0}, {"type": "damage", "mult": 1.1}]},
+  "upgrades": [
+    {
+      "name": "Sparkplow Attack",
+      "costs": [20, 44, 87, 166],
+      "tiers": [
+        {"name": "Piercing Angle", "desc": "Pierce one additional target.", "mods": {"attack.pierce": 1}},
+        {"name": "Deep Cut", "desc": "Each armor-stripping hit removes 0.75 more armor.", "mods": {"shred.armor": 0.75}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Clear Through", "desc": "Pierce one more target and deal 30% more damage.", "mods": {"attack.pierce": 1, "damage": 0.3}}
+      ]
+    },
+    {
+      "name": "Strip Seam",
+      "costs": [16, 41, 82, 158],
+      "tiers": [
+        {"name": "First Signal", "desc": "Strip Seam recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Wider Sweep", "desc": "Gain 13% range for attacks and the active.", "mods": {"range": 0.13}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Open the Lane", "desc": "Strip Seam recharges 4s faster. Hits strip 0.75 armor.", "mods": {"active.cooldown": -4}, "add_effects": [{"type": "shred", "armor": 0.75}]}
+      ]
+    }
+  ],
+  "evolutions": [
+    {"level": 1, "name": "Sparkplow", "look": {"atlas": "painted/growth-08-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 8, "foot_y": 0.75, "faces_right": false}},
+    {"level": 25, "name": "Sparkplow Carapace", "look": {"size": 1.04, "horns": 2, "pattern": "stripes", "atlas": "painted/growth-08-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 9, "foot_y": 0.7455, "faces_right": false}},
+    {"level": 50, "name": "Sparkplow Plate", "look": {"size": 1.11, "spikes": 3, "pattern": "rings", "atlas": "painted/growth-08-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 10, "foot_y": 0.7232, "faces_right": false}},
+    {"level": 75, "name": "Sparkplow Bastion", "look": {"size": 1.21, "spikes": 5, "horns": 3, "pattern": "rings", "glow": true, "atlas": "painted/growth-08-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 11, "foot_y": 0.7277, "faces_right": false}}
+  ]
+}

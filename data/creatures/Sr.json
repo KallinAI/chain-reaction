@@ -1,0 +1,253 @@
+{
+  "id": "Sr",
+  "class": "alkaline",
+  "name": "Rosemane",
+  "rarity": "uncommon",
+  "desc": "A crystal-antlered stag. Piercing light slows a line, then punishes slowed prey.",
+  "look": {
+    "body": "beetle",
+    "size": 1.1,
+    "legs": 4,
+    "horns": 2,
+    "tail": true,
+    "hue": -0.07,
+    "atlas": "creatures-alkali-alkaline-v1.png",
+    "sprite": 6,
+    "motion": "stomp",
+    "attack_style": "rose_lance",
+    "attack_color": "#ffb9c5",
+    "windup": 0.28,
+    "attack_reach": 5
+  },
+  "stats": {
+    "damage": 14,
+    "rate": 0.8,
+    "range": 88
+  },
+  "attack": {
+    "delivery": "line",
+    "effects": [
+      {
+        "type": "slow",
+        "amount": 0.15,
+        "time": 2
+      },
+      {
+        "type": "bonus",
+        "vs": "slowed",
+        "mult": 1.35
+      }
+    ],
+    "speed": 320,
+    "pierce": 2,
+    "reach": 1.3
+  },
+  "active": {
+    "name": "Dawn Run",
+    "target": "self",
+    "effects": [
+      {
+        "type": "buff",
+        "range": 0.35,
+        "rate": 0.8
+      }
+    ],
+    "cost": 15,
+    "cooldown": 24,
+    "duration": 7,
+    "desc": "For 7s, attack 80% faster with 35% more range."
+  },
+  "passives": [],
+  "upgrades": [
+    {
+      "name": "Rose Crown",
+      "costs": [
+        20,
+        45,
+        95,
+        170
+      ],
+      "tiers": [
+        {
+          "name": "Tall Branches",
+          "desc": "Light pierces 2 more foes.",
+          "mods": {
+            "attack.pierce": 2
+          }
+        },
+        {
+          "name": "Winter Roses",
+          "desc": "Its slow is 15% stronger and lasts 0.5s longer.",
+          "mods": {
+            "slow.amount": 0.15,
+            "slow.time": 0.5
+          }
+        },
+        {
+          "name": "Thorned Light",
+          "desc": "Hits make foes take 12% more damage for 3s.",
+          "mods": {},
+          "add_effects": [
+            {
+              "type": "mark",
+              "amount": 0.12,
+              "time": 3
+            }
+          ]
+        },
+        {
+          "name": "Royal Procession",
+          "desc": "Capstone: +1 target and +30% damage.",
+          "mods": {
+            "targets": 1,
+            "damage": 0.3
+          }
+        }
+      ]
+    },
+    {
+      "name": "Meadowstride",
+      "costs": [
+        15,
+        40,
+        85,
+        160
+      ],
+      "tiers": [
+        {
+          "name": "First Light",
+          "desc": "Deals 60% more damage to foes at full health.",
+          "mods": {},
+          "add_effects": [
+            {
+              "type": "bonus",
+              "vs": "full_hp",
+              "mult": 1.6
+            }
+          ]
+        },
+        {
+          "name": "Swift Hooves",
+          "desc": "Dawn Run lasts 2s longer and costs 3 less.",
+          "mods": {
+            "active.duration": 2,
+            "active.cost": -3
+          }
+        },
+        {
+          "name": "Far Gaze",
+          "desc": "+15% range; light flies 30% faster.",
+          "mods": {
+            "range": 0.15,
+            "speed": 0.3
+          }
+        },
+        {
+          "name": "Endless Dawn",
+          "desc": "Capstone: Dawn Run recharges 5s faster; +10% critical hit chance and +0.5x critical damage.",
+          "mods": {
+            "active.cooldown": -5,
+            "crit": 0.1,
+            "crit_mult": 0.5
+          }
+        }
+      ]
+    }
+  ],
+  "evolutions": [
+    {
+      "level": 1,
+      "name": "Rosemane",
+      "look": {
+        "atlas": "evolution-alkaline-v3.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 10,
+        "size": 0.968,
+        "foot_y": 0.605
+      }
+    },
+    {
+      "level": 25,
+      "name": "Roseprong",
+      "look": {
+        "atlas": "evolution-alkaline-v3.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 11,
+        "size": 1.056,
+        "foot_y": 0.6192
+      }
+    },
+    {
+      "level": 50,
+      "name": "Bloomstag",
+      "look": {
+        "atlas": "evolution-alkaline-v3.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 12,
+        "size": 1.1,
+        "foot_y": 0.6157
+      }
+    },
+    {
+      "level": 75,
+      "name": "Briar Crown",
+      "look": {
+        "atlas": "evolution-alkaline-v3.png",
+        "atlas_columns": 5,
+        "atlas_rows": 4,
+        "sprite": 13,
+        "size": 1.166,
+        "foot_y": 0.6192
+      }
+    }
+  ],
+  "animation": {
+    "atlas": "attacks/Sr-attack-v2.png",
+    "scale": 1.3,
+    "anchors": [
+      0.833,
+      0.793,
+      0.778,
+      0.802
+    ],
+    "emitters": [
+      [
+        0.63,
+        0.39
+      ],
+      [
+        0.64,
+        0.42
+      ],
+      [
+        0.67,
+        0.49
+      ],
+      [
+        0.72,
+        0.38
+      ],
+      [
+        0.68,
+        0.45
+      ],
+      [
+        0.64,
+        0.39
+      ],
+      [
+        0.63,
+        0.39
+      ],
+      [
+        0.63,
+        0.39
+      ]
+    ],
+    "airborne": false,
+    "action": "Ivory deer with rose crystal antlers, flowing mane and slender jointed hooves. Hind hocks brace, one foreleg folds then spears forward, neck bows then extends, ears rotate."
+  }
+}

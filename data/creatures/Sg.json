@@ -1,0 +1,33 @@
+{
+  "id": "Sg",
+  "class": "transition",
+  "name": "Keelspire",
+  "rarity": "rare",
+  "desc": "Holds a beam and continues through enemies behind the focus.",
+  "look": {"body": "crystal", "size": 1.07, "legs": 0, "eyes": 1, "horns": 0, "spikes": 2, "tail": false, "hue": -0.076, "pattern": "stripes", "glow": true, "motion": "weave", "windup": 0.18, "attack_style": "galaxy_stream", "atlas": "painted/rare-05-v1.png", "atlas_columns": 3, "atlas_rows": 2, "sprite": 2, "foot_y": 0.8393, "faces_right": true},
+  "stats": {"damage": 12, "rate": 1, "range": 93, "armor_pierce": true},
+  "attack": {"delivery": "beam", "effects": [{"type": "lance", "mult": 0.86}]},
+  "active": {"name": "Straight Course", "desc": "Gain 35% range and 25% damage for 5s.", "target": "self", "cost": 13, "cooldown": 19, "duration": 5, "effects": [{"type": "buff", "range": 0.35, "damage": 0.25}]},
+  "upgrades": [
+    {
+      "name": "Keelspire Attack",
+      "costs": [20, 44, 87, 166],
+      "tiers": [
+        {"name": "Bright Focus", "desc": "Deal 23% more beam damage.", "mods": {"damage": 0.23}},
+        {"name": "Long Focus", "desc": "Deal 12 percentage points more beam damage along the lance.", "mods": {"lance.mult": 0.12}},
+        {"name": "Expanded Lens", "desc": "Gain 13% attack range.", "mods": {"range": 0.13}},
+        {"name": "Split Light", "desc": "Deal 20% more damage. The beam also damages enemies along its line of fire.", "mods": {"damage": 0.2}, "add_effects": [{"type": "lance", "mult": 0.28}]}
+      ]
+    },
+    {
+      "name": "Straight Course",
+      "costs": [16, 41, 82, 158],
+      "tiers": [
+        {"name": "First Signal", "desc": "Straight Course recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Ready Signal", "desc": "Straight Course costs 3 less Charge.", "mods": {"active.cost": -3}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Hold the Signal", "desc": "Straight Course recharges 4s faster. Gain 20% base damage.", "mods": {"active.cooldown": -4, "damage": 0.2}}
+      ]
+    }
+  ]
+}

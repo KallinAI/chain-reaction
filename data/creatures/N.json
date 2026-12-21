@@ -1,0 +1,39 @@
+{
+  "id": "N",
+  "class": "carbon",
+  "name": "Frostgill",
+  "rarity": "common",
+  "desc": "Fires piercing shards and slows enemies.",
+  "look": {"body": "serpent", "size": 1.07, "legs": 0, "eyes": 2, "horns": 1, "spikes": 3, "tail": true, "hue": -0.019, "pattern": "stripes", "glow": false, "motion": "coil", "windup": 0.21, "attack_style": "rose_lance", "atlas": "painted/growth-01-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 12, "foot_y": 0.8438, "faces_right": true},
+  "stats": {"damage": 11, "rate": 0.87, "range": 79},
+  "attack": {"delivery": "line", "pierce": 2, "speed": 329, "effects": [{"type": "slow", "amount": 0.28, "time": 1.8}]},
+  "active": {"name": "Cold Front", "desc": "Slow a group by 45% for 3.4s and deal 1.15× damage.", "target": "cluster", "cost": 14, "cooldown": 20, "radius": 41, "effects": [{"type": "slow", "amount": 0.45, "time": 3.4}, {"type": "damage", "mult": 1.15}]},
+  "upgrades": [
+    {
+      "name": "Frostgill Attack",
+      "costs": [20, 44, 87, 166],
+      "tiers": [
+        {"name": "Piercing Angle", "desc": "Pierce one additional target.", "mods": {"attack.pierce": 1}},
+        {"name": "Deep Chill", "desc": "Slow effects last 0.8s longer.", "mods": {"slow.time": 0.8}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Clear Through", "desc": "Pierce one more target and deal 30% more damage.", "mods": {"attack.pierce": 1, "damage": 0.3}}
+      ]
+    },
+    {
+      "name": "Cold Front",
+      "costs": [16, 41, 82, 158],
+      "tiers": [
+        {"name": "First Signal", "desc": "Cold Front recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Wider Order", "desc": "Cold Front covers a radius 8 wider.", "mods": {"active.radius": 8}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Cold Snap", "desc": "Cold Front recharges 5s faster. All slow effects are 8 percentage points stronger.", "mods": {"active.cooldown": -5, "slow.amount": 0.08}}
+      ]
+    }
+  ],
+  "evolutions": [
+    {"level": 1, "name": "Frostgill", "look": {"atlas": "painted/growth-01-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 12, "foot_y": 0.8438, "faces_right": true}},
+    {"level": 25, "name": "Frostgill Coil", "look": {"size": 1.14, "horns": 2, "pattern": "stripes", "atlas": "painted/growth-01-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 13, "foot_y": 0.8482, "faces_right": true}},
+    {"level": 50, "name": "Frostgill Crest", "look": {"size": 1.21, "spikes": 3, "pattern": "rings", "atlas": "painted/growth-01-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 14, "foot_y": 0.8438, "faces_right": true}},
+    {"level": 75, "name": "Frostgill Wyrm", "look": {"size": 1.31, "spikes": 5, "horns": 3, "pattern": "rings", "glow": true, "atlas": "painted/growth-01-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 15, "foot_y": 0.8527, "faces_right": true}}
+  ]
+}

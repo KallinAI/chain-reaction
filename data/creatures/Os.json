@@ -1,0 +1,33 @@
+{
+  "id": "Os",
+  "class": "transition",
+  "name": "Gravityshell",
+  "rarity": "rare",
+  "desc": "Lobs charged shots and splashes nearby enemies and pushes enemies back.",
+  "look": {"body": "beetle", "size": 0.97, "legs": 6, "eyes": 2, "horns": 1, "spikes": 0, "tail": false, "hue": 0.0, "pattern": "stripes", "glow": true, "motion": "stomp", "windup": 0.31, "attack_style": "salt_glob", "atlas": "painted/rare-02-v1.png", "atlas_columns": 3, "atlas_rows": 2, "sprite": 0, "foot_y": 0.7634, "faces_right": true},
+  "stats": {"damage": 23, "rate": 0.56, "range": 78},
+  "attack": {"delivery": "lob", "speed": 186, "effects": [{"type": "splash", "radius": 27, "mult": 0.42}, {"type": "knockback", "distance": 22}]},
+  "active": {"name": "Heavy Landing", "desc": "Push enemies near the impact back 24 and deal 1.4× damage.", "target": "cluster", "cost": 11, "cooldown": 19, "radius": 32, "effects": [{"type": "knockback", "distance": 24}, {"type": "damage", "mult": 1.4}]},
+  "upgrades": [
+    {
+      "name": "Gravityshell Attack",
+      "costs": [20, 44, 87, 166],
+      "tiers": [
+        {"name": "Quick Flight", "desc": "Lobs fly 22% faster.", "mods": {"speed": 0.22}},
+        {"name": "Wider Impact", "desc": "Increase splash radius by 7.", "mods": {"splash.radius": 7}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Fragment Impact", "desc": "Deal 25% more damage. Every third lob scatters two smaller blasts.", "mods": {"damage": 0.25}, "add_effects": [{"type": "cluster", "count": 2, "radius": 15, "mult": 0.35, "every": 3}]}
+      ]
+    },
+    {
+      "name": "Heavy Landing",
+      "costs": [16, 41, 82, 158],
+      "tiers": [
+        {"name": "First Signal", "desc": "Heavy Landing recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Wider Order", "desc": "Heavy Landing covers a radius 8 wider.", "mods": {"active.radius": 8}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Follow-up", "desc": "Heavy Landing recharges 4s faster. Gain 12% range.", "mods": {"active.cooldown": -4, "range": 0.12}}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "Ts",
+  "class": "halogen",
+  "name": "Etchweaver",
+  "rarity": "legendary",
+  "desc": "Its acid chain strips armor. Each stripped hit extends the reach of the next jump.",
+  "look": {"body": "serpent", "size": 0.94, "legs": 0, "eyes": 2, "horns": 0, "spikes": 1, "tail": true, "hue": 0.133, "pattern": "spots", "glow": true, "motion": "coil", "windup": 0.2, "attack_style": "copper_arc", "atlas": "painted/legendary-v1.png", "atlas_columns": 3, "atlas_rows": 2, "sprite": 3, "foot_y": 0.8571, "faces_right": true},
+  "stats": {"damage": 14, "rate": 0.91, "range": 81},
+  "attack": {"delivery": "chain", "jumps": 3, "jump_range": 43, "falloff": 0.72, "jump_range_on_shred": 23, "effects": [{"type": "shred", "armor": 1.5}, {"type": "dot", "kind": "acid", "dps": 2.4, "time": 2.4}]},
+  "active": {"name": "Strip Cascade", "desc": "Strip 3 armor and deal 7 acid damage/s for 4s to a group.", "target": "cluster", "cost": 18, "cooldown": 28, "radius": 38, "effects": [{"type": "shred", "armor": 3}, {"type": "dot", "dps": 7, "time": 4, "kind": "acid"}]},
+  "upgrades": []
+}

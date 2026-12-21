@@ -1,0 +1,186 @@
+{
+  "id": "NEW",
+  "class": "alkali",
+  "name": "New Creature",
+  "rarity": "common",
+  "desc": "One or two sentences the player sees on the squad list and in the workshop.",
+  "look": {
+    "body": "orb",
+    "size": 1.0,
+    "eyes": 2,
+    "legs": 0,
+    "spikes": 0,
+    "tail": false,
+    "horns": 0,
+    "pattern": "none",
+    "hue": 0.0,
+    "glow": false,
+    "atlas": "",
+    "sprite": 0,
+    "atlas_columns": 4,
+    "atlas_rows": 2,
+    "motion": "spit",
+    "attack_style": "spark",
+    "attack_color": "",
+    "windup": 0.18,
+    "attack_reach": 5
+  },
+  "stats": {
+    "damage": 20,
+    "rate": 0.7,
+    "range": 72
+  },
+  "attack": {
+    "delivery": "bolt",
+    "speed": 180,
+    "targets": 1,
+    "targeting": "first",
+    "effects": [
+      {
+        "type": "splash",
+        "radius": 24,
+        "mult": 0.6
+      }
+    ]
+  },
+  "active": {
+    "name": "Ability Name",
+    "desc": "What the button does, in the player's words.",
+    "cost": 12,
+    "cooldown": 18,
+    "target": "cluster",
+    "radius": 40,
+    "effects": [
+      {
+        "type": "damage",
+        "mult": 2.5
+      }
+    ]
+  },
+  "passives": [],
+  "upgrades": [
+    {
+      "name": "Path One",
+      "costs": [
+        15,
+        40,
+        85,
+        160
+      ],
+      "tiers": [
+        {
+          "name": "Tier 1",
+          "desc": "+20% damage.",
+          "mods": {
+            "damage": 0.2
+          }
+        },
+        {
+          "name": "Tier 2",
+          "desc": "+8 splash radius.",
+          "mods": {
+            "splash.radius": 8
+          }
+        },
+        {
+          "name": "Tier 3",
+          "desc": "Hits slow enemies 30% for 1.5s.",
+          "mods": {},
+          "add_effects": [
+            {
+              "type": "slow",
+              "amount": 0.3,
+              "time": 1.5
+            }
+          ]
+        },
+        {
+          "name": "Tier 4",
+          "desc": "Capstone: +50% damage and +1 target.",
+          "mods": {
+            "damage": 0.5,
+            "targets": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "Path Two",
+      "costs": [
+        20,
+        45,
+        90,
+        165
+      ],
+      "tiers": [
+        {
+          "name": "Tier 1",
+          "desc": "+15% attack rate.",
+          "mods": {
+            "rate": 0.15
+          }
+        },
+        {
+          "name": "Tier 2",
+          "desc": "+15% range.",
+          "mods": {
+            "range": 0.15
+          }
+        },
+        {
+          "name": "Tier 3",
+          "desc": "Ability cooldown -5s.",
+          "mods": {
+            "active.cooldown": -5
+          }
+        },
+        {
+          "name": "Tier 4",
+          "desc": "Capstone: kills burst for 50% damage.",
+          "mods": {},
+          "add_effects": [
+            {
+              "type": "burst_on_kill",
+              "mult": 0.5,
+              "radius": 24
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evolutions": [
+    {
+      "level": 1,
+      "name": "New Creature",
+      "look": {
+        "size": 0.85,
+        "horns": 0
+      }
+    },
+    {
+      "level": 25,
+      "name": "Young Form",
+      "look": {
+        "size": 0.95,
+        "horns": 0
+      }
+    },
+    {
+      "level": 50,
+      "name": "Mature Form",
+      "look": {
+        "size": 1.05,
+        "horns": 1
+      }
+    },
+    {
+      "level": 75,
+      "name": "Elder Form",
+      "look": {
+        "size": 1.15,
+        "horns": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "Pd",
+  "class": "transition",
+  "name": "Sievekit",
+  "rarity": "uncommon",
+  "desc": "Fires bolts and hits marked enemies harder and hits burning enemies harder.",
+  "look": {"body": "crawler", "size": 0.86, "legs": 4, "eyes": 2, "horns": 1, "spikes": 2, "tail": true, "hue": 0.076, "pattern": "stripes", "glow": false, "motion": "pounce", "windup": 0.18, "attack_style": "iron_scale", "atlas": "painted/growth-06-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 12, "foot_y": 0.7411, "faces_right": false},
+  "stats": {"damage": 12, "rate": 1.03, "range": 73},
+  "attack": {"delivery": "bolt", "speed": 218, "effects": [{"type": "bonus", "vs": "marked", "mult": 1.55}, {"type": "bonus", "vs": "burning", "mult": 1.25}]},
+  "active": {"name": "Catalyst Flash", "desc": "Mark a group for 4s. Marked enemies take 25% more damage.", "target": "cluster", "cost": 13, "cooldown": 19, "radius": 35, "effects": [{"type": "mark", "amount": 0.25, "time": 4.0}]},
+  "upgrades": [
+    {
+      "name": "Sievekit Attack",
+      "costs": [20, 44, 87, 166],
+      "tiers": [
+        {"name": "Forward Aim", "desc": "Gain 14% range.", "mods": {"range": 0.14}},
+        {"name": "Press the Edge", "desc": "Deal 20 percentage points more damage to favored targets.", "mods": {"bonus.mult": 0.2}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Finishing Signal", "desc": "Deal 28% more damage. Hits briefly mark their target.", "mods": {"damage": 0.28}, "add_effects": [{"type": "mark", "amount": 0.14, "time": 1.7}]}
+      ]
+    },
+    {
+      "name": "Catalyst Flash",
+      "costs": [16, 41, 82, 158],
+      "tiers": [
+        {"name": "First Signal", "desc": "Catalyst Flash recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Wider Order", "desc": "Catalyst Flash covers a radius 8 wider.", "mods": {"active.radius": 8}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Follow-up", "desc": "Catalyst Flash recharges 4s faster. Gain 12% range.", "mods": {"active.cooldown": -4, "range": 0.12}}
+      ]
+    }
+  ],
+  "evolutions": [
+    {"level": 1, "name": "Sievekit", "look": {"atlas": "painted/growth-06-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 12, "foot_y": 0.7411, "faces_right": false}},
+    {"level": 25, "name": "Sievekit Stride", "look": {"size": 0.93, "horns": 2, "pattern": "stripes", "atlas": "painted/growth-06-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 13, "foot_y": 0.7411, "faces_right": false}},
+    {"level": 50, "name": "Sievekit Mantle", "look": {"size": 1.0, "spikes": 3, "pattern": "rings", "atlas": "painted/growth-06-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 14, "foot_y": 0.7857, "faces_right": false}},
+    {"level": 75, "name": "Sievekit Prowler", "look": {"size": 1.1, "spikes": 5, "horns": 3, "pattern": "rings", "glow": true, "atlas": "painted/growth-06-v1.png", "atlas_columns": 4, "atlas_rows": 4, "sprite": 15, "foot_y": 0.808, "faces_right": false}}
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "Lv",
+  "class": "carbon",
+  "name": "Facetgale",
+  "rarity": "rare",
+  "desc": "Fires piercing shards and scatters smaller blasts around its impact.",
+  "look": {"body": "crystal", "size": 1.1, "legs": 0, "eyes": 1, "horns": 0, "spikes": 0, "tail": false, "hue": 0.114, "pattern": "rings", "glow": true, "motion": "weave", "windup": 0.23, "attack_style": "rose_lance", "atlas": "painted/rare-06-v1.png", "atlas_columns": 3, "atlas_rows": 2, "sprite": 5, "foot_y": 0.8214, "faces_right": true},
+  "stats": {"damage": 15, "rate": 0.77, "range": 90},
+  "attack": {"delivery": "line", "pierce": 2, "speed": 308, "effects": [{"type": "cluster", "count": 4, "mult": 0.22, "every": 2}]},
+  "active": {"name": "Facet Storm", "desc": "Fire eight piercing shards outward at 80% damage each.", "target": "self", "cost": 11, "cooldown": 19, "effects": [{"type": "shards", "count": 8, "mult": 0.8, "pierce": 3}]},
+  "upgrades": [
+    {
+      "name": "Facetgale Attack",
+      "costs": [22, 46, 87, 166],
+      "tiers": [
+        {"name": "Piercing Angle", "desc": "Pierce one additional target.", "mods": {"attack.pierce": 1}},
+        {"name": "Dense Fragments", "desc": "Add one blast to each cluster.", "mods": {"cluster.count": 1}},
+        {"name": "Repeat Attack", "desc": "Gain 17% attack rate.", "mods": {"rate": 0.17}},
+        {"name": "Facet Bloom", "desc": "Each fracture creates two extra blasts and those blasts deal 8 percentage points more damage.", "mods": {"cluster.count": 2, "cluster.mult": 0.08}}
+      ]
+    },
+    {
+      "name": "Facet Storm",
+      "costs": [16, 43, 82, 160],
+      "tiers": [
+        {"name": "First Signal", "desc": "Facet Storm recharges 3s faster.", "mods": {"active.cooldown": -3}},
+        {"name": "Ready Signal", "desc": "Facet Storm costs 3 less Charge.", "mods": {"active.cost": -3}},
+        {"name": "Warmed Up", "desc": "Deal 20% more damage.", "mods": {"damage": 0.2}},
+        {"name": "Hold the Signal", "desc": "Facet Storm recharges 4s faster. Gain 20% base damage.", "mods": {"active.cooldown": -4, "damage": 0.2}}
+      ]
+    }
+  ]
+}
